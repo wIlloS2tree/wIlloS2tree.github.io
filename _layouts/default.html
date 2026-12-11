@@ -13,9 +13,9 @@
 <a class="skip-link" href="#main">본문으로 이동</a>
 <header class="header"><div class="brand-group">
 <button class="icon-button mobile-toggle" id="menu-toggle" type="button" aria-label="탐색 메뉴 열기" aria-controls="sidebar" aria-expanded="false">{% include icon.html name="menu" %}</button>
-<a class="brand" href="{{ '/' | relative_url }}">{% include icon.html name="book" %}<span>Reading Journal</span></a></div>
+<a class="brand" href="{{ '/' | relative_url }}?v={{ site.time | date: '%s' }}">{% include icon.html name="book" %}<span>Reading Journal</span></a></div>
 <nav class="header-actions" aria-label="사이트 도구">
-<a class="icon-button" id="search-focus" href="{{ '/' | relative_url }}?search=1" aria-label="기록 검색">{% include icon.html name="search" %}</a>
+<a class="icon-button" id="search-focus" href="{{ '/' | relative_url }}?v={{ site.time | date: '%s' }}&amp;search=1" aria-label="기록 검색">{% include icon.html name="search" %}</a>
 <button class="icon-button" id="theme-toggle" type="button" aria-label="다크 모드로 전환"><span class="theme-moon">{% include icon.html name="moon" %}</span><span class="theme-sun">{% include icon.html name="sun" %}</span></button>
 <a class="icon-button" href="https://github.com/wIlloS2tree/wIlloS2tree.github.io" aria-label="GitHub 저장소">{% include icon.html name="github" %}</a>
 </nav></header>
