@@ -67,7 +67,7 @@
     const label = title();
     $('#page-title').textContent = label;
     $('#breadcrumb-current').textContent = label;
-    document.title = (state.about ? '소개' : label) + ' · Reading Journal';
+    document.title = (state.about ? '소개' : label) + " · Willow's Reading Journal";
     let count = 0;
     const query = normalize(state.q);
     const sorted = cards.slice().sort((a, b) => state.sort === 'asc' ? a.dataset.date.localeCompare(b.dataset.date) : b.dataset.date.localeCompare(a.dataset.date));
