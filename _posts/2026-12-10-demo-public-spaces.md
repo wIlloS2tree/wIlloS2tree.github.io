@@ -1,43 +1,45 @@
 ---
-title: "DEMO — What Makes a Public Space Feel Public?"
+title: "데모 — 공공 공간을 진정한 공공 공간으로 만드는 것은?"
 date: 2026-12-10
 category: "Society"
-excerpt: "A reading note on access, belonging, and the design of shared places."
+excerpt: "접근성, 소속감, 공유 공간의 설계를 살펴보는 읽기 기록."
 ---
-> **DEMO CONTENT** · This is an original, fictional learning note created to preview the journal. It does not record an article actually read.
+> **데모 콘텐츠** · 저널의 구성을 미리 보여주기 위해 만든 가상의 학습 기록입니다. 실제로 읽은 아티클에 대한 기록이 아닙니다.
 
-## Reading focus
+## 읽기 주제
 
-A reading note on access, belonging, and the design of shared places.
+접근성, 소속감, 공유 공간의 설계를 살펴보는 읽기 기록.
 
-## Summary
+## 요약
 
-A public space can be open in principle while remaining difficult to use in practice. Seating, opening hours, transport, and unspoken expectations all influence who feels welcome.
+공공 공간은 원칙적으로 누구에게나 열려 있어도 실제로 이용하기 어려울 수 있습니다. 좌석, 운영 시간, 교통편, 암묵적인 기대는 모두 누가 환영받는다고 느끼는지에 영향을 줍니다.
 
-## Language notes
+## 영어 표현 정리
 
-| Expression | Meaning |
+| 영어 표현 | 한국어 뜻 |
 | --- | --- |
-| **a sense of belonging** | the feeling of being accepted in a place or group |
-| **a useful distinction** | a difference that helps clarify an argument |
-| **in this context** | within the situation being discussed |
+| **a sense of belonging** | 어떤 장소나 집단에서 받아들여진다고 느끼는 소속감 |
+| **a useful distinction** | 논지를 명확히 하는 데 도움이 되는 구분 |
+| **in this context** | 지금 논의하는 맥락에서 |
 
-**Original practice sentence:** The library creates a sense of belonging through small, consistent acts of welcome.
+**영어 연습 예문:** The library creates a sense of belonging through small, consistent acts of welcome.
 
-## Key ideas
+**예문 해석:** 도서관은 작지만 꾸준한 환대의 행동을 통해 소속감을 만듭니다.
 
-- Identify the central claim before evaluating the supporting details.
-- Separate the author's assumptions from the conclusions.
-- Connect the idea to a concrete example and test its limits.
+## 핵심 생각
 
-## Reflection
+- 세부 근거를 평가하기 전에 글의 핵심 주장을 파악합니다.
+- 글쓴이의 가정과 결론을 구분합니다.
+- 구체적인 예시와 연결하고, 그 생각이 적용되는 한계를 살펴봅니다.
 
-This sample entry shows how a brief summary, vocabulary notes, and a personal response can live together in one reading record. A future entry can include the original article link and more detailed analysis.
+## 생각 정리
 
-## Question to revisit
+이 샘플은 짧은 요약, 영어 표현 정리, 개인적인 생각을 하나의 읽기 기록에 담는 방식을 보여줍니다. 실제 학습 기록에는 원문 링크와 더 자세한 분석을 추가할 수 있습니다.
 
-Which barriers become visible only when I imagine a different visitor?
+## 다시 생각할 질문
+
+다른 방문자의 입장에서 생각해야만 드러나는 장벽은 무엇일까요?
 
 ---
 
-*Preview only. Replace or remove this demo when adding actual study notes.*
+*미리보기용 샘플입니다. 실제 학습 기록을 추가할 때 교체하거나 삭제할 수 있습니다.*

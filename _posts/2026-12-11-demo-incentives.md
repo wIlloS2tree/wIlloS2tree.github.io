@@ -1,43 +1,45 @@
 ---
-title: "DEMO — The Quiet Power of Incentives"
+title: "데모 — 인센티브의 조용한 힘"
 date: 2026-12-11
 category: "Economics & Finance"
-excerpt: "How small changes in rewards can shape everyday decisions."
+excerpt: "보상의 작은 변화가 일상적인 선택에 미치는 영향."
 ---
-> **DEMO CONTENT** · This is an original, fictional learning note created to preview the journal. It does not record an article actually read.
+> **데모 콘텐츠** · 저널의 구성을 미리 보여주기 위해 만든 가상의 학습 기록입니다. 실제로 읽은 아티클에 대한 기록이 아닙니다.
 
-## Reading focus
+## 읽기 주제
 
-How small changes in rewards can shape everyday decisions.
+보상의 작은 변화가 일상적인 선택에 미치는 영향.
 
-## Summary
+## 요약
 
-Incentives change the relative appeal of available choices. A useful reading question is whether a policy changes the reward, the cost, or the information people receive.
+인센티브는 선택지 사이의 상대적인 매력을 바꿉니다. 정책이 보상과 비용 중 무엇을 바꾸는지, 또는 사람들이 받는 정보를 바꾸는지 살펴보면 글의 논지를 이해하는 데 도움이 됩니다.
 
-## Language notes
+## 영어 표현 정리
 
-| Expression | Meaning |
+| 영어 표현 | 한국어 뜻 |
 | --- | --- |
-| **at the margin** | when considering one additional unit or a small change |
-| **a useful distinction** | a difference that helps clarify an argument |
-| **in this context** | within the situation being discussed |
+| **at the margin** | 한 단위의 증가나 작은 변화를 고려할 때 |
+| **a useful distinction** | 논지를 명확히 하는 데 도움이 되는 구분 |
+| **in this context** | 지금 논의하는 맥락에서 |
 
-**Original practice sentence:** A decision can look different when I compare its additional benefit with its additional cost.
+**영어 연습 예문:** A decision can look different when I compare its additional benefit with its additional cost.
 
-## Key ideas
+**예문 해석:** 추가 편익과 추가 비용을 비교하면 같은 결정도 다르게 보일 수 있습니다.
 
-- Identify the central claim before evaluating the supporting details.
-- Separate the author's assumptions from the conclusions.
-- Connect the idea to a concrete example and test its limits.
+## 핵심 생각
 
-## Reflection
+- 세부 근거를 평가하기 전에 글의 핵심 주장을 파악합니다.
+- 글쓴이의 가정과 결론을 구분합니다.
+- 구체적인 예시와 연결하고, 그 생각이 적용되는 한계를 살펴봅니다.
 
-This sample entry shows how a brief summary, vocabulary notes, and a personal response can live together in one reading record. A future entry can include the original article link and more detailed analysis.
+## 생각 정리
 
-## Question to revisit
+이 샘플은 짧은 요약, 영어 표현 정리, 개인적인 생각을 하나의 읽기 기록에 담는 방식을 보여줍니다. 실제 학습 기록에는 원문 링크와 더 자세한 분석을 추가할 수 있습니다.
 
-What behavior would this rule encourage, and what unintended response might follow?
+## 다시 생각할 질문
+
+이 규칙은 어떤 행동을 유도하며, 어떤 의도하지 않은 반응을 낳을 수 있을까요?
 
 ---
 
-*Preview only. Replace or remove this demo when adding actual study notes.*
+*미리보기용 샘플입니다. 실제 학습 기록을 추가할 때 교체하거나 삭제할 수 있습니다.*

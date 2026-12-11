@@ -1,59 +1,61 @@
 ---
-title: "DEMO — Thinking in Expected Values"
+title: "데모 — 기댓값으로 생각하기"
 date: 2026-12-09
 category: "Mathematics & Technology"
-excerpt: "A mathematical lens for comparing uncertain outcomes."
+excerpt: "불확실한 결과를 비교하기 위한 수학적 관점."
 ---
-> **DEMO CONTENT** · This is an original, fictional learning note created to preview the journal. It does not record an article actually read.
+> **데모 콘텐츠** · 저널의 구성을 미리 보여주기 위해 만든 가상의 학습 기록입니다. 실제로 읽은 아티클에 대한 기록이 아닙니다.
 
-## Reading focus
+## 읽기 주제
 
-A mathematical lens for comparing uncertain outcomes.
+불확실한 결과를 비교하기 위한 수학적 관점.
 
-## Summary
+## 요약
 
-Expected value is a probability-weighted average. It helps organize uncertainty, but two choices with the same expectation can have very different risks.
+기댓값은 각 결과에 그 확률을 가중치로 적용한 평균입니다. 불확실성을 정리하는 데 유용하지만, 기댓값이 같은 두 선택도 위험은 크게 다를 수 있습니다.
 
-## Language notes
+## 영어 표현 정리
 
-| Expression | Meaning |
+| 영어 표현 | 한국어 뜻 |
 | --- | --- |
-| **on average** | considering outcomes across repeated instances |
-| **a useful distinction** | a difference that helps clarify an argument |
-| **in this context** | within the situation being discussed |
+| **on average** | 여러 번 반복했을 때의 결과를 평균적으로 보면 |
+| **a useful distinction** | 논지를 명확히 하는 데 도움이 되는 구분 |
+| **in this context** | 지금 논의하는 맥락에서 |
 
-**Original practice sentence:** On average, the model predicts a modest improvement.
+**영어 연습 예문:** On average, the model predicts a modest improvement.
 
-## Key ideas
+**예문 해석:** 평균적으로 이 모형은 소폭의 개선을 예측합니다.
 
-- Identify the central claim before evaluating the supporting details.
-- Separate the author's assumptions from the conclusions.
-- Connect the idea to a concrete example and test its limits.
+## 핵심 생각
 
-## Mathematical note
+- 세부 근거를 평가하기 전에 글의 핵심 주장을 파악합니다.
+- 글쓴이의 가정과 결론을 구분합니다.
+- 구체적인 예시와 연결하고, 그 생각이 적용되는 한계를 살펴봅니다.
 
-For a discrete random variable $X$, its expected value is
+## 수학 노트
+
+이산확률변수 $X$의 기댓값은 다음과 같습니다.
 
 $$
 \mathbb{E}[X]=\sum_i x_i\,p_i.
 $$
 
-For an illustrative two-outcome example, let $X=10$ with probability $0.6$ and $X=-5$ with probability $0.4$. Then
+두 가지 결과가 가능한 예를 생각해 봅시다. $X=10$일 확률이 $0.6$, $X=-5$일 확률이 $0.4$라면 다음과 같이 계산합니다.
 
 $$
 \mathbb{E}[X]=10(0.6)+(-5)(0.4)=4.
 $$
 
-This calculation describes an average, not a guaranteed result.
+이 계산은 평균을 나타냅니다. 개별 시행에서 이 결과가 보장되는 것은 아닙니다.
 
-## Reflection
+## 생각 정리
 
-This sample entry shows how a brief summary, vocabulary notes, and a personal response can live together in one reading record. A future entry can include the original article link and more detailed analysis.
+이 샘플은 짧은 요약, 영어 표현 정리, 개인적인 생각을 하나의 읽기 기록에 담는 방식을 보여줍니다. 실제 학습 기록에는 원문 링크와 더 자세한 분석을 추가할 수 있습니다.
 
-## Question to revisit
+## 다시 생각할 질문
 
-When does the average conceal a meaningful difference in outcomes?
+평균은 어떤 경우에 결과 사이의 중요한 차이를 가릴까요?
 
 ---
 
-*Preview only. Replace or remove this demo when adding actual study notes.*
+*미리보기용 샘플입니다. 실제 학습 기록을 추가할 때 교체하거나 삭제할 수 있습니다.*

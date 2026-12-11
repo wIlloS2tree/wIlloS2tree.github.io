@@ -1,43 +1,45 @@
 ---
-title: "DEMO — Attention as a Shared Resource"
+title: "데모 — 공유 자원으로서의 주의력"
 date: 2026-11-28
 category: "Society"
-excerpt: "Notes on interruptions, habits, and the environments that shape attention."
+excerpt: "주의력을 형성하는 방해 요소, 습관, 환경에 관한 기록."
 ---
-> **DEMO CONTENT** · This is an original, fictional learning note created to preview the journal. It does not record an article actually read.
+> **데모 콘텐츠** · 저널의 구성을 미리 보여주기 위해 만든 가상의 학습 기록입니다. 실제로 읽은 아티클에 대한 기록이 아닙니다.
 
-## Reading focus
+## 읽기 주제
 
-Notes on interruptions, habits, and the environments that shape attention.
+주의력을 형성하는 방해 요소, 습관, 환경에 관한 기록.
 
-## Summary
+## 요약
 
-Attention depends partly on the surroundings in which a task takes place. Defaults and social expectations can make concentration easier or harder to sustain.
+주의력은 과제를 수행하는 주변 환경에도 영향을 받습니다. 기본 설정과 사회적 기대는 집중을 유지하기 쉽게 만들 수도, 어렵게 만들 수도 있습니다.
 
-## Language notes
+## 영어 표현 정리
 
-| Expression | Meaning |
+| 영어 표현 | 한국어 뜻 |
 | --- | --- |
-| **draw attention to** | make people notice a particular point |
-| **a useful distinction** | a difference that helps clarify an argument |
-| **in this context** | within the situation being discussed |
+| **draw attention to** | 특정한 점에 주목하게 하다 |
+| **a useful distinction** | 논지를 명확히 하는 데 도움이 되는 구분 |
+| **in this context** | 지금 논의하는 맥락에서 |
 
-**Original practice sentence:** The essay draws attention to the role of default settings.
+**영어 연습 예문:** The essay draws attention to the role of default settings.
 
-## Key ideas
+**예문 해석:** 이 글은 기본 설정의 역할에 주목하게 합니다.
 
-- Identify the central claim before evaluating the supporting details.
-- Separate the author's assumptions from the conclusions.
-- Connect the idea to a concrete example and test its limits.
+## 핵심 생각
 
-## Reflection
+- 세부 근거를 평가하기 전에 글의 핵심 주장을 파악합니다.
+- 글쓴이의 가정과 결론을 구분합니다.
+- 구체적인 예시와 연결하고, 그 생각이 적용되는 한계를 살펴봅니다.
 
-This sample entry shows how a brief summary, vocabulary notes, and a personal response can live together in one reading record. A future entry can include the original article link and more detailed analysis.
+## 생각 정리
 
-## Question to revisit
+이 샘플은 짧은 요약, 영어 표현 정리, 개인적인 생각을 하나의 읽기 기록에 담는 방식을 보여줍니다. 실제 학습 기록에는 원문 링크와 더 자세한 분석을 추가할 수 있습니다.
 
-Which changes to the environment would make deliberate reading easier?
+## 다시 생각할 질문
+
+환경을 어떻게 바꾸면 의식적으로 집중하며 읽기가 더 쉬워질까요?
 
 ---
 
-*Preview only. Replace or remove this demo when adding actual study notes.*
+*미리보기용 샘플입니다. 실제 학습 기록을 추가할 때 교체하거나 삭제할 수 있습니다.*

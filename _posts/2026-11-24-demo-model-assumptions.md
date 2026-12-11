@@ -1,53 +1,55 @@
 ---
-title: "DEMO — Every Model Begins with an Assumption"
+title: "데모 — 모든 모형은 가정에서 시작된다"
 date: 2026-11-24
 category: "Mathematics & Technology"
-excerpt: "Reading technical arguments by identifying what a model leaves out."
+excerpt: "모형이 생략한 것을 찾아 기술적 주장을 읽는 방법."
 ---
-> **DEMO CONTENT** · This is an original, fictional learning note created to preview the journal. It does not record an article actually read.
+> **데모 콘텐츠** · 저널의 구성을 미리 보여주기 위해 만든 가상의 학습 기록입니다. 실제로 읽은 아티클에 대한 기록이 아닙니다.
 
-## Reading focus
+## 읽기 주제
 
-Reading technical arguments by identifying what a model leaves out.
+모형이 생략한 것을 찾아 기술적 주장을 읽는 방법.
 
-## Summary
+## 요약
 
-A model simplifies a problem so that its structure becomes easier to examine. Its conclusions depend on assumptions about the quantities and relationships it represents.
+모형은 문제를 단순화하여 그 구조를 더 쉽게 살펴볼 수 있게 합니다. 모형의 결론은 모형이 표현하는 양과 관계에 관한 가정에 달려 있습니다.
 
-## Language notes
+## 영어 표현 정리
 
-| Expression | Meaning |
+| 영어 표현 | 한국어 뜻 |
 | --- | --- |
-| **under the assumption that** | provided that a particular premise holds |
-| **a useful distinction** | a difference that helps clarify an argument |
-| **in this context** | within the situation being discussed |
+| **under the assumption that** | 특정한 전제가 성립한다고 가정하면 |
+| **a useful distinction** | 논지를 명확히 하는 데 도움이 되는 구분 |
+| **in this context** | 지금 논의하는 맥락에서 |
 
-**Original practice sentence:** The result follows under the assumption that the observations are independent.
+**영어 연습 예문:** The result follows under the assumption that the observations are independent.
 
-## Key ideas
+**예문 해석:** 관측값들이 서로 독립이라는 가정 아래 이 결과가 도출됩니다.
 
-- Identify the central claim before evaluating the supporting details.
-- Separate the author's assumptions from the conclusions.
-- Connect the idea to a concrete example and test its limits.
+## 핵심 생각
 
-## Mathematical note
+- 세부 근거를 평가하기 전에 글의 핵심 주장을 파악합니다.
+- 글쓴이의 가정과 결론을 구분합니다.
+- 구체적인 예시와 연결하고, 그 생각이 적용되는 한계를 살펴봅니다.
 
-A simple linear model can be written as
+## 수학 노트
+
+단순한 선형 모형은 다음과 같이 나타낼 수 있습니다.
 
 $$
 y=\beta_0+\beta_1x+\varepsilon.
 $$
 
-Interpreting $\beta_1$ requires attention to the model's assumptions and the data-generating process.
+$\beta_1$을 해석할 때는 모형의 가정과 데이터가 생성되는 과정을 살펴봐야 합니다.
 
-## Reflection
+## 생각 정리
 
-This sample entry shows how a brief summary, vocabulary notes, and a personal response can live together in one reading record. A future entry can include the original article link and more detailed analysis.
+이 샘플은 짧은 요약, 영어 표현 정리, 개인적인 생각을 하나의 읽기 기록에 담는 방식을 보여줍니다. 실제 학습 기록에는 원문 링크와 더 자세한 분석을 추가할 수 있습니다.
 
-## Question to revisit
+## 다시 생각할 질문
 
-Which assumption does the argument rely on most heavily?
+이 주장은 어떤 가정에 가장 크게 의존하나요?
 
 ---
 
-*Preview only. Replace or remove this demo when adding actual study notes.*
+*미리보기용 샘플입니다. 실제 학습 기록을 추가할 때 교체하거나 삭제할 수 있습니다.*

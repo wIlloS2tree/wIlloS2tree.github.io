@@ -1,43 +1,45 @@
 ---
-title: "DEMO — The Cost of the Road Not Taken"
+title: "데모 — 선택하지 않은 길의 비용"
 date: 2026-12-07
 category: "Economics & Finance"
-excerpt: "Opportunity cost as a tool for reading choices more carefully."
+excerpt: "선택의 의미를 더 꼼꼼히 살펴보는 도구로서의 기회비용."
 ---
-> **DEMO CONTENT** · This is an original, fictional learning note created to preview the journal. It does not record an article actually read.
+> **데모 콘텐츠** · 저널의 구성을 미리 보여주기 위해 만든 가상의 학습 기록입니다. 실제로 읽은 아티클에 대한 기록이 아닙니다.
 
-## Reading focus
+## 읽기 주제
 
-Opportunity cost as a tool for reading choices more carefully.
+선택의 의미를 더 꼼꼼히 살펴보는 도구로서의 기회비용.
 
-## Summary
+## 요약
 
-The cost of a choice includes the value of the best alternative forgone. This perspective helps separate money already spent from the trade-offs that remain.
+선택의 비용에는 포기한 대안 중 가장 가치 있는 대안의 가치가 포함됩니다. 이 관점은 이미 지출한 돈과 지금 남아 있는 선택의 상충 관계를 구분하는 데 도움이 됩니다.
 
-## Language notes
+## 영어 표현 정리
 
-| Expression | Meaning |
+| 영어 표현 | 한국어 뜻 |
 | --- | --- |
-| **forgo an opportunity** | choose to give up an available possibility |
-| **a useful distinction** | a difference that helps clarify an argument |
-| **in this context** | within the situation being discussed |
+| **forgo an opportunity** | 이용할 수 있는 기회를 스스로 포기하다 |
+| **a useful distinction** | 논지를 명확히 하는 데 도움이 되는 구분 |
+| **in this context** | 지금 논의하는 맥락에서 |
 
-**Original practice sentence:** Choosing one project means forgoing the opportunity to work on another.
+**영어 연습 예문:** Choosing one project means forgoing the opportunity to work on another.
 
-## Key ideas
+**예문 해석:** 한 프로젝트를 선택하는 것은 다른 프로젝트를 수행할 기회를 포기한다는 뜻입니다.
 
-- Identify the central claim before evaluating the supporting details.
-- Separate the author's assumptions from the conclusions.
-- Connect the idea to a concrete example and test its limits.
+## 핵심 생각
 
-## Reflection
+- 세부 근거를 평가하기 전에 글의 핵심 주장을 파악합니다.
+- 글쓴이의 가정과 결론을 구분합니다.
+- 구체적인 예시와 연결하고, 그 생각이 적용되는 한계를 살펴봅니다.
 
-This sample entry shows how a brief summary, vocabulary notes, and a personal response can live together in one reading record. A future entry can include the original article link and more detailed analysis.
+## 생각 정리
 
-## Question to revisit
+이 샘플은 짧은 요약, 영어 표현 정리, 개인적인 생각을 하나의 읽기 기록에 담는 방식을 보여줍니다. 실제 학습 기록에는 원문 링크와 더 자세한 분석을 추가할 수 있습니다.
 
-Which alternative am I actually giving up, and am I valuing it consistently?
+## 다시 생각할 질문
+
+실제로 포기하는 대안은 무엇이며, 그 가치를 일관되게 평가하고 있나요?
 
 ---
 
-*Preview only. Replace or remove this demo when adding actual study notes.*
+*미리보기용 샘플입니다. 실제 학습 기록을 추가할 때 교체하거나 삭제할 수 있습니다.*
