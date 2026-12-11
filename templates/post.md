@@ -1,28 +1,28 @@
 ---
-title: "Article title"
+title: "아티클 제목"
 date: 2026-12-11
 category: "Economics & Finance"
 source_url: "https://example.com/original-article"
 ---
-## Summary
+## 요약
 
-Write a short summary in your own words.
+자신의 말로 짧게 요약합니다.
 
-## Language notes
+## 영어 표현
 
-- **Expression** — meaning and an original example.
+- **표현** — 의미와 직접 작성한 예문.
 
-## Key ideas
+## 핵심 개념
 
-Record concepts, connections, and questions.
+개념, 연관성, 질문을 기록합니다.
 
-## Reflection
+## 생각과 소감
 
-Your response to the article.
+아티클에 대한 자신의 생각을 기록합니다.
 
-## Mathematics
+## 수학
 
-Inline: $E[X]$. Display:
+인라인 수식: $E[X]$. 독립 수식:
 
 $$
 \\operatorname{Var}(X)=E[X^2]-E[X]^2
