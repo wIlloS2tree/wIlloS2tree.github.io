@@ -1,0 +1,6 @@
+{%- case include.category -%}
+{%- when 'Economics & Finance' -%}경제·금융
+{%- when 'Society' -%}사회
+{%- when 'Mathematics & Technology' -%}수학·기술
+{%- else -%}{{ include.category | escape }}
+{%- endcase -%}

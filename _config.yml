@@ -1,4 +1,4 @@
-title: 읽기 저널
+title: Reading Journal
 description: 영어 읽기와 생각, 탐구를 위한 개인 아카이브.
 url: "https://willos2tree.github.io"
 markdown: kramdown
@@ -12,3 +12,4 @@ defaults:
     values:
       layout: post
 exclude: [POSTING.md, templates]
+
