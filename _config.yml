@@ -1,0 +1,14 @@
+title: The Reading Journal
+description: A personal archive of English reading, ideas, and inquiry.
+url: "https://willos2tree.github.io"
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+permalink: /journal/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude: [POSTING.md, templates]
