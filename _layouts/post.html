@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="reading"><a class="eyebrow" href="/#archive">← Back to archive</a><p class="meta">{{ page.date | date: "%d %B %Y" }} / {{ page.category | escape }}</p><h1>{{ page.title | escape }}</h1>{% if page.source_url %}<p><a href="{{ page.source_url | escape }}" rel="noopener noreferrer">Read original article ↗</a></p>{% endif %}<div class="prose">{{ content }}</div></article>
