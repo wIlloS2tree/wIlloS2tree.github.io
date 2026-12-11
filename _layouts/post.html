@@ -1,4 +1,4 @@
 ---
 layout: default
 ---
-<article class="reading"><a class="eyebrow" href="/#archive">← Back to archive</a><p class="meta">{{ page.date | date: "%d %B %Y" }} / {{ page.category | escape }}</p><h1>{{ page.title | escape }}</h1>{% if page.source_url %}<p><a href="{{ page.source_url | escape }}" rel="noopener noreferrer">Read original article ↗</a></p>{% endif %}<div class="prose">{{ content }}</div></article>
+<article class="reading"><a class="eyebrow" href="/#archive">← 읽기 기록으로 돌아가기</a><p class="meta">{{ page.date | date: "%Y년 %m월 %d일" }} / {% case page.category %}{% when 'Economics & Finance' %}경제·금융{% when 'Society' %}사회{% when 'Mathematics & Technology' %}수학·기술{% else %}{{ page.category | escape }}{% endcase %}</p><h1>{{ page.title | escape }}</h1>{% if page.source_url %}<p><a href="{{ page.source_url | escape }}" rel="noopener noreferrer">원문 읽기 ↗</a></p>{% endif %}<div class="prose">{{ content }}</div></article>
