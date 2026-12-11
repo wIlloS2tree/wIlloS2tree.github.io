@@ -1,20 +1,20 @@
-# Adding a reading note
+# 읽기 기록 추가하기
 
-Create a Markdown file in `_posts/YYYY-MM-DD-short-title.md`, using `templates/post.md` as a starting point. Commit to main; GitHub Pages rebuilds automatically.
+`templates/post.md`를 참고하여 `_posts/YYYY-MM-DD-short-title.md`에 마크다운 파일을 작성합니다. main 브랜치에 커밋하면 GitHub Pages가 자동으로 다시 빌드됩니다.
 
-Required metadata: title, date, category. Optional: source_url.
+필수 메타데이터: title, date, category. 선택 항목: source_url.
 
-Use exactly one category:
-- Economics & Finance
-- Society
-- Mathematics & Technology
+다음 분야 중 하나를 정확히 입력합니다(검색 기능을 위해 영문 내부 값 유지):
+- Economics & Finance — 경제·금융
+- Society — 사회
+- Mathematics & Technology — 수학·기술
 
-Use Markdown headings, lists, links, and LaTeX mathematics. Inline math uses single dollar signs; display math uses double dollar signs.
+마크다운 제목, 목록, 링크 및 LaTeX 수식을 사용합니다. 인라인 수식에는 달러 기호 하나씩, 독립 수식에는 달러 기호 두 개씩을 사용합니다.
 
-The date determines the archive month. Titles and the complete note text are searchable. No index or category list needs manual editing.
+날짜에 따라 보관 월이 결정됩니다. 제목과 본문 전체를 검색할 수 있습니다. 색인이나 분야 목록을 수동으로 수정할 필요가 없습니다.
 
-For ChatGPT: ask “Add this reading note to wIlloS2tree/wIlloS2tree.github.io using POSTING.md.” Supply the article URL and your notes. Ask it to create a new file rather than overwrite an existing post. Summarize copyrighted sources in your own words.
+ChatGPT에는 “POSTING.md에 따라 이 읽기 기록을 wIlloS2tree/wIlloS2tree.github.io에 추가해 줘”라고 요청합니다. 원문 URL과 학습 기록을 제공하고 기존 게시물을 덮어쓰지 말고 새 파일을 만들도록 요청합니다. 저작권이 있는 원문은 자신의 말로 요약합니다.
 
-No actual reading notes are included at launch. The template is excluded from the published site. Avoid committing private information: this repository and published notes are public.
+사이트 개설 시 실제 읽기 기록은 포함되지 않았습니다. 템플릿은 공개 사이트에서 제외됩니다. 저장소와 게시물은 공개되므로 개인정보를 커밋하지 않습니다.
 
-Hosting: free GitHub Pages, main branch / root. No custom domain, paid services, API keys, or analytics. MathJax and fonts load from free public CDNs; system fonts remain available as fallback.
+호스팅: 무료 GitHub Pages, main 브랜치의 루트. 사용자 지정 도메인, 유료 서비스, API 키, 분석 도구는 사용하지 않습니다. MathJax와 글꼴은 무료 공개 CDN에서 불러오며 시스템 글꼴을 대체 수단으로 사용합니다.
