@@ -1,20 +1,62 @@
 # 읽기 기록 추가하기
 
-`templates/post.md`를 참고하여 `_posts/YYYY-MM-DD-short-title.md`에 마크다운 파일을 작성합니다. main 브랜치에 커밋하면 GitHub Pages가 자동으로 다시 빌드됩니다.
+새 글은 **Markdown 파일 1개 + JSON 항목 1개**로 추가합니다. 빌드나 색인 생성 명령은 없습니다.
 
-필수 메타데이터: title, date, category. 선택 항목: source_url.
+## 1. Markdown 본문 작성
 
-다음 분야 중 하나를 정확히 입력합니다(검색 기능을 위해 영문 내부 값 유지):
-- Economics & Finance — 경제·금융
-- Society — 사회
-- Mathematics & Technology — 수학·기술
+`templates/post.md`를 복사해 `_posts/2026-12-12-example-note.md`처럼 저장합니다. 파일명은 날짜와 짧은 영문 이름을 사용하면 찾기 편합니다. 제목·날짜·분야 같은 정보는 다음 단계의 JSON에 적으므로 새 Markdown에는 front matter가 필요 없습니다.
 
-마크다운 제목, 목록, 링크 및 LaTeX 수식을 사용합니다. 인라인 수식에는 달러 기호 하나씩, 독립 수식에는 달러 기호 두 개씩을 사용합니다.
+기존 게시물에 남아 있는 `---` 메타데이터 블록은 원문 보존을 위해 그대로 두었습니다. 프로그램은 그 블록을 표시하지 않고, **`data/posts.json`의 정보를 기준으로 사용**합니다. 기존 글의 제목이나 날짜를 바꿀 때도 JSON을 수정합니다.
 
-날짜에 따라 보관 월이 결정됩니다. 제목과 본문 전체를 검색할 수 있습니다. 색인이나 분야 목록을 수동으로 수정할 필요가 없습니다.
+## 2. posts.json에 추가
 
-ChatGPT에는 “POSTING.md에 따라 이 읽기 기록을 wIlloS2tree/wIlloS2tree.github.io에 추가해 줘”라고 요청합니다. 원문 URL과 학습 기록을 제공하고 기존 게시물을 덮어쓰지 말고 새 파일을 만들도록 요청합니다. 저작권이 있는 원문은 자신의 말로 요약합니다.
+`data/posts.json` 배열에 다음 형태의 항목을 추가합니다. 항목 사이에는 쉼표를 넣고 마지막 항목 뒤에는 쉼표를 넣지 않습니다. JSON의 키와 문자열은 큰따옴표로 감쌉니다.
 
-사이트 개설 시 실제 읽기 기록은 포함되지 않았습니다. 템플릿은 공개 사이트에서 제외됩니다. 저장소와 게시물은 공개되므로 개인정보를 커밋하지 않습니다.
+```json
+{
+  "id": "example-note",
+  "title": "글 제목",
+  "date": "2026-12-12",
+  "category": "Economics & Finance",
+  "excerpt": "목록에 표시할 짧은 요약",
+  "file": "_posts/2026-12-12-example-note.md",
+  "source": "원문 매체명",
+  "source_url": "https://example.com/article"
+}
+```
 
-호스팅: 무료 GitHub Pages, main 브랜치의 루트. 사용자 지정 도메인, 유료 서비스, API 키, 분석 도구는 사용하지 않습니다. MathJax와 글꼴은 무료 공개 CDN에서 불러오며 시스템 글꼴을 대체 수단으로 사용합니다.
+- 필수: `id`, `title`, `date`, `category`, `file`
+- 선택: `excerpt`, `source`, `source_url`
+- `id`: 중복되지 않는 영문 소문자·숫자·하이픈. 게시물 주소에 사용하므로 발행 후 유지하는 것이 좋습니다.
+- `date`: `YYYY-MM-DD` 형식의 실제 날짜.
+- `file`: 실제로 존재하는 `_posts/` 안의 Markdown 경로.
+- `source_url`: 원문으로 연결할 HTTP 또는 HTTPS 주소.
+- 기존 `legacyUrl` 항목은 이전 링크 보존을 위한 정보입니다. 새 글에는 필요 없습니다.
+
+분야의 내부 값은 다음 중 하나를 정확히 사용합니다.
+
+| 내부 값 | 화면 표시 |
+| --- | --- |
+| `Economics & Finance` | 경제·금융 |
+| `Society` | 사회 |
+| `Mathematics & Technology` | 수학·기술 |
+
+## 3. 미리 보고 게시
+
+Live Server에서 새 글, 검색, 날짜·분야 분류를 확인합니다. 두 파일을 함께 main에 커밋하면 GitHub Pages에 반영됩니다. 새 글 주소는 `/?post=example-note`입니다. 기존 글이나 다른 사람의 기록을 덮어쓰지 않습니다.
+
+ChatGPT에는 “POSTING.md에 따라 새 Markdown과 posts.json 항목을 추가해 줘”라고 요청하고, 원문 URL과 학습 기록을 함께 제공하면 됩니다.
+
+## 본문 문법
+
+일반 Markdown의 제목, 표, 목록, 링크, 코드 블록을 지원합니다. 코드에는 언어 이름을 붙일 수 있지만 별도의 문법 강조 라이브러리는 사용하지 않습니다.
+
+인라인 수식은 `$E[X]$` 또는 `\(E[X]\)`를 사용합니다. 독립 수식은 다음처럼 작성합니다.
+
+```text
+$$
+\operatorname{Var}(X)=E[X^2]-E[X]^2
+$$
+```
+
+HTML이 포함되어 있어도 표시 전에 DOMPurify로 정화합니다. 스크립트, 이벤트 핸들러, 폼, 인라인 스타일 등은 본문에서 사용할 수 없습니다. 원문은 자신의 말로 요약하고, 공개하고 싶지 않은 개인정보는 커밋하지 않습니다.

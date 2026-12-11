@@ -1,0 +1,56 @@
+[
+  {
+    "id": "demo-incentives",
+    "title": "데모 — 인센티브의 조용한 힘",
+    "date": "2026-12-11",
+    "category": "Economics & Finance",
+    "excerpt": "보상의 작은 변화가 일상적인 선택에 미치는 영향.",
+    "file": "_posts/2026-12-11-demo-incentives.md",
+    "legacyUrl": "journal/2026/12/11/demo-incentives/"
+  },
+  {
+    "id": "demo-public-spaces",
+    "title": "데모 — 공공 공간을 진정한 공공 공간으로 만드는 것은?",
+    "date": "2026-12-10",
+    "category": "Society",
+    "excerpt": "접근성, 소속감, 공유 공간의 설계를 살펴보는 읽기 기록.",
+    "file": "_posts/2026-12-10-demo-public-spaces.md",
+    "legacyUrl": "journal/2026/12/10/demo-public-spaces/"
+  },
+  {
+    "id": "demo-expected-value",
+    "title": "데모 — 기댓값으로 생각하기",
+    "date": "2026-12-09",
+    "category": "Mathematics & Technology",
+    "excerpt": "불확실한 결과를 비교하기 위한 수학적 관점.",
+    "file": "_posts/2026-12-09-demo-expected-value.md",
+    "legacyUrl": "journal/2026/12/09/demo-expected-value/"
+  },
+  {
+    "id": "demo-opportunity-cost",
+    "title": "데모 — 선택하지 않은 길의 비용",
+    "date": "2026-12-07",
+    "category": "Economics & Finance",
+    "excerpt": "선택의 의미를 더 꼼꼼히 살펴보는 도구로서의 기회비용.",
+    "file": "_posts/2026-12-07-demo-opportunity-cost.md",
+    "legacyUrl": "journal/2026/12/07/demo-opportunity-cost/"
+  },
+  {
+    "id": "demo-digital-attention",
+    "title": "데모 — 공유 자원으로서의 주의력",
+    "date": "2026-11-28",
+    "category": "Society",
+    "excerpt": "주의력을 형성하는 방해 요소, 습관, 환경에 관한 기록.",
+    "file": "_posts/2026-11-28-demo-digital-attention.md",
+    "legacyUrl": "journal/2026/11/28/demo-digital-attention/"
+  },
+  {
+    "id": "demo-model-assumptions",
+    "title": "데모 — 모든 모형은 가정에서 시작된다",
+    "date": "2026-11-24",
+    "category": "Mathematics & Technology",
+    "excerpt": "모형이 생략한 것을 찾아 기술적 주장을 읽는 방법.",
+    "file": "_posts/2026-11-24-demo-model-assumptions.md",
+    "legacyUrl": "journal/2026/11/24/demo-model-assumptions/"
+  }
+]

@@ -1,9 +1,0 @@
----
-layout: default
----
-<article class="reading">
-<a class="back-link" href="{{ '/' | relative_url }}?v={{ site.time | date: '%s' }}#archive">{% include icon.html name="back" %}<span>목록으로 돌아가기</span></a>
-<h1>{{ page.title | escape }}</h1>
-<div class="detail-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y년 %m월 %d일' }}</time><span>{% include category.html category=page.category %}</span>{% if page.source or page.source_name %}<span>{{ page.source | default: page.source_name | escape }}</span>{% endif %}{% if page.source_url %}<a class="source-link" href="{{ page.source_url | escape }}" rel="noopener noreferrer">원문 읽기</a>{% endif %}</div>
-<div class="prose">{{ content }}</div>
-</article>

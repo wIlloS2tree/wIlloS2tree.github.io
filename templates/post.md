@@ -1,9 +1,3 @@
----
-title: "아티클 제목"
-date: 2026-12-11
-category: "Economics & Finance"
-source_url: "https://example.com/original-article"
----
 ## 요약
 
 자신의 말로 짧게 요약합니다.
@@ -25,5 +19,5 @@ source_url: "https://example.com/original-article"
 인라인 수식: $E[X]$. 독립 수식:
 
 $$
-\\operatorname{Var}(X)=E[X^2]-E[X]^2
+\operatorname{Var}(X)=E[X^2]-E[X]^2
 $$

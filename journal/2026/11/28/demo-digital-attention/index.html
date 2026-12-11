@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>게시물 이동 · Reading Journal</title></head>
+<body><p><a href="../../../../../?post=demo-digital-attention">게시물로 이동</a></p>
+<script>
+// Compatibility for the old permanent URL. No build or server rewrite is needed.
+const target = new URL('../../../../../?post=demo-digital-attention', location.href);
+target.hash = location.hash;
+location.replace(target.href);
+</script></body></html>
