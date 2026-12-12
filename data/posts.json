@@ -1,5 +1,15 @@
 [
   {
+    "id": "operational-risk-and-crisis-management",
+    "title": "Operational Risk and Corporate Crisis Management",
+    "date": "2026-12-12",
+    "category": "Economics & Finance",
+    "source": "The Wall Street Journal",
+    "source_url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?reflink=desktopwebshare_permalink",
+    "excerpt": "How operational failures affect market risk, stakeholder management, and investment flexibility.",
+    "file": "_posts/2026-12-12-operational-risk-and-crisis-management.md"
+  },
+  {
     "id": "demo-incentives",
     "title": "데모 — 인센티브의 조용한 힘",
     "date": "2026-12-11",
