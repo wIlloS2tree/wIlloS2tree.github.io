@@ -22,4 +22,6 @@ The article also illustrates the importance of critical reading. Connecting corp
 
 ---
 
-*Keywords: Operational Risk, Market Risk, Business Continuity Management, Stakeholder Management, Information Asymmetry, Decision-Making Flexibility*
+**Keywords**
+
+`Operational Risk` `Market Risk` `Business Continuity Management` `Stakeholder Management` `Information Asymmetry` `Decision-Making Flexibility`
