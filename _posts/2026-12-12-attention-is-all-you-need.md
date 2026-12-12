@@ -30,6 +30,8 @@ The Transformer illustrates how innovation can emerge from removing existing arc
 
 As I develop my mathematical and computational foundations, I would like to explore the mathematical principles behind attention mechanisms and eventually reproduce the Transformer architecture through Python implementation.
 
+<p style="font-family:Georgia,serif;font-style:italic;color:#888;font-size:0.9em;">Seriously, how did they come up with such a good title?</p>
+
 **Keywords**
 
 `Sequence Transduction` `Attention Mechanism` `Transformer` `Architectural Innovation` `Parallelization` `Computational Efficiency` `Generalizability`
