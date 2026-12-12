@@ -645,3 +645,11 @@ mjx-container[display=true] {
   margin:16px 0;
   overflow-x:auto;
 }
+
+/* Personal journal asides */
+.prose .personal-aside {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.95em;
+}
