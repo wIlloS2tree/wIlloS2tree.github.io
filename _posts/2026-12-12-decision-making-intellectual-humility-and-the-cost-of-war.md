@@ -16,9 +16,9 @@ Guest argues that Russia's macroeconomic resilience conceals distortions in reso
 
 The economic consequences may also extend beyond Russia through energy prices, production costs and global supply chains.
 
-## Personal Insight
+## Willo's Insight 💬
 
-What interested me most was the distinction between economic intuition and empirical evidence.
+I found Guest’s argument about resource allocation persuasive, but I also questioned how much of my agreement was based on intuition rather than evidence.
 
 Although economic theory provides a framework for understanding the potential consequences of war, intuitive reasoning alone is insufficient to establish causal relationships. These arguments require empirical investigation before definitive conclusions can be drawn.
 
