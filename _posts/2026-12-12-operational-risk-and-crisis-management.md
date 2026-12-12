@@ -14,9 +14,9 @@ Effective crisis management requires more than technical recovery. While busines
 
 Information asymmetry and unclear internal communication can weaken an organization’s ability to respond effectively to a crisis. Clear communication is particularly important when operational decisions are subject to time constraints, such as year-end deadlines.
 
-## Personal Insight
+## Willo's Insight 💬
 
-What interested me most was the economic value of decision-making flexibility. Protecting financial assets does not necessarily protect investors from economic losses if they cannot act when needed.
+This outage made me reconsider the economic value of decision-making flexibility. Protecting financial assets does not necessarily protect investors from economic losses if they cannot act when needed.
 
 The article also illustrates the importance of critical reading. Connecting corporate system outages with broader concerns about AI may influence readers’ perceptions without establishing a causal relationship.
 
