@@ -30,7 +30,9 @@ The Transformer illustrates how innovation can emerge from removing existing arc
 
 As I develop my mathematical and computational foundations, I would like to explore the mathematical principles behind attention mechanisms and eventually reproduce the Transformer architecture through Python implementation.
 
-<p style="font-family:Georgia,serif;font-style:italic;color:#888;font-size:0.9em;">Seriously, how did they come up with such a good title?</p>
+<p class="personal-aside"><em>Wow... “Attention Is All You Need.” What a title for a research paper...</em></p>
+
+![Willo's reading journal photo](assets/images/attention%21.HEIC)
 
 **Keywords**
 
