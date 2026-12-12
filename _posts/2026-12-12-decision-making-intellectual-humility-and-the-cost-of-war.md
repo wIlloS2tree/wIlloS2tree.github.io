@@ -24,7 +24,9 @@ Although economic theory provides a framework for understanding the potential co
 
 **Macroeconomic resilience does not necessarily imply an improvement in social welfare.**
 
-**Keywords:** Intellectual Humility, Strategic Persistence, Escalation of Commitment, Resource Allocation, Social Welfare, Empirical Evidence
+**Keywords**
+
+`Intellectual Humility` `Strategic Persistence` `Escalation of Commitment` `Resource Allocation` `Social Welfare` `Empirical Evidence`
 
 ---
 
