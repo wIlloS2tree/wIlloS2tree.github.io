@@ -32,7 +32,7 @@ As I develop my mathematical and computational foundations, I would like to expl
 
 <p class="personal-aside"><em>Wow... “Attention Is All You Need.” What a title for a research paper...</em></p>
 
-![Willo's reading journal photo](assets/images/attention%21.jpg)
+![Willo's reading journal photo](assets/images/attention%21.jpeg)
 
 **Keywords**
 
