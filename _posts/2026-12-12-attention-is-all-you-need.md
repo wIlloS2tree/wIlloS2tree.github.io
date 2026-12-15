@@ -32,13 +32,18 @@ As I develop my mathematical and computational foundations, I would like to expl
 
 <p class="personal-aside"><em>Wow... “Attention Is All You Need.” What a title for a research paper...</em></p>
 
-![Willo's reading journal photo](assets/images/attention%21.jpeg)
+<figure class="journal-aside-photo">
+<img src="assets/images/attention%21.jpeg" alt="Hand-trap warning in the Paris Métro">
+<figcaption class="journal-photo-credit">A hand-trap warning in the Paris Métro: “Attention!!!”</figcaption>
+</figure>
 
-**Keywords**
+<hr class="journal-section-divider">
+
+### Keywords
 
 `Sequence Transduction` `Attention Mechanism` `Transformer` `Architectural Innovation` `Parallelization` `Computational Efficiency` `Generalizability`
 
-## Reference
+### Reference
 
 Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). *Attention Is All You Need.*
 

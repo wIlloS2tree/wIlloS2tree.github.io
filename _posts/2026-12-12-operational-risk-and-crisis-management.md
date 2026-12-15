@@ -25,8 +25,8 @@ This outage made me reconsider the economic value of decision-making flexibility
 
 The article also illustrates the importance of critical reading. Connecting corporate system outages with broader concerns about AI may influence readers’ perceptions without establishing a causal relationship.
 
----
+<hr class="journal-section-divider">
 
-**Keywords**
+### Keywords
 
 `Operational Risk` `Market Risk` `Business Continuity Management` `Stakeholder Management` `Information Asymmetry` `Decision-Making Flexibility`

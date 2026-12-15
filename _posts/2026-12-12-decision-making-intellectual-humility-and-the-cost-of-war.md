@@ -24,15 +24,19 @@ Although economic theory provides a framework for understanding the potential co
 
 **Macroeconomic resilience does not necessarily imply an improvement in social welfare.**
 
-**Keywords**
+<hr class="journal-section-divider">
+
+### Keywords
 
 `Intellectual Humility` `Strategic Persistence` `Escalation of Commitment` `Resource Allocation` `Social Welfare` `Empirical Evidence`
 
----
+### Reference
 
-**Reference:** Robert Guest, Deputy Editor. *Vladimir Putin has gravely wounded his own country.* The Economist — This Week, December 10th, 2026 (Email Newsletter).
+Robert Guest, Deputy Editor. *Vladimir Putin has gravely wounded his own country.* The Economist — This Week, December 10th, 2026 (Email Newsletter).
 
-**Related Cover Story:** [How Putin’s war is wrecking Russia](https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia)
+### Related Cover Story
+
+[How Putin’s war is wrecking Russia](https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia)
 
 
 ### Related Media

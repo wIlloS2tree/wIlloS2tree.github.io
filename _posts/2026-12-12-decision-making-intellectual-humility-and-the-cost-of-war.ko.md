@@ -24,15 +24,19 @@
 
 **거시경제적 회복력이 반드시 사회 후생의 개선을 의미하지는 않습니다.**
 
-**핵심어**
+<hr class="journal-section-divider">
+
+### 키워드
 
 `Intellectual Humility` `Strategic Persistence` `Escalation of Commitment` `Resource Allocation` `Social Welfare` `Empirical Evidence`
 
----
+### 참고문헌
 
-**참고문헌:** Robert Guest, Deputy Editor. *Vladimir Putin has gravely wounded his own country.* The Economist — This Week, December 10th, 2026 (Email Newsletter).
+Robert Guest, Deputy Editor. *Vladimir Putin has gravely wounded his own country.* The Economist — This Week, December 10th, 2026 (Email Newsletter).
 
-**관련 표지 기사:** [푸틴의 전쟁이 러시아를 망가뜨리는 방식](https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia)
+### 관련 표지 기사
+
+[푸틴의 전쟁이 러시아를 망가뜨리는 방식](https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia)
 
 
 ### 관련 영상

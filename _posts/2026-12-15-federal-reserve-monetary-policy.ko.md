@@ -91,15 +91,17 @@ FOMC는 정책 기조를 결정하고 뉴욕 연준의 공개시장 데스크에
 
 특히 흥미로웠던 것은 레포 금리와 역레포 금리의 관계였습니다. 이 메커니즘을 이해하면서 경제 이론을 중앙은행의 실제 운영과 연결하고, 금융 의사결정에서 유인이 얼마나 중요한지 깨달았습니다.
 
-<div class="fed-keywords">
+<hr class="journal-section-divider">
 
-**핵심어**
+### 키워드
+
+<div class="fed-keywords">
 
 `Federal Reserve` `FOMC` `Federal Funds Rate (FFR)` `IORB` `Open Market Operations` `SOMA` `Repo` `Reverse Repo` `기본 대출 금리` `Treasury Bills` `Rollover` `Reinvestment` `Ample Reserves` `Liquidity` `Counterparty` `Basis Point` `Economic Incentives` `통화정책 전달` `Inflation`
 
 </div>
 
-## 참고문헌
+### 참고문헌
 
 Nick Timiraos. (December 9, 2026). [*Fed Hikes Rates Again and Signals More Increases Are Likely.*](https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=Searchresults&pos=2&page=1) The Wall Street Journal. [동영상 출처](https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8).
 

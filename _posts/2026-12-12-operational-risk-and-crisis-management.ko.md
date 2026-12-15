@@ -25,8 +25,8 @@
 
 이 기사는 비판적으로 읽는 일의 중요성도 보여줍니다. 기업의 시스템 장애를 AI에 대한 더 넓은 우려와 연결하면 인과관계를 확립하지 않은 채 독자의 인식에 영향을 줄 수 있습니다.
 
----
+<hr class="journal-section-divider">
 
-**핵심어**
+### 키워드
 
 `Operational Risk` `Market Risk` `Business Continuity Management` `Stakeholder Management` `Information Asymmetry` `Decision-Making Flexibility`

@@ -30,15 +30,20 @@
 
 수학과 컴퓨팅의 기초를 다지면서 어텐션 메커니즘의 수학적 원리를 탐구하고, 궁극적으로 Python 구현을 통해 트랜스포머 구조를 재현해 보고 싶습니다.
 
-<p class="personal-aside"><em>와... “Attention Is All You Need.” 논문 제목이 정말 인상적이다...</em></p>
+<p class="personal-aside"><em>와... 어떻게 논문 제목을 이렇게 지을 수가 있지 ;;; Attention is All You Need ... 와우. ㅎㅎ</em></p>
 
-![윌로의 리딩 저널 사진](assets/images/attention%21.jpeg)
+<figure class="journal-aside-photo">
+<img src="assets/images/attention%21.jpeg" alt="파리 메트로의 손끼임 주의문구">
+<figcaption class="journal-photo-credit">파리 메트로에서 손끼임 주의문구 아떵시옹!!!</figcaption>
+</figure>
 
-**핵심어**
+<hr class="journal-section-divider">
+
+### 키워드
 
 `Sequence Transduction` `Attention Mechanism` `Transformer` `Architectural Innovation` `Parallelization` `Computational Efficiency` `Generalizability`
 
-## 참고문헌
+### 참고문헌
 
 Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). *Attention Is All You Need.*
 

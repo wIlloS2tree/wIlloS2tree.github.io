@@ -683,6 +683,12 @@ mjx-container[display=true] {
   opacity: .65;
 }
 
+/* Shared separation for the reading notes and their closing references. */
+.prose .journal-section-divider { margin:48px 0 36px; }
+.prose .journal-aside-photo { max-width:420px; margin:20px auto 28px; }
+.prose .journal-aside-photo img { display:block; width:100%; height:auto; }
+.prose .journal-aside-photo figcaption { display:block; margin-top:7px; font-size:9px; line-height:1.4; color:#a8a8a8; opacity:.65; }
+
 /* Monetary policy journal: scoped media and interactive figure */
 .prose .fed-video { display:block; width:100%; aspect-ratio:16/9; background:#171717; }
 .prose .fed-video ~ .journal-photo-credit { font-size:9px; color:#a0a0a0; }
@@ -711,7 +717,7 @@ mjx-container[display=true] {
 .prose .fed-arrow {text-align:center;font-size:24px;line-height:1.2;padding:10px 0;color:var(--muted);}
 .prose .fed-market {background:var(--secondary);padding:16px;border-radius:8px;}
 .prose .fed-rollover {border:0;padding:0;}
-.prose .fed-keywords {margin-top:48px;margin-bottom:28px;}
+.prose .fed-keywords {margin-top:0;margin-bottom:28px;}
 .prose .fed-keywords p {line-height:2.15;}
 .prose .fed-keywords code {font-size:10px;display:inline-block;line-height:1.5;padding:2px 5px;margin:2px 2px 2px 0;}
 .prose .fed-rate-model {border-color:var(--border);border-radius:12px;padding:20px;}

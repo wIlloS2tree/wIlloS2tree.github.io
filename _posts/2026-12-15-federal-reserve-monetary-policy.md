@@ -91,15 +91,17 @@ My most important takeaway is that the Federal Reserve does not simply dictate m
 
 What I found particularly interesting was the relationship between repo and reverse repo rates. Understanding this mechanism helped me connect economic theory with the actual operations of a central bank and recognize the importance of incentives in financial decision-making.
 
-<div class="fed-keywords">
+<hr class="journal-section-divider">
 
-**Keywords**
+### Keywords
+
+<div class="fed-keywords">
 
 `Federal Reserve` `FOMC` `Federal Funds Rate (FFR)` `IORB` `Open Market Operations` `SOMA` `Repo` `Reverse Repo` `Primary Credit Rate` `Treasury Bills` `Rollover` `Reinvestment` `Ample Reserves` `Liquidity` `Counterparty` `Basis Point` `Economic Incentives` `Monetary Policy Transmission` `Inflation`
 
 </div>
 
-## Reference
+### Reference
 
 Nick Timiraos. (December 9, 2026). [*Fed Hikes Rates Again and Signals More Increases Are Likely.*](https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=Searchresults&pos=2&page=1) The Wall Street Journal. [Video source](https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8).
 
