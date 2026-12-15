@@ -752,3 +752,9 @@ mjx-container[display=true] {
 .prose .fed-policy-value{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;}
 .prose .fed-directive{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0;}
 @media(max-width:480px){.prose .fed-directive{gap:8px}.prose .fed-policy-header{font-size:12px}.prose .fed-policy-header small{font-size:11px}}
+
+/* Approved video sizing for the Federal Reserve article only */
+.prose .fed-wsj-figure{width:100%;max-width:480px;margin:20px auto 28px;}
+.prose .fed-wsj-figure .fed-video{width:auto;max-width:100%;max-height:480px;height:auto;aspect-ratio:auto;margin:0 auto;object-fit:contain;}
+.prose .fed-press-figure{width:100%;margin:20px 0 28px;}
+.prose .fed-press-player iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;}
