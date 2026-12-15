@@ -10,7 +10,7 @@ Object.assign(messages.ko, {invalidIndex:'posts.json은 게시물 배열이어�
 Object.assign(messages.en, {invalidIndex:'posts.json must contain an array of entries.',invalidId:'An article ID is missing or duplicated.',invalidField:'Required article information is missing.',invalidCategory:'An article category is invalid.',invalidDate:'Article dates must be valid YYYY-MM-DD dates.',invalidFile:'Check the Markdown file path.',invalidTranslation:'Check the translation information.'});
 messages.ko.description='영어 읽기와 생각, 탐구를 위한 개인 아카이브.';
 messages.en.description='A personal archive for reading, reflection, and exploration.';
-messages.ko.aboutIntro='10년전에 경제학 전공하고 전혀 상관없는 일 하다가 다시 공부를 시작했습니다. 머리가 많이 굳어서 힘드네요 ㅎㅎ';
+messages.ko.aboutIntro='10년 전에 경제학을 전공하고 전혀 상관없는 일을 하다가 다시 공부를 시작했습니다. 머리가 많이 굳어서 힘드네요 ㅎㅎ';
 messages.en.aboutIntro='I majored in economics ten years ago, spent the years since doing something completely unrelated, and have now started studying again. My brain feels pretty rusty, so it’s been tough, haha.';
 messages.ko.aboutAi='근데 AI가 요약 정리해서 자동으로 써주는거라 이상할 수도 있습니다. 🤪';
 messages.en.aboutAi='But AI automatically writes and organizes the summaries, so things might come out a little odd. 🤪';
