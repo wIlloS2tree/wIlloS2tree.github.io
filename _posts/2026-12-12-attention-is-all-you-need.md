@@ -1,6 +1,6 @@
 [![The Transformer architecture](https://arxiv.org/html/1706.03762v7/Figures/ModalNet-21.png)](https://arxiv.org/pdf/1706.03762)
 
-*Figure source: Vaswani et al. (2017), Attention Is All You Need.*
+<figcaption class="journal-photo-credit">Figure source: Vaswani et al. (2017), <em>Attention Is All You Need.</em></figcaption>
 
 ## Anatomy of the Abstract
 
