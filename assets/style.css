@@ -681,3 +681,13 @@ mjx-container[display=true] {
   color: #a8a8a8;
   opacity: .65;
 }
+
+/* Monetary policy journal: scoped media and interactive figure */
+.prose .fed-video { display:block; width:100%; aspect-ratio:16/9; background:#171717; }
+.prose .fed-video ~ .journal-photo-credit { font-size:9px; color:#a0a0a0; }
+.prose .fed-rate-model { border:1px solid #cbd5e1; border-radius:8px; padding:16px; margin:16px 0; }
+.prose .fed-rate-graph { position:relative; height:210px; margin:24px 0; background:linear-gradient(to bottom,transparent 30.77%,#4879b915 30.77%,#4879b915 69.23%,transparent 69.23%); }
+.prose .fed-rate-line { position:absolute; width:100%; border-top:1px solid #4879b9; font-size:12px; }
+.prose .fed-rate-marker { position:absolute; right:4px; transform:translateY(-50%); background:#243449; color:white; padding:3px 6px; border-radius:4px; font-size:12px; }
+.prose .fed-rate-model input { width:100%; display:block; }
+.prose .fed-rate-model output { font-weight:bold; }
