@@ -2,6 +2,11 @@
 
 **Source article:** [A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days](https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?reflink=desktopwebshare_permalink)
 
+<figure class="journal-article-figure">
+  <img src="https://images.wsj.net/im-17371343?width=700&amp;size=1.499&amp;pixel_ratio=2" alt="Deanna Strable, chief executive officer of Principal Financial Group" loading="lazy">
+  <figcaption>Deanna Strable, chief executive officer of Principal · AARON SCHWARTZ/BLOOMBERG NEWS</figcaption>
+</figure>
+
 ## Risk Management
 
 Principal Financial Group’s system outage illustrates how operational risk can extend beyond a financial institution to its customers and business partners. Even if underlying assets remain secure, restricted account access can prevent investors from managing their exposure to market risk, potentially resulting in financial losses and missed investment opportunities.
