@@ -71,11 +71,11 @@ A repo is economically similar to a secured loan. In the Fed's repo operations, 
 The Desk can purchase Treasury bills and, if necessary, other Treasury securities with remaining maturities of three years or less to maintain ample reserves. Treasury principal is rolled over at auction, while agency securities principal is reinvested in Treasury bills.
 
 <div class="fed-figure fed-rollover">
-<div class="fed-card fed-center"><strong>Existing Treasury Securities</strong><b>USD 100M</b></div>
+<div class="fed-card fed-center"><strong>Existing Treasury Securities</strong><b>$100M</b></div>
 <div class="fed-arrow">↓<small>Maturity</small></div>
-<div class="fed-card fed-center"><strong>Principal Payment</strong><b>USD 100M</b></div>
+<div class="fed-card fed-center"><strong>Principal Payment</strong><b>$100M</b></div>
 <div class="fed-arrow">↓<small>Rollover at Auction</small></div>
-<div class="fed-card fed-center"><strong>New Treasury Securities</strong><b>USD 100M</b></div>
+<div class="fed-card fed-center"><strong>New Treasury Securities</strong><b>$100M</b></div>
 </div>
 
 <figcaption class="journal-photo-credit">Figure 5. Hypothetical rollover of USD 100 million.</figcaption>
