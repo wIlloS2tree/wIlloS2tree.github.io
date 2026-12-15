@@ -30,6 +30,16 @@ Immersion은 정점을 정점으로, 간선을 대응하는 정점들을 연결�
 
 어떤 토너먼트 집합의 원소도 부분 토너먼트로 포함하지 않는 토너먼트들의 색칠수에 공통 상한이 존재하면 그 집합을 Heroic Set이라고 한다. 저자는 모든 Hero를 구성한 선행 연구를 바탕으로 일반 Heroic Set에 관한 결과를 제시한다.
 
+## Willo's Insight 💬
+
+기존 개념의 확장, 정리의 증명과 한계 규명, 해결 가능한 특수한 경우의 탐색, 일반화라는 연구 방법을 살펴봤다. 이러한 접근은 금융수학과 최적화에도 적용된다.
+
+영어 자체보다 수학이 어려웠다. 학부 그래프 이론은 재미있었지만 전문적인 수학 연구와는 상당한 차이가 있었다. 시간을 충분히 들이면 더 이해할 수 있다고 생각한다. 무엇보다 초록 23문장을 끝까지 읽어서 뿌듯하다. 앞으로 금융공학과 양자 연구 초록도 읽어보고 싶다.
+
+<p class="personal-aside"><em>Heroic Set에 도착했을 때는 이미 뇌가 퇴근했다. ㅎㅎ</em></p>
+
+<hr class="journal-section-divider">
+
 ### 참고문헌
 
 Kim, I. (2013). *On Containment Relations in Directed Graphs.* Princeton University.
