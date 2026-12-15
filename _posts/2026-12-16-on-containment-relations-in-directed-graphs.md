@@ -113,4 +113,6 @@ Still, I think I could understand more of it given enough time (...in polynomial
 
 Kim, I. (2013). *On Containment Relations in Directed Graphs.* Ph.D. dissertation, Princeton University.
 
+[Princeton University – Dissertation Repository](https://arks.princeton.edu/ark:/88435/dsp012801pg46x)
+
 [Original PDF](https://theses-dissertations.princeton.edu/server/api/core/bitstreams/1a69323d-cf58-42e6-bc54-2f9afb362f4b/content)
