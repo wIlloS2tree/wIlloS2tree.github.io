@@ -33,3 +33,10 @@ Although economic theory provides a framework for understanding the potential co
 **Reference:** Robert Guest, Deputy Editor. *Vladimir Putin has gravely wounded his own country.* The Economist — This Week, December 10th, 2026 (Email Newsletter).
 
 **Related Cover Story:** [How Putin’s war is wrecking Russia](https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia)
+
+
+### Related Media
+
+- [Instagram post — related to The Economist reading](https://www.instagram.com/p/Dg2QOfhDoBR/)
+- [Instagram Reel — related to The Economist reading](https://www.instagram.com/reel/DgxHgQKsGKH/)
+- [Robert Guest discussion — YouTube](https://youtu.be/VTf3PI3Gips)
