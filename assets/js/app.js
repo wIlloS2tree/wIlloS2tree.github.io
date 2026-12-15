@@ -80,6 +80,31 @@ async function renderList(state, requestId) {
   $('#empty-text').textContent = filtered ? '검색어나 선택한 분야, 기간을 확인해 주세요.' : '첫 읽기 기록을 기다리고 있습니다.';
 }
 
+
+function mountFedStudy(root) {
+  const model = root.querySelector('.fed-rate-model');
+  if (model) {
+    const heading = document.createElement('strong'); heading.textContent = 'Interactive Model — Interest Rate Control';
+    const graph = document.createElement('div'); graph.className = 'fed-rate-graph';
+    const marker = document.createElement('span'); marker.className = 'fed-rate-marker';
+    for (const [label, rate] of [['Repo — 4.25%',4.25],['IORB — 4.15%',4.15],['Reverse Repo — 4.00%',4]]) {
+      const line = document.createElement('div'); line.className = 'fed-rate-line'; line.style.top = ((4.45-rate)/0.65*100)+'%'; line.textContent = label; graph.append(line);
+    }
+    graph.append(marker);
+    const label = document.createElement('label'); label.textContent = 'Hypothetical market rate ';
+    const value = document.createElement('output'); label.append(value);
+    const slider = document.createElement('input'); slider.type='range'; slider.min='3.8'; slider.max='4.45'; slider.step='0.01'; slider.value='4.10'; slider.setAttribute('aria-label','Hypothetical market rate');
+    const explanation = document.createElement('p');
+    const update = () => { const rate=Number(slider.value); value.textContent=rate.toFixed(2)+'%'; marker.style.top=((4.45-rate)/0.65*100)+'%'; marker.textContent=rate.toFixed(2)+'%'; explanation.textContent=rate>4.25?'Downward pressure: eligible borrowers may prefer Fed repo funding.':rate<4?'Upward pressure: eligible cash investors may prefer Fed reverse repo.':'Within the target range.'; };
+    slider.addEventListener('input',update); model.append(heading,graph,label,slider,explanation); update();
+  }
+  // Safari supports HLS natively. Other browsers retain the original-source link.
+  const video = root.querySelector('video.fed-video');
+  if (video && !video.canPlayType('application/vnd.apple.mpegurl')) {
+    const note=document.createElement('p'); note.className='journal-photo-credit'; note.textContent='HLS playback requires a compatible browser (such as Safari). Use the original video source link if playback is unavailable.'; video.after(note);
+  }
+}
+
 async function renderPost(post, requestId) {
   showView('post-view');
   document.title = post.title + ' · Reading Journal';
@@ -102,6 +127,7 @@ async function renderPost(post, requestId) {
   if (requestId !== renderId) return;
   // All article HTML is sanitized in renderMarkdown; metadata above uses textContent.
   $('#post-body').replaceChildren(renderMarkdown(body));
+  if (post.id === 'federal-reserve-monetary-policy') mountFedStudy($('#post-body'));
   $('#post-body').querySelectorAll('a[target="_blank"]').forEach(link => { link.rel = 'noopener noreferrer'; });
   // Recreate familiar heading anchors without another Markdown plugin.
   const ids = new Set();
