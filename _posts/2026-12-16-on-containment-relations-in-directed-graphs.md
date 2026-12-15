@@ -103,6 +103,11 @@ Still, I think I could understand more of it given enough time (...in polynomial
 
 <p class="personal-aside"><em>By the time I reached heroic sets, my brain had already clocked out.</em></p>
 
+<figure class="journal-aside-photo">
+<img src="assets/images/how-my-professor-sees-me.gif" alt="How my professor sees me" width="320">
+<figcaption align="center"><em>(Sorry, Professor.)</em></figcaption>
+</figure>
+
 <hr class="journal-section-divider">
 
 ### Keywords
