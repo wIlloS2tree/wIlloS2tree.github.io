@@ -99,14 +99,14 @@ Immersion은 정점을 정점으로, 간선을 대응하는 정점들을 연결�
 
 어려운 건 영어보다 수학이었습니다. 학부 이산수학 수업에서 그래프 이론을 정말 재밌게 공부했는데 그것과는 차원이 다르다는 것을... 느꼈네요. 특히 Immersion과 Heroic Set 부분에서 한참 뇌가 멈췄습니다. ㅎㅎ;;;
 
-그래도 시간을 충분히(....in polynomial time ㅎㅎ) 들이면 더 이해할 수 있을 것 같아요. 포기하지 않고 수학적 개념까지 생각해보며 초록이라도 끝까지 읽었다는 게 일단 뿌듯합니다.
-
 <p class="personal-aside"><em>Heroic Set에 도착했을 때는 이미 뇌가 퇴근했습니다.</em></p>
 
 <figure class="journal-aside-photo professor-reaction">
 <img src="assets/images/how-my-professor-sees-me.gif" alt="How my professor sees me" width="320">
 <figcaption align="left"><em>(교수님 죄송합니다)</em></figcaption>
 </figure>
+
+그래도 시간을 충분히(....in polynomial time ㅎㅎ) 들이면 더 이해할 수 있을 것 같아요. 포기하지 않고 수학적 개념까지 생각해보며 초록이라도 끝까지 읽었다는 게 일단 뿌듯합니다.
 
 <hr class="journal-section-divider">
 
