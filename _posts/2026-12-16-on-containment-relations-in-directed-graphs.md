@@ -2,7 +2,7 @@
 
 *Graph Theory · Applied Mathematics · Ph.D. Dissertation*
 
-<table class="graph-publication-details"><thead><tr><th colspan="2">Publication Details</th></tr></thead><tbody>
+<table class="graph-publication-details"><colgroup><col class="graph-meta-label"><col></colgroup><thead><tr><th colspan="2">Publication Details</th></tr></thead><tbody>
 <tr><td>Author</td><td>Ilhee Kim</td></tr>
 <tr><td>Institution</td><td>Princeton University</td></tr>
 <tr><td>Program</td><td>Applied and Computational Mathematics</td></tr>
@@ -41,6 +41,16 @@ Immersions map vertices to vertices and edges to pairwise edge-disjoint directed
 ### 5. Subtournaments
 
 A set of tournaments is heroic if tournaments containing none of its members as a subtournament have bounded chromatic number. Building on previous work constructing all heroes, the author presents results on general heroic sets.
+
+## Research Methodology
+
+*My own analysis of the research approaches reflected in the abstract.*
+
+- Extension of existing concepts
+- Proof of mathematical properties
+- Identification of the scope and limitations of results
+- Exploration of tractable special cases
+- Generalization of previous results
 
 ## Mathematical Concepts
 
@@ -82,18 +92,6 @@ Paths may share vertices but cannot share edges.
 $$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$$
 
 Each unordered pair of vertices contributes exactly one directed edge.
-
-## Research Methodology
-
-*My own analysis of the research approaches reflected in the abstract.*
-
-- Extension of existing concepts
-- Proof of mathematical properties
-- Identification of the scope and limitations of results
-- Exploration of tractable special cases
-- Generalization of previous results
-
-These approaches also matter in financial mathematics and optimization.
 
 ## Willo's Insight 💬
 
