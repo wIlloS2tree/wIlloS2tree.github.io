@@ -101,7 +101,19 @@ function mountFedStudy(root) {
     const update=()=>{const rate=Number(slider.value), y=156-(rate-4)*320;dot.setAttribute('cy',y);dotLabel.setAttribute('y',y+4);dotLabel.textContent=output.textContent=rate.toFixed(2)+'%';model.querySelector('.fed-status').textContent=rate>4.25?'Downward Pressure':rate<4?'Upward Pressure':'Within Target Range';model.querySelector('.fed-explanation').textContent=rate>4.25?"Eligible borrowers may prefer the Fed's repo facility to more expensive market funding.":rate<4?"Eligible cash investors may prefer the Fed's reverse repo facility to lower-yielding market alternatives.":"The hypothetical market rate is within the FOMC's target range.";};
     slider.addEventListener('input',update);update();
   }
+  const press=root.querySelector('.fed-press-player');
+  if(press){
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/WAB874uMY0o';
+    frame.title='Federal Reserve press conference';
+    frame.loading='lazy';
+    frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    press.append(frame);
+  }
   const video=root.querySelector('video.fed-video');
+  if(video){video.defaultMuted=true;video.muted=true;video.autoplay=true;video.playsInline=true;video.play().catch(()=>{});}
   if(video && !video.canPlayType('application/vnd.apple.mpegurl')){const note=document.createElement('p');note.className='journal-photo-credit';note.textContent='HLS playback requires a compatible browser (such as Safari). Use the original video source link if playback is unavailable.';video.after(note);}
 }
 
