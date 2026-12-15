@@ -1,8 +1,8 @@
 /** Page controller. This file connects URLs, data, and the existing HTML views. */
-import { SITE_ROOT, CATEGORY_NAMES, articleURL, loadIndex, loadMarkdown, searchPosts, renderMarkdown, safeSourceURL } from './posts.js';
-import { $, categoryLabel, dateLabel, initUI, buildArchive, selectMenu, setMenu, typesetMath } from './ui.js';
-import { localizedPost } from './posts.js';
-import { getLanguage, setLanguage, translateStatic, t } from './i18n.js';
+import { SITE_ROOT, CATEGORY_NAMES, articleURL, loadIndex, loadMarkdown, searchPosts, renderMarkdown, safeSourceURL } from './posts.js?v=2';
+import { $, categoryLabel, dateLabel, initUI, buildArchive, selectMenu, setMenu, typesetMath } from './ui.js?v=2';
+import { localizedPost } from './posts.js?v=2';
+import { getLanguage, setLanguage, translateStatic, t } from './i18n.js?v=2';
 import { localizeFed } from './fed-i18n.js';
 
 let posts = [];
@@ -222,6 +222,7 @@ async function start() {
   $('#language-toggle').addEventListener('click', () => {
     setLanguage(getLanguage() === 'ko' ? 'en' : 'ko');
     translateStatic();
+    $('#status').textContent = '';
     document.dispatchEvent(new Event('journal-language-change'));
     buildArchive(posts);
     setMenu(false);
