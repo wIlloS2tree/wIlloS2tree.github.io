@@ -30,6 +30,16 @@ Immersions map vertices to vertices and edges to pairwise edge-disjoint directed
 
 A set of tournaments is heroic if tournaments containing none of its members as a subtournament have bounded chromatic number. Building on previous work constructing all heroes, the author presents results on general heroic sets.
 
+## Willo's Insight 💬
+
+The dissertation illustrates extension, proof, limitations of theorems, tractable special cases, and generalization. These approaches also matter in financial mathematics and optimization.
+
+The English wasn't the hard part. The mathematics was. I enjoyed undergraduate graph theory, but this abstract showed me the difference between studying mathematics and conducting research. With enough time, I believe I could understand more of it. I am proud to have finished all 23 sentences and look forward to exploring financial engineering and quantum research.
+
+<p class="personal-aside"><em>By the time I reached heroic sets, my brain had already clocked out.</em></p>
+
+<hr class="journal-section-divider">
+
 ### Reference
 
 Kim, I. (2013). *On Containment Relations in Directed Graphs.* Princeton University.
