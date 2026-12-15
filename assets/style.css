@@ -671,3 +671,13 @@ mjx-container[display=true] {
   color: #a8a8a8;
   opacity: .65;
 }
+
+/* Same discreet credit style for standalone journal images */
+.prose .journal-photo-credit {
+  display: block;
+  margin-top: 7px;
+  font-size: 9px;
+  line-height: 1.4;
+  color: #a8a8a8;
+  opacity: .65;
+}
