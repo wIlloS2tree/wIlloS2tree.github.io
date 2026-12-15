@@ -91,7 +91,7 @@ FOMC는 정책 기조를 결정하고 뉴욕 연준의 공개시장 데스크에
 
 특히 흥미로웠던 것은 레포 금리와 역레포 금리의 관계였습니다. 이 메커니즘을 이해하면서 경제 이론을 중앙은행의 실제 운영과 연결하고, 금융 의사결정에서 유인이 얼마나 중요한지 깨달았습니다.
 
-<hr class="journal-section-divider">
+<hr class="journal-section-divider fed-section-divider">
 
 ### 키워드
 

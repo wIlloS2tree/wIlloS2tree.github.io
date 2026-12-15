@@ -685,6 +685,9 @@ mjx-container[display=true] {
 
 /* Shared separation for the reading notes and their closing references. */
 .prose .journal-section-divider { margin:48px 0 36px; }
+.prose .fed-section-divider { margin:64px 0 52px; }
+.prose .fed-section-divider + h3 { margin-top:0; margin-bottom:8px; }
+.prose .fed-section-divider + h3 + .fed-keywords p { margin-top:0; }
 .prose .journal-aside-photo { max-width:420px; margin:20px auto 28px; }
 .prose .journal-aside-photo img { display:block; width:100%; height:auto; }
 .prose .journal-aside-photo figcaption { display:block; margin-top:7px; font-size:9px; line-height:1.4; color:#a8a8a8; opacity:.65; }

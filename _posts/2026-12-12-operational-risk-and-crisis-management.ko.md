@@ -1,7 +1,3 @@
-*첫째 날 | 첫 번째 기사*
-
-**원문 기사:** [대형 401(k) 제공업체의 기술 장애로 고객 접속이 9일간 차단되다](https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?reflink=desktopwebshare_permalink)
-
 <figure class="journal-article-figure">
   <img src="https://images.wsj.net/im-17371343?width=700&amp;size=1.499&amp;pixel_ratio=2" alt="프린시펄 파이낸셜 그룹 최고경영자 디애나 스트레이블" loading="lazy">
   <figcaption>프린시펄 최고경영자 디애나 스트레이블 · AARON SCHWARTZ/BLOOMBERG NEWS</figcaption>
@@ -30,3 +26,7 @@
 ### 키워드
 
 `Operational Risk` `Market Risk` `Business Continuity Management` `Stakeholder Management` `Information Asymmetry` `Decision-Making Flexibility`
+
+### 원문 기사
+
+[대형 401(k) 제공업체의 기술 장애로 고객 접속이 9일간 차단되다](https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?reflink=desktopwebshare_permalink)

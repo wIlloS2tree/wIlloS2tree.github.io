@@ -91,7 +91,7 @@ My most important takeaway is that the Federal Reserve does not simply dictate m
 
 What I found particularly interesting was the relationship between repo and reverse repo rates. Understanding this mechanism helped me connect economic theory with the actual operations of a central bank and recognize the importance of incentives in financial decision-making.
 
-<hr class="journal-section-divider">
+<hr class="journal-section-divider fed-section-divider">
 
 ### Keywords
 

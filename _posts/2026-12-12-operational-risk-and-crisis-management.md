@@ -1,7 +1,3 @@
-*Day 001 | Article 01*
-
-**Source article:** [A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days](https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?reflink=desktopwebshare_permalink)
-
 <figure class="journal-article-figure">
   <img src="https://images.wsj.net/im-17371343?width=700&amp;size=1.499&amp;pixel_ratio=2" alt="Deanna Strable, chief executive officer of Principal Financial Group" loading="lazy">
   <figcaption>Deanna Strable, chief executive officer of Principal · AARON SCHWARTZ/BLOOMBERG NEWS</figcaption>
@@ -30,3 +26,7 @@ The article also illustrates the importance of critical reading. Connecting corp
 ### Keywords
 
 `Operational Risk` `Market Risk` `Business Continuity Management` `Stakeholder Management` `Information Asymmetry` `Decision-Making Flexibility`
+
+### Source Article
+
+[A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days](https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?reflink=desktopwebshare_permalink)
