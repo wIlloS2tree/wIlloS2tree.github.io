@@ -9,9 +9,12 @@
 
 On December 9, 2026, the FOMC unanimously raised its federal funds rate target range by 25 basis points to 4.00–4.25%. The Federal Reserve implements this stance through administered rates, market operations and securities portfolio management.
 
-| Federal Funds Target | Inflation Target | FOMC Vote | Effective Date |
-| --- | --- | --- | --- |
-| 4.00–4.25% (+25 bps) | 2.00% | 12–0 | Dec 10, 2026 |
+<div class="fed-kpis">
+<div><small>Federal Funds Target</small><strong>4.00–4.25%</strong><small>+25 basis points</small></div>
+<div><small>Inflation Target</small><strong>2.00%</strong><small>Price stability</small></div>
+<div><small>FOMC Vote</small><strong>12–0</strong><small>Unanimous decision</small></div>
+<div><small>Implementation Date</small><strong>Dec 10</strong><small>2026</small></div>
+</div>
 
 ## Economic Background
 
@@ -25,7 +28,25 @@ The Wall Street Journal reported that the increase was the second in three month
 
 The FOMC determines the policy stance and directs the New York Fed's Open Market Desk. The Board of Governors establishes key administered rates. The Desk executes transactions in the System Open Market Account (SOMA).
 
-![Monetary policy implementation framework](assets/images/fed-framework.svg)
+<div class="fed-figure">
+<div class="fed-grid">
+<div class="fed-card fed-center"><strong>FOMC</strong><small>Policy Decision</small><hr><small>Federal Funds Target</small><b class="fed-blue">4.00–4.25%</b></div>
+<div class="fed-card fed-center"><strong>Board of Governors</strong><small>Administered Rates</small><hr><small>IORB</small><b>4.15%</b><small>Primary Credit Rate</small><b>4.25%</b></div>
+</div>
+<div class="fed-directive">↓ <small>Policy Directive</small></div>
+<div class="fed-card">
+<div class="fed-center"><strong>Federal Reserve Bank of New York</strong><b>Open Market Desk</b><small>Market Operations · SOMA</small></div>
+<hr>
+<div class="fed-row"><div><strong>Standing Overnight Repo</strong><small>Liquidity Injection</small></div><b class="fed-green">4.25%</b></div>
+<hr>
+<div class="fed-row"><div><strong>Overnight Reverse Repo</strong><small>Liquidity Absorption</small></div><b class="fed-blue">4.00%</b></div>
+<small>Daily limit: USD 160 billion per counterparty</small>
+<hr>
+<strong>Securities Portfolio Management</strong><small>Treasury purchases, rollover of maturing securities, and reinvestment of principal payments.</small>
+</div>
+<div class="fed-arrow">↓<small>Monetary Policy Transmission</small></div>
+<div class="fed-market fed-center"><strong>Financial Markets</strong><small>Short-term interest rates · Liquidity · Bank reserves</small></div>
+</div>
 
 <figcaption class="journal-photo-credit">Figure 2. Institutional framework based on the Federal Reserve's December 9 implementation note.</figcaption>
 
@@ -49,7 +70,13 @@ A repo is economically similar to a secured loan. In the Fed's repo operations, 
 
 The Desk can purchase Treasury bills and, if necessary, other Treasury securities with remaining maturities of three years or less to maintain ample reserves. Treasury principal is rolled over at auction, while agency securities principal is reinvested in Treasury bills.
 
-![Illustrative rollover process](assets/images/fed-rollover.svg)
+<div class="fed-figure fed-rollover">
+<div class="fed-card fed-center"><strong>Existing Treasury Securities</strong><b>USD 100M</b></div>
+<div class="fed-arrow">↓<small>Maturity</small></div>
+<div class="fed-card fed-center"><strong>Principal Payment</strong><b>USD 100M</b></div>
+<div class="fed-arrow">↓<small>Rollover at Auction</small></div>
+<div class="fed-card fed-center"><strong>New Treasury Securities</strong><b>USD 100M</b></div>
+</div>
 
 <figcaption class="journal-photo-credit">Figure 5. Hypothetical rollover of USD 100 million.</figcaption>
 
@@ -61,9 +88,13 @@ My most important takeaway is that the Federal Reserve does not simply dictate m
 
 What I found particularly interesting was the relationship between repo and reverse repo rates. Understanding this mechanism helped me connect economic theory with the actual operations of a central bank and recognize the importance of incentives in financial decision-making.
 
+<div class="fed-keywords">
+
 **Keywords**
 
 `Federal Reserve` `FOMC` `Federal Funds Rate (FFR)` `IORB` `Open Market Operations` `SOMA` `Repo` `Reverse Repo` `Primary Credit Rate` `Treasury Bills` `Rollover` `Reinvestment` `Ample Reserves` `Liquidity` `Counterparty` `Basis Point` `Economic Incentives` `Monetary Policy Transmission` `Inflation`
+
+</div>
 
 ## Reference
 
