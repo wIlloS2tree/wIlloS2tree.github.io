@@ -738,8 +738,8 @@ mjx-container[display=true] {
 .prose .fed-slider-label,.prose .fed-slider-marks{display:flex;justify-content:space-between;align-items:center;}
 .prose .fed-slider-label output{color:var(--text);font-size:14px;}
 .prose .fed-rate-model input{appearance:none;height:14px;border-radius:99px;background:var(--secondary);margin:12px 0 5px;}
-.prose .fed-rate-model input::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:var(--text);}
-.prose .fed-rate-model input::-moz-range-thumb{width:17px;height:17px;border:0;border-radius:50%;background:var(--text);}
+.prose .fed-rate-model input::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:#64748B;}
+.prose .fed-rate-model input::-moz-range-thumb{width:17px;height:17px;border:0;border-radius:50%;background:#64748B;}
 .prose .fed-rate-model hr{margin:16px 0;}
 .prose .fed-rate-model .fed-explanation{font-size:13px;}
 .prose .fed-keywords code{font-size:13px;display:inline;line-height:1.65;padding:2px 4px;margin:0;}
