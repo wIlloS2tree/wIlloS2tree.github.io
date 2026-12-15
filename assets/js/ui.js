@@ -1,6 +1,6 @@
 /** Shared interface behavior: theme, sidebar, archive menus, and mathematics. */
-import { CATEGORY_NAMES, SITE_ROOT } from './posts.js?v=3';
-import { getLanguage, t } from './i18n.js?v=3';
+import { CATEGORY_NAMES, SITE_ROOT } from './posts.js?v=4';
+import { getLanguage, t } from './i18n.js?v=4';
 
 export const $ = selector => document.querySelector(selector);
 export const categoryLabel = category => ({'Economics & Finance':t('economy'),Society:t('society'),'Mathematics & Technology':t('math')})[category] || category;

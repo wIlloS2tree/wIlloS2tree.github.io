@@ -1,8 +1,8 @@
 /** Page controller. This file connects URLs, data, and the existing HTML views. */
-import { SITE_ROOT, CATEGORY_NAMES, articleURL, loadIndex, loadMarkdown, searchPosts, renderMarkdown, safeSourceURL } from './posts.js?v=3';
-import { $, categoryLabel, dateLabel, initUI, buildArchive, selectMenu, setMenu, typesetMath } from './ui.js?v=3';
-import { localizedPost } from './posts.js?v=3';
-import { getLanguage, setLanguage, translateStatic, t } from './i18n.js?v=3';
+import { SITE_ROOT, CATEGORY_NAMES, articleURL, loadIndex, loadMarkdown, searchPosts, renderMarkdown, safeSourceURL } from './posts.js?v=4';
+import { $, categoryLabel, dateLabel, initUI, buildArchive, selectMenu, setMenu, typesetMath } from './ui.js?v=4';
+import { localizedPost } from './posts.js?v=4';
+import { getLanguage, setLanguage, translateStatic, t } from './i18n.js?v=4';
 import { localizeFed } from './fed-i18n.js';
 
 let posts = [];

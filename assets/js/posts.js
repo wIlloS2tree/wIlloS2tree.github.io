@@ -1,7 +1,7 @@
 /** Read the JSON index and Markdown. No build step or YAML library is needed. */
 import { Marked } from '../vendor/marked.esm.js';
 import DOMPurify from '../vendor/purify.es.mjs';
-import { getLanguage, t } from './i18n.js?v=3';
+import { getLanguage, t } from './i18n.js?v=4';
 
 export const SITE_ROOT = new URL('../../', import.meta.url);
 export const CATEGORY_NAMES = {
