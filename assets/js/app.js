@@ -1,3 +1,4 @@
+import { mountGraphStudy } from './graph-study.js';
 /** Page controller. This file connects URLs, data, and the existing HTML views. */
 import { SITE_ROOT, CATEGORY_NAMES, articleURL, loadIndex, loadMarkdown, searchPosts, renderMarkdown, safeSourceURL } from './posts.js?v=4';
 import { $, categoryLabel, dateLabel, initUI, buildArchive, selectMenu, setMenu, typesetMath } from './ui.js?v=4';
@@ -143,6 +144,7 @@ async function renderPost(post, requestId) {
   // All article HTML is sanitized in renderMarkdown; metadata above uses textContent.
   $('#post-body').replaceChildren(renderMarkdown(body));
   if (post.id === 'federal-reserve-monetary-policy') { mountFedStudy($('#post-body')); localizeFed($('#post-body'), getLanguage()); }
+  if (post.id === 'on-containment-relations-in-directed-graphs') mountGraphStudy($('#post-body'), getLanguage());
   $('#post-body').querySelectorAll('a[target="_blank"]').forEach(link => { link.rel = 'noopener noreferrer'; });
   // Recreate familiar heading anchors without another Markdown plugin.
   const ids = new Set();
