@@ -57,37 +57,49 @@ A set of tournaments is heroic if tournaments containing none of its members as 
 | Chromatic number | Minimum colors needed to avoid monochromatic cyclic triangles in a tournament. |
 | Heroic set | A set of forbidden subtournaments whose avoidance uniformly bounds chromatic number. |
 
-## Selected Mathematical Notations
+## Mathematical Notation
 
 **Well-Quasi-Ordering**
 
-$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$
+$$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$$
 
 Every infinite sequence in the quasi-ordered class contains a comparable pair in the indicated order.
 
 **Strong Connectivity**
 
-$\forall u,v\in V,\quad u\leadsto v$
+$$\forall u,v\in V,\quad u\leadsto v$$
 
 Every vertex can reach every other vertex.
 
 **Pairwise Edge-Disjoint Paths**
 
-$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$
+$$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$$
 
 Paths may share vertices but cannot share edges.
 
 **Number of Edges in a Tournament**
 
-$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$
+$$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$$
 
 Each unordered pair of vertices contributes exactly one directed edge.
 
+## Research Methodology
+
+*My own analysis of the research approaches reflected in the abstract.*
+
+- Extension of existing concepts
+- Proof of mathematical properties
+- Identification of the scope and limitations of results
+- Exploration of tractable special cases
+- Generalization of previous results
+
+These approaches also matter in financial mathematics and optimization.
+
 ## Willo's Insight 💬
 
-The dissertation illustrates extension, proof, limitations of theorems, tractable special cases, and generalization. These approaches also matter in financial mathematics and optimization.
+The English wasn't the hard part. The mathematics was. I really enjoyed studying graph theory in my undergraduate discrete mathematics class, but this was on a whole different level... My brain pretty much froze when I got to immersions and heroic sets. Haha.
 
-The English wasn't the hard part. The mathematics was. I enjoyed undergraduate graph theory, but this abstract showed me the difference between studying mathematics and conducting research. With enough time, I believe I could understand more of it. I am proud to have finished all 23 sentences and look forward to exploring financial engineering and quantum research.
+Still, I think I could understand more of it given enough time (...in polynomial time, haha). For now, I'm proud that I didn't give up and read all the way through while thinking about the mathematical concepts along the way.
 
 <p class="personal-aside"><em>By the time I reached heroic sets, my brain had already clocked out.</em></p>
 
