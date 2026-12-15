@@ -653,3 +653,21 @@ mjx-container[display=true] {
   color: var(--muted);
   font-size: 0.95em;
 }
+
+/* Photo and discreet source credit in journal articles */
+.prose .journal-article-figure {
+  margin: 20px 0 28px;
+}
+.prose .journal-article-figure img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+}
+.prose .journal-article-figure figcaption {
+  margin-top: 7px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--muted);
+  opacity: .78;
+}
