@@ -6,12 +6,12 @@
     "category": "Mathematics & Technology",
     "source": "Ilhee Kim · Princeton University (2013)",
     "source_url": "https://theses-dissertations.princeton.edu/server/api/core/bitstreams/1a69323d-cf58-42e6-bc54-2f9afb362f4b/content",
-    "excerpt": "Four research contributions in directed graph theory, with interactive mathematical examples.",
+    "excerpt": "A five-paragraph summary of the dissertation abstract on directed graph containment relations.",
     "file": "_posts/2026-12-16-on-containment-relations-in-directed-graphs.md",
     "translations": {
       "ko": {
         "title": "유향 그래프의 포함 관계에 관하여",
-        "excerpt": "유향 그래프 이론의 네 가지 연구 결과와 인터랙티브 수학 예시.",
+        "excerpt": "유향 그래프의 포함 관계에 관한 학위 논문 초록 다섯 문단 요약.",
         "file": "_posts/2026-12-16-on-containment-relations-in-directed-graphs.ko.md"
       }
     }
