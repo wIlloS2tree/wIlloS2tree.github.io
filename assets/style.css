@@ -691,3 +691,32 @@ mjx-container[display=true] {
 .prose .fed-rate-marker { position:absolute; right:4px; transform:translateY(-50%); background:#243449; color:white; padding:3px 6px; border-radius:4px; font-size:12px; }
 .prose .fed-rate-model input { width:100%; display:block; }
 .prose .fed-rate-model output { font-weight:bold; }
+
+/* Refined figures, scoped to the monetary policy article */
+.prose .fed-kpis,.prose .fed-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+.prose .fed-kpis {margin:24px 0;gap:22px;}
+.prose .fed-kpis strong {display:block;font-size:clamp(19px,3vw,27px);line-height:1.3;font-weight:600;font-variant-numeric:tabular-nums;}
+.prose .fed-kpis small,.prose .fed-figure small {display:block;color:var(--muted);font-size:12px;line-height:1.5;}
+.prose .fed-figure {border:1px solid var(--border);border-radius:12px;padding:16px;margin:18px 0 8px;}
+.prose .fed-card {border:1px solid var(--border);border-radius:9px;padding:16px;min-width:0;}
+.prose .fed-center {text-align:center;display:flex;flex-direction:column;gap:4px;justify-content:center;}
+.prose .fed-figure b {font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;}
+.prose .fed-figure hr {margin:12px 0;width:100%;}
+.prose .fed-row {display:flex;justify-content:space-between;align-items:center;gap:12px;}
+.prose .fed-blue {color:#4879b9;}
+.prose .fed-green {color:#269780;}
+.prose .fed-directive {padding:8px 0 8px 20%;font-size:24px;line-height:1.2;}
+.prose .fed-directive small {display:inline;}
+.prose .fed-arrow {text-align:center;font-size:24px;line-height:1.2;padding:10px 0;color:var(--muted);}
+.prose .fed-market {background:var(--secondary);padding:16px;border-radius:8px;}
+.prose .fed-rollover {border:0;padding:0;}
+.prose .fed-keywords {margin-top:48px;margin-bottom:28px;}
+.prose .fed-keywords p {line-height:2.15;}
+.prose .fed-keywords code {font-size:10px;display:inline-block;line-height:1.5;padding:2px 5px;margin:2px 2px 2px 0;}
+.prose .fed-rate-model {border-color:var(--border);border-radius:12px;padding:20px;}
+.prose .fed-rate-graph {height:245px;margin:32px 12px;}
+.prose .fed-rate-line:nth-child(1) {border-color:#269780;color:#269780;}
+.prose .fed-rate-line:nth-child(2) {border-top-style:dashed;border-color:#8975b5;color:#8975b5;}
+.prose .fed-rate-line:nth-child(3) {border-color:#4879b9;color:#4879b9;}
+.prose .fed-rate-model input {accent-color:#4879b9;}
+@media(max-width:480px){.prose .fed-figure{padding:10px}.prose .fed-card{padding:10px}.prose .fed-grid{gap:8px}.prose .fed-figure b{font-size:17px}}
