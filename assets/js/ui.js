@@ -1,9 +1,10 @@
 /** Shared interface behavior: theme, sidebar, archive menus, and mathematics. */
 import { CATEGORY_NAMES, SITE_ROOT } from './posts.js';
+import { getLanguage, t } from './i18n.js';
 
 export const $ = selector => document.querySelector(selector);
-export const categoryLabel = category => CATEGORY_NAMES[category] || category;
-export const dateLabel = date => date.replace(/^(\d{4})-(\d{2})-(\d{2})$/, '$1년 $2월 $3일');
+export const categoryLabel = category => ({'Economics & Finance':t('economy'),Society:t('society'),'Mathematics & Technology':t('math')})[category] || category;
+export const dateLabel = date => t('date')(date);
 
 export function icon(name) {
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -23,7 +24,7 @@ export function initUI() {
   const themeButton = $('#theme-toggle');
   function themeLabel() {
     const dark = document.documentElement.dataset.theme === 'dark';
-    themeButton.setAttribute('aria-label', dark ? '라이트 모드로 전환' : '다크 모드로 전환');
+    themeButton.setAttribute('aria-label', dark ? t('themeLight') : t('themeDark'));
     themeButton.setAttribute('aria-pressed', String(dark));
   }
   themeLabel();
@@ -33,6 +34,7 @@ export function initUI() {
     try { localStorage.setItem('reading-journal-theme', theme); } catch {}
     themeLabel();
   });
+  document.addEventListener('journal-language-change', themeLabel);
 
   const toggle = $('#menu-toggle');
   toggle.addEventListener('click', () => setMenu(!document.body.classList.contains('sidebar-open'), true));
@@ -53,7 +55,7 @@ export function initUI() {
 export function setMenu(open, restoreFocus = false) {
   document.body.classList.toggle('sidebar-open', open);
   $('#menu-toggle').setAttribute('aria-expanded', String(open));
-  $('#menu-toggle').setAttribute('aria-label', open ? '탐색 메뉴 닫기' : '탐색 메뉴 열기');
+  $('#menu-toggle').setAttribute('aria-label', open ? t('menuClose') : t('menuOpen'));
   $('#menu-scrim').hidden = !open;
   if (open) $('#sidebar a').focus();
   else if (restoreFocus) $('#menu-toggle').focus();
@@ -68,13 +70,13 @@ export function buildArchive(posts) {
     const details = document.createElement('details');
     details.className = 'archive-year'; details.open = true;
     const summary = document.createElement('summary');
-    const label = document.createElement('span'); label.textContent = year + '년';
+    const label = document.createElement('span'); label.textContent = t('yearLabel')(year);
     const count = document.createElement('span'); count.className = 'nav-count'; count.textContent = yearPosts.length;
     summary.append(icon('chevron'), icon('calendar'), label, count);
     const months = document.createElement('div'); months.className = 'months';
-    months.append(archiveLink('연도 전체', 'year', year));
+    months.append(archiveLink(t('wholeYear'), 'year', year));
     for (const month of [...new Set(yearPosts.map(post => post.date.slice(0, 7)))].sort().reverse()) {
-      const link = archiveLink(Number(month.slice(5)) + '월', 'month', month);
+      const link = archiveLink(t('monthLabel')(month), 'month', month);
       const total = document.createElement('span'); total.className = 'nav-count';
       total.textContent = yearPosts.filter(post => post.date.startsWith(month)).length;
       link.append(total); months.append(link);
@@ -121,7 +123,7 @@ export async function typesetMath(element, isCurrent = () => true) {
       const script = document.createElement('script');
       script.src = 'https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js';
       script.onload = () => window.MathJax.startup.promise.then(resolve, reject);
-      script.onerror = () => reject(new Error('수식 표시 도구를 불러오지 못했습니다.'));
+      script.onerror = () => reject(new Error(t('mathError')));
       document.head.append(script);
     });
   }

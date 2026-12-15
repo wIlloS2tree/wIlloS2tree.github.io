@@ -1,6 +1,9 @@
 /** Page controller. This file connects URLs, data, and the existing HTML views. */
 import { SITE_ROOT, CATEGORY_NAMES, articleURL, loadIndex, loadMarkdown, searchPosts, renderMarkdown, safeSourceURL } from './posts.js';
 import { $, categoryLabel, dateLabel, initUI, buildArchive, selectMenu, setMenu, typesetMath } from './ui.js';
+import { localizedPost } from './posts.js';
+import { getLanguage, setLanguage, translateStatic, t } from './i18n.js';
+import { localizeFed } from './fed-i18n.js';
 
 let posts = [];
 let renderId = 0; // Prevent a slow search or article request from replacing a newer screen.
@@ -21,9 +24,9 @@ function readState() {
 
 function listTitle(state) {
   if (state.category) return categoryLabel(state.category);
-  if (state.month) return state.month.slice(0, 4) + '년 ' + Number(state.month.slice(5)) + '월 기록';
-  if (state.year) return state.year + '년 기록';
-  return '전체 기록';
+  if (state.month) return t('month')(state.month);
+  if (state.year) return t('year')(state.year);
+  return t('all');
 }
 
 function showView(id) {
@@ -34,19 +37,19 @@ function showError(error) {
   showView('error-view');
   $('#error-message').textContent = error.message;
   $('#entries').setAttribute('aria-busy', 'false');
-  document.title = '불러오기 오류 · Reading Journal';
+  document.title = t('error') + ' · Reading Journal';
 }
 
 function sourceLabel(post) {
-  return post.source || post.source_name || (/^(데모|DEMO)/.test(post.title) ? '데모 학습 기록' : '');
+  return post.source || post.source_name || (/^(데모|DEMO)/.test(post.title) ? t('demo') : '');
 }
 
 function createCard(post) {
   const card = $('#card-template').content.firstElementChild.cloneNode(true);
   card.href = articleURL(post.id);
   card.querySelector('.category-pill').textContent = categoryLabel(post.category);
-  card.querySelector('h2').textContent = post.title;
-  card.querySelector('.excerpt').textContent = post.excerpt;
+  card.querySelector('h2').textContent = localizedPost(post).title;
+  card.querySelector('.excerpt').textContent = localizedPost(post).excerpt;
   const source = sourceLabel(post);
   card.querySelector('.card-source').textContent = source;
   card.querySelector('.source-separator').hidden = !source;
@@ -65,19 +68,19 @@ async function renderList(state, requestId) {
     (!state.year || post.date.startsWith(state.year)) && (!state.month || post.date.startsWith(state.month)));
   $('#entries').setAttribute('aria-busy', 'true');
   if (state.query.trim()) {
-    $('#status').textContent = '본문을 검색하고 있습니다.';
+    $('#status').textContent = t('searching');
     matches = await searchPosts(matches, state.query);
   }
   if (requestId !== renderId) return;
   matches.sort((a, b) => state.sort === 'asc' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
   $('#entries').replaceChildren(...matches.map(createCard));
   $('#entries').setAttribute('aria-busy', 'false');
-  $('#count').textContent = '총 ' + matches.length + '개의 읽기 기록';
-  $('#status').textContent = '검색 결과 ' + matches.length + '편';
+  $('#count').textContent = t('count')(matches.length);
+  $('#status').textContent = t('results')(matches.length);
   $('#empty').hidden = matches.length !== 0;
   const filtered = !!(state.category || state.year || state.month || state.query.trim());
-  $('#empty-title').textContent = filtered ? '검색 결과가 없습니다' : '아직 기록이 없습니다';
-  $('#empty-text').textContent = filtered ? '검색어나 선택한 분야, 기간을 확인해 주세요.' : '첫 읽기 기록을 기다리고 있습니다.';
+  $('#empty-title').textContent = filtered ? t('noResults') : t('empty');
+  $('#empty-text').textContent = filtered ? t('noResultsText') : t('emptyText');
 }
 
 
@@ -98,7 +101,7 @@ function mountFedStudy(root) {
   if(model){
     model.innerHTML="<div class=\"fed-model-caption\">Interactive Model — Interest Rate Control</div><svg class=\"fed-svg\" viewBox=\"0 0 320 245\" role=\"img\" aria-label=\"Interactive interest rate corridor\"><rect x=\"48\" y=\"76\" width=\"224\" height=\"80\" fill=\"#4879b9\" fill-opacity=\".08\"/><line x1=\"48\" x2=\"272\" y1=\"76\" y2=\"76\" stroke=\"#269780\" stroke-width=\"2\"/><text x=\"48\" y=\"62\" fill=\"#269780\" font-size=\"12\" font-weight=\"bold\">Repo — 4.25%</text><text x=\"272\" y=\"62\" fill=\"#269780\" font-size=\"10\" text-anchor=\"end\">Upper bound*</text><line x1=\"48\" x2=\"272\" y1=\"108\" y2=\"108\" stroke=\"#8975b5\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"54\" y=\"101\" fill=\"#8975b5\" font-size=\"10\">IORB 4.15%</text><line x1=\"48\" x2=\"272\" y1=\"156\" y2=\"156\" stroke=\"#4879b9\" stroke-width=\"2\"/><text x=\"48\" y=\"175\" fill=\"#4879b9\" font-size=\"12\" font-weight=\"bold\">Reverse Repo — 4.00%</text><text x=\"48\" y=\"191\" fill=\"#4879b9\" font-size=\"10\">Lower bound*</text><circle class=\"fed-dot\" cx=\"228\" cy=\"124\" r=\"6\" fill=\"#64748B\"/><text class=\"fed-dot-label\" x=\"239\" y=\"128\" font-size=\"11\" fill=\"currentColor\" font-weight=\"bold\">4.10%</text></svg><div class=\"fed-slider-label\"><span>Hypothetical Market Rate</span><output>4.10%</output></div><input type=\"range\" min=\"3.8\" max=\"4.45\" step=\"0.01\" value=\"4.10\" aria-label=\"Hypothetical Market Rate\"><div class=\"fed-slider-marks\"><span>3.80%</span><span>4.10%</span><span>4.45%</span></div><hr><strong class=\"fed-status\"></strong><p class=\"fed-explanation\"></p>";
     const slider=model.querySelector('input'), dot=model.querySelector('.fed-dot'), dotLabel=model.querySelector('.fed-dot-label'), output=model.querySelector('output');
-    const update=()=>{const rate=Number(slider.value), y=156-(rate-4)*320;dot.setAttribute('cy',y);dotLabel.setAttribute('y',y+4);dotLabel.textContent=output.textContent=rate.toFixed(2)+'%';model.querySelector('.fed-status').textContent=rate>4.25?'Downward Pressure':rate<4?'Upward Pressure':'Within Target Range';model.querySelector('.fed-explanation').textContent=rate>4.25?"Eligible borrowers may prefer the Fed's repo facility to more expensive market funding.":rate<4?"Eligible cash investors may prefer the Fed's reverse repo facility to lower-yielding market alternatives.":"The hypothetical market rate is within the FOMC's target range.";};
+    const update=()=>{const rate=Number(slider.value), y=156-(rate-4)*320;dot.setAttribute('cy',y);dotLabel.setAttribute('y',y+4);dotLabel.textContent=output.textContent=rate.toFixed(2)+'%';const ko=getLanguage()==='ko';model.querySelector('.fed-status').textContent=rate>4.25?(ko?'하방 압력':'Downward Pressure'):rate<4?(ko?'상방 압력':'Upward Pressure'):(ko?'목표 범위 내':'Within Target Range');model.querySelector('.fed-explanation').textContent=rate>4.25?(ko?'적격 차입자는 비용이 더 높은 시장 자금 조달보다 연준의 레포 제도를 선호할 수 있습니다.':"Eligible borrowers may prefer the Fed's repo facility to more expensive market funding."):rate<4?(ko?'적격 현금 투자자는 수익률이 더 낮은 시장 대안보다 연준의 역레포 제도를 선호할 수 있습니다.':"Eligible cash investors may prefer the Fed's reverse repo facility to lower-yielding market alternatives."):(ko?'가상 시장금리가 FOMC의 목표 범위 안에 있습니다.':"The hypothetical market rate is within the FOMC's target range.");};
     slider.addEventListener('input',update);update();
   }
   const press=root.querySelector('.fed-press-player');
@@ -119,8 +122,8 @@ function mountFedStudy(root) {
 
 async function renderPost(post, requestId) {
   showView('post-view');
-  document.title = post.title + ' · Reading Journal';
-  $('#post-title').textContent = post.title;
+  document.title = localizedPost(post).title + ' · Reading Journal';
+  $('#post-title').textContent = localizedPost(post).title;
   $('#back-to-list').href = lastListURL;
   const time = document.createElement('time'); time.dateTime = post.date; time.textContent = dateLabel(post.date);
   const category = document.createElement('span'); category.textContent = categoryLabel(post.category);
@@ -131,15 +134,15 @@ async function renderPost(post, requestId) {
   const sourceURL = safeSourceURL(post.source_url);
   if (sourceURL) {
     const link = document.createElement('a'); link.className = 'source-link'; link.href = sourceURL;
-    link.rel = 'noopener noreferrer'; link.textContent = '원문 읽기'; $('#post-meta').append(link);
+    link.rel = 'noopener noreferrer'; link.textContent = t('source'); $('#post-meta').append(link);
   }
   window.MathJax?.typesetClear?.([$('#post-body')]);
-  $('#post-body').textContent = '본문을 불러오는 중입니다.';
+  $('#post-body').textContent = t('bodyLoading');
   const body = await loadMarkdown(post);
   if (requestId !== renderId) return;
   // All article HTML is sanitized in renderMarkdown; metadata above uses textContent.
   $('#post-body').replaceChildren(renderMarkdown(body));
-  if (post.id === 'federal-reserve-monetary-policy') mountFedStudy($('#post-body'));
+  if (post.id === 'federal-reserve-monetary-policy') { mountFedStudy($('#post-body')); localizeFed($('#post-body'), getLanguage()); }
   $('#post-body').querySelectorAll('a[target="_blank"]').forEach(link => { link.rel = 'noopener noreferrer'; });
   // Recreate familiar heading anchors without another Markdown plugin.
   const ids = new Set();
@@ -152,7 +155,7 @@ async function renderPost(post, requestId) {
   try {
     await typesetMath($('#post-body'), () => requestId === renderId);
   } catch (error) {
-    if (requestId === renderId) $('#status').textContent = error.message + ' 수식 원문은 계속 읽을 수 있습니다.';
+    if (requestId === renderId) $('#status').textContent = error.message + ' ' + t('mathFallback');
   }
   if (requestId === renderId && location.hash) {
     try { document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView(); } catch {}
@@ -166,10 +169,10 @@ async function renderRoute() {
   selectMenu(state, post);
   try {
     if (state.post) {
-      if (!post) throw new Error('요청하신 게시물을 찾을 수 없습니다.');
+      if (!post) throw new Error(t('missing'));
       await renderPost(post, requestId);
     } else if (state.about) {
-      showView('about'); document.title = '소개 · Reading Journal';
+      showView('about'); document.title = t('about') + ' · Reading Journal';
     } else {
       await renderList(state, requestId);
       if (new URLSearchParams(location.search).get('search') === '1') $('#search').focus();
@@ -215,6 +218,15 @@ function bindNavigation() {
 
 async function start() {
   initUI();
+  translateStatic();
+  $('#language-toggle').addEventListener('click', () => {
+    setLanguage(getLanguage() === 'ko' ? 'en' : 'ko');
+    translateStatic();
+    document.dispatchEvent(new Event('journal-language-change'));
+    buildArchive(posts);
+    setMenu(false);
+    void renderRoute();
+  });
   document.querySelectorAll('[data-home]').forEach(link => { link.href = SITE_ROOT; });
   $('#sidebar').querySelectorAll('a').forEach(link => { link.href = new URL(link.getAttribute('href'), SITE_ROOT); });
   $('#search-focus').href = new URL('?search=1', SITE_ROOT);

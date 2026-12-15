@@ -131,6 +131,7 @@ h2 {
   background:var(--secondary);
   color:var(--text);
 }
+#language-toggle { font: inherit; font-size: 11px; font-weight: 600; cursor: pointer; }
 .theme-sun {
   display:none;
 }

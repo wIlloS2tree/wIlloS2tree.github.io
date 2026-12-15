@@ -1,6 +1,7 @@
 /** Read the JSON index and Markdown. No build step or YAML library is needed. */
 import { Marked } from '../vendor/marked.esm.js';
 import DOMPurify from '../vendor/purify.es.mjs';
+import { getLanguage, t } from './i18n.js';
 
 export const SITE_ROOT = new URL('../../', import.meta.url);
 export const CATEGORY_NAMES = {
@@ -32,26 +33,31 @@ export function safeSourceURL(value) {
 
 export async function loadIndex() {
   const response = await fetch(new URL('data/posts.json', SITE_ROOT), { cache: 'no-cache' });
-  if (!response.ok) throw new Error('게시물 목록 파일을 읽을 수 없습니다.');
+  if (!response.ok) throw new Error(t('indexError'));
   const posts = await response.json();
-  if (!Array.isArray(posts)) throw new Error('posts.json은 게시물 배열이어야 합니다.');
+  if (!Array.isArray(posts)) throw new Error(t('invalidIndex'));
   const ids = new Set();
   for (const post of posts) {
     if (!post || typeof post.id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(post.id) || ids.has(post.id)) {
-      throw new Error('게시물 ID가 없거나 중복되어 있습니다.');
+      throw new Error(t('invalidId'));
     }
     ids.add(post.id);
     for (const field of ['title', 'category', 'file', 'date']) {
-      if (typeof post[field] !== 'string' || !post[field]) throw new Error('게시물의 필수 정보를 확인해 주세요.');
+      if (typeof post[field] !== 'string' || !post[field]) throw new Error(t('invalidField'));
     }
-    if (!Object.hasOwn(CATEGORY_NAMES, post.category)) throw new Error('게시물 분야의 내부 값을 확인해 주세요.');
+    if (!Object.hasOwn(CATEGORY_NAMES, post.category)) throw new Error(t('invalidCategory'));
     const validDate = /^\d{4}-\d{2}-\d{2}$/.test(post.date) &&
       !Number.isNaN(Date.parse(post.date)) && new Date(post.date).toISOString().slice(0, 10) === post.date;
-    if (!validDate) throw new Error('게시물 날짜는 YYYY-MM-DD 형식의 실제 날짜여야 합니다.');
+    if (!validDate) throw new Error(t('invalidDate'));
     const file = new URL(post.file, SITE_ROOT);
     if (!post.file.startsWith('_posts/') || !post.file.endsWith('.md') ||
         file.origin !== SITE_ROOT.origin || !file.pathname.startsWith(new URL('_posts/', SITE_ROOT).pathname) ||
-        file.search || file.hash) throw new Error('Markdown 경로를 확인해 주세요.');
+        file.search || file.hash) throw new Error(t('invalidFile'));
+    for (const translation of Object.values(post.translations || {})) {
+      if (!translation || typeof translation.title !== 'string' || typeof translation.excerpt !== 'string' || typeof translation.file !== 'string') throw new Error(t('invalidTranslation'));
+      const translatedFile = new URL(translation.file, SITE_ROOT);
+      if (!translation.file.startsWith('_posts/') || !translation.file.endsWith('.md') || translatedFile.origin !== SITE_ROOT.origin || !translatedFile.pathname.startsWith(new URL('_posts/', SITE_ROOT).pathname) || translatedFile.search || translatedFile.hash) throw new Error(t('invalidFile'));
+    }
     post.excerpt = typeof post.excerpt === 'string' ? post.excerpt : '';
   }
   return posts;
@@ -62,18 +68,24 @@ export function stripFrontMatter(markdown) {
   return markdown.replace(/^\uFEFF/, '').replace(/^---[ \t]*\r?\n[\s\S]*?\r?\n---[ \t]*(?:\r?\n|$)/, '');
 }
 
+export function localizedPost(post) {
+  const translation = post.translations?.[getLanguage()];
+  return translation ? { ...post, ...translation } : post;
+}
+
 export function loadMarkdown(post) {
-  if (!bodyCache.has(post.file)) {
-    const request = fetch(new URL(post.file, SITE_ROOT), { cache: 'no-cache' })
+  const file = localizedPost(post).file;
+  if (!bodyCache.has(file)) {
+    const request = fetch(new URL(file, SITE_ROOT), { cache: 'no-cache' })
       .then(response => {
-        if (!response.ok) throw new Error('게시물 원문 파일을 읽을 수 없습니다: ' + post.file);
+        if (!response.ok) throw new Error(t('bodyError') + file);
         return response.text();
       })
       .then(stripFrontMatter)
-      .catch(error => { bodyCache.delete(post.file); throw error; });
-    bodyCache.set(post.file, request);
+      .catch(error => { bodyCache.delete(file); throw error; });
+    bodyCache.set(file, request);
   }
-  return bodyCache.get(post.file);
+  return bodyCache.get(file);
 }
 
 /** Read full bodies only when searching; normal list navigation needs just JSON. */
@@ -82,7 +94,8 @@ export async function searchPosts(posts, query) {
   if (!term) return posts;
   const matches = await Promise.all(posts.map(async post => {
     const body = await loadMarkdown(post);
-    return normalize(post.title + ' ' + body).includes(term);
+    const local = localizedPost(post);
+    return normalize(local.title + ' ' + local.excerpt + ' ' + body).includes(term);
   }));
   return posts.filter((post, index) => matches[index]);
 }

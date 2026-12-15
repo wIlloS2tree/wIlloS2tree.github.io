@@ -7,7 +7,14 @@
     "source": "The Wall Street Journal · Federal Reserve",
     "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "excerpt": "A case study of monetary policy implementation, repo markets and economic incentives.",
-    "file": "_posts/2026-12-15-federal-reserve-monetary-policy.md"
+    "file": "_posts/2026-12-15-federal-reserve-monetary-policy.md",
+    "translations": {
+      "ko": {
+        "title": "정책 결정에서 시장 운영까지: 미국 연방준비제도 이해하기",
+        "excerpt": "통화정책 집행, 레포 시장과 경제적 유인에 관한 사례 연구.",
+        "file": "_posts/2026-12-15-federal-reserve-monetary-policy.ko.md"
+      }
+    }
   },
   {
     "id": "attention-is-all-you-need",
@@ -17,7 +24,14 @@
     "source": "Vaswani et al. (2017)",
     "source_url": "https://arxiv.org/pdf/1706.03762",
     "excerpt": "An analysis of the Transformer architecture, computational efficiency, and generalization.",
-    "file": "_posts/2026-12-12-attention-is-all-you-need.md"
+    "file": "_posts/2026-12-12-attention-is-all-you-need.md",
+    "translations": {
+      "ko": {
+        "title": "어텐션이 전부다",
+        "excerpt": "트랜스포머 구조, 계산 효율성 및 일반화 가능성에 관한 분석.",
+        "file": "_posts/2026-12-12-attention-is-all-you-need.ko.md"
+      }
+    }
   },
   {
     "id": "decision-making-intellectual-humility-and-the-cost-of-war",
@@ -26,7 +40,14 @@
     "category": "Society",
     "source": "The Economist — This Week (Email Newsletter)",
     "excerpt": "A reflection on intellectual humility, strategic persistence, and the economic and social costs of war.",
-    "file": "_posts/2026-12-12-decision-making-intellectual-humility-and-the-cost-of-war.md"
+    "file": "_posts/2026-12-12-decision-making-intellectual-humility-and-the-cost-of-war.md",
+    "translations": {
+      "ko": {
+        "title": "의사결정, 지적 겸손과 전쟁의 비용",
+        "excerpt": "지적 겸손, 전략적 지속, 전쟁의 경제적·사회적 비용에 관한 성찰.",
+        "file": "_posts/2026-12-12-decision-making-intellectual-humility-and-the-cost-of-war.ko.md"
+      }
+    }
   },
   {
     "id": "operational-risk-and-crisis-management",
@@ -36,7 +57,14 @@
     "source": "The Wall Street Journal",
     "source_url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?reflink=desktopwebshare_permalink",
     "excerpt": "How operational failures affect market risk, stakeholder management, and investment flexibility.",
-    "file": "_posts/2026-12-12-operational-risk-and-crisis-management.md"
+    "file": "_posts/2026-12-12-operational-risk-and-crisis-management.md",
+    "translations": {
+      "ko": {
+        "title": "운영 위험과 기업 위기 관리",
+        "excerpt": "운영 장애가 시장 위험, 이해관계자 관리 및 투자 유연성에 미치는 영향.",
+        "file": "_posts/2026-12-12-operational-risk-and-crisis-management.ko.md"
+      }
+    }
   },
   {
     "id": "demo-incentives",
@@ -45,7 +73,14 @@
     "category": "Economics & Finance",
     "excerpt": "보상의 작은 변화가 일상적인 선택에 미치는 영향.",
     "file": "_posts/2026-12-11-demo-incentives.md",
-    "legacyUrl": "journal/2026/12/11/demo-incentives/"
+    "legacyUrl": "journal/2026/12/11/demo-incentives/",
+    "translations": {
+      "en": {
+        "title": "Demo — The Quiet Power of Incentives",
+        "excerpt": "How small changes in rewards affect everyday choices.",
+        "file": "_posts/2026-12-11-demo-incentives.en.md"
+      }
+    }
   },
   {
     "id": "demo-public-spaces",
@@ -54,7 +89,14 @@
     "category": "Society",
     "excerpt": "접근성, 소속감, 공유 공간의 설계를 살펴보는 읽기 기록.",
     "file": "_posts/2026-12-10-demo-public-spaces.md",
-    "legacyUrl": "journal/2026/12/10/demo-public-spaces/"
+    "legacyUrl": "journal/2026/12/10/demo-public-spaces/",
+    "translations": {
+      "en": {
+        "title": "Demo — What Makes a Public Space Truly Public?",
+        "excerpt": "A reading entry on access, belonging, and the design of shared spaces.",
+        "file": "_posts/2026-12-10-demo-public-spaces.en.md"
+      }
+    }
   },
   {
     "id": "demo-expected-value",
@@ -63,7 +105,14 @@
     "category": "Mathematics & Technology",
     "excerpt": "불확실한 결과를 비교하기 위한 수학적 관점.",
     "file": "_posts/2026-12-09-demo-expected-value.md",
-    "legacyUrl": "journal/2026/12/09/demo-expected-value/"
+    "legacyUrl": "journal/2026/12/09/demo-expected-value/",
+    "translations": {
+      "en": {
+        "title": "Demo — Thinking in Expected Values",
+        "excerpt": "A mathematical perspective for comparing uncertain outcomes.",
+        "file": "_posts/2026-12-09-demo-expected-value.en.md"
+      }
+    }
   },
   {
     "id": "demo-opportunity-cost",
@@ -72,7 +121,14 @@
     "category": "Economics & Finance",
     "excerpt": "선택의 의미를 더 꼼꼼히 살펴보는 도구로서의 기회비용.",
     "file": "_posts/2026-12-07-demo-opportunity-cost.md",
-    "legacyUrl": "journal/2026/12/07/demo-opportunity-cost/"
+    "legacyUrl": "journal/2026/12/07/demo-opportunity-cost/",
+    "translations": {
+      "en": {
+        "title": "Demo — The Cost of the Road Not Taken",
+        "excerpt": "Opportunity cost as a tool for examining what a choice means.",
+        "file": "_posts/2026-12-07-demo-opportunity-cost.en.md"
+      }
+    }
   },
   {
     "id": "demo-digital-attention",
@@ -81,7 +137,14 @@
     "category": "Society",
     "excerpt": "주의력을 형성하는 방해 요소, 습관, 환경에 관한 기록.",
     "file": "_posts/2026-11-28-demo-digital-attention.md",
-    "legacyUrl": "journal/2026/11/28/demo-digital-attention/"
+    "legacyUrl": "journal/2026/11/28/demo-digital-attention/",
+    "translations": {
+      "en": {
+        "title": "Demo — Attention as a Shared Resource",
+        "excerpt": "A note on distractions, habits, and environments that shape attention.",
+        "file": "_posts/2026-11-28-demo-digital-attention.en.md"
+      }
+    }
   },
   {
     "id": "demo-model-assumptions",
@@ -90,6 +153,13 @@
     "category": "Mathematics & Technology",
     "excerpt": "모형이 생략한 것을 찾아 기술적 주장을 읽는 방법.",
     "file": "_posts/2026-11-24-demo-model-assumptions.md",
-    "legacyUrl": "journal/2026/11/24/demo-model-assumptions/"
+    "legacyUrl": "journal/2026/11/24/demo-model-assumptions/",
+    "translations": {
+      "en": {
+        "title": "Demo — Every Model Begins with Assumptions",
+        "excerpt": "Reading technical claims by identifying what the model leaves out.",
+        "file": "_posts/2026-11-24-demo-model-assumptions.en.md"
+      }
+    }
   }
 ]

@@ -6,7 +6,7 @@
   <meta name="description" content="영어 읽기와 생각, 탐구를 위한 개인 아카이브.">
   <title>전체 기록 · Reading Journal</title>
   <link rel="stylesheet" href="./assets/style.css?v=static-3">
-  <script type="module" src="./assets/js/app.js?v=static-1"></script>
+  <script type="module" src="./assets/js/app.js?v=i18n-1"></script>
 </head>
 <body>
   <!-- Icons are SVG symbols, shared by the header, sidebar, and cards. -->
@@ -39,66 +39,66 @@
   
 <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
   
-<symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a4 4 0 0 0-1-3c3-.4 6-1.6 6-7a5 5 0 0 0-1.5-3.6A5 5 0 0 0 18.5 1S17 1 15 2.5a13 13 0 0 0-6 0C7 1 5.5 1 5.5 1a5 5 0 0 0 0 3.4A5 5 0 0 0 4 8c0 5.4 3 6.6 6 7a4 4 0 0 0-1 3v4"/></symbol>
+
   
 <symbol id="icon-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14a4.5 4.5 0 0 0 8 0M8.5 9h.01M15.5 9h.01"/></symbol>
   
 </svg>
-  <a class="skip-link" href="#main">본문으로 이동</a>
+  <a class="skip-link" href="#main" data-i18n="skip">본문으로 이동</a>
   <header class="header">
     <div class="brand-group">
-      <button class="icon-button mobile-toggle" id="menu-toggle" type="button" aria-label="탐색 메뉴 열기" aria-controls="sidebar" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#icon-menu"></use></svg></button>
+      <button class="icon-button mobile-toggle" id="menu-toggle" type="button" data-i18n-aria="menuOpen" aria-label="탐색 메뉴 열기" aria-controls="sidebar" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#icon-menu"></use></svg></button>
       <a class="brand" data-home href="./"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span>Reading Journal</span></a>
     </div>
-    <nav class="header-actions" aria-label="사이트 도구">
-      <a class="icon-button" id="search-focus" href="?search=1" aria-label="기록 검색"><svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg></a>
+    <nav class="header-actions" data-i18n-aria="tools" aria-label="사이트 도구">
+      <a class="icon-button" id="search-focus" href="?search=1" data-i18n-aria="searchAction" aria-label="기록 검색"><svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg></a>
       <button class="icon-button" id="theme-toggle" type="button" aria-label="다크 모드로 전환"><span class="theme-moon"><svg class="icon" aria-hidden="true"><use href="#icon-moon"></use></svg></span><span class="theme-sun"><svg class="icon" aria-hidden="true"><use href="#icon-sun"></use></svg></span></button>
-      <a class="icon-button" href="https://github.com/wIlloS2tree/wIlloS2tree.github.io" aria-label="GitHub 저장소"><svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg></a>
+      <button class="icon-button" id="language-toggle" type="button" aria-label="언어 전환">KO</button>
     </nav>
   </header>
-  <button class="scrim" id="menu-scrim" type="button" aria-label="탐색 메뉴 닫기" tabindex="-1" hidden></button>
-  <aside class="sidebar" id="sidebar" aria-label="기록 탐색">
+  <button class="scrim" id="menu-scrim" type="button" data-i18n-aria="menuClose" aria-label="탐색 메뉴 닫기" tabindex="-1" hidden></button>
+  <aside class="sidebar" id="sidebar" data-i18n-aria="navigation" aria-label="기록 탐색">
     <nav>
       <div class="nav-group">
-        <a class="nav-item" data-view="about" href="#about"><svg class="icon" aria-hidden="true"><use href="#icon-smile"></use></svg><span>소개</span></a>
+        <a class="nav-item" data-view="about" href="#about"><svg class="icon" aria-hidden="true"><use href="#icon-smile"></use></svg><span data-i18n="about">소개</span></a>
       </div>
       <div class="nav-group">
-        <p class="group-label">작업 공간</p>
-        <a class="nav-item" data-view="all" href="./"><svg class="icon" aria-hidden="true"><use href="#icon-files"></use></svg><span>전체 기록</span><span class="nav-count" id="total-count">0</span></a>
+        <p class="group-label" data-i18n="workspace">작업 공간</p>
+        <a class="nav-item" data-view="all" href="./"><svg class="icon" aria-hidden="true"><use href="#icon-files"></use></svg><span data-i18n="all">전체 기록</span><span class="nav-count" id="total-count">0</span></a>
       </div>
       <div class="nav-group">
-        <p class="group-label">분야</p>
-        <a class="nav-item" data-category="Economics &amp; Finance" href="?category=Economics%20%26%20Finance"><svg class="icon" aria-hidden="true"><use href="#icon-chart"></use></svg><span>경제·금융</span></a>
-        <a class="nav-item" data-category="Society" href="?category=Society"><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg><span>사회</span></a>
-        <a class="nav-item" data-category="Mathematics &amp; Technology" href="?category=Mathematics%20%26%20Technology"><svg class="icon" aria-hidden="true"><use href="#icon-sigma"></use></svg><span>수학·기술</span></a>
+        <p class="group-label" data-i18n="fields">분야</p>
+        <a class="nav-item" data-category="Economics &amp; Finance" href="?category=Economics%20%26%20Finance"><svg class="icon" aria-hidden="true"><use href="#icon-chart"></use></svg><span data-i18n="economy">경제·금융</span></a>
+        <a class="nav-item" data-category="Society" href="?category=Society"><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg><span data-i18n="society">사회</span></a>
+        <a class="nav-item" data-category="Mathematics &amp; Technology" href="?category=Mathematics%20%26%20Technology"><svg class="icon" aria-hidden="true"><use href="#icon-sigma"></use></svg><span data-i18n="math">수학·기술</span></a>
       </div>
-      <div class="nav-group"><p class="group-label">아카이브</p><div id="archive-years"></div></div>
+      <div class="nav-group"><p class="group-label" data-i18n="archive">아카이브</p><div id="archive-years"></div></div>
     </nav>
   </aside>
   <div class="workspace">
     <main id="main" tabindex="-1">
       <section id="archive" aria-labelledby="page-title">
-        <p class="breadcrumb"><svg class="icon" aria-hidden="true"><use href="#icon-files"></use></svg><span>작업 공간</span><span>/</span><span id="breadcrumb-current">전체 기록</span></p>
-        <div class="page-heading"><h1 id="page-title">전체 기록</h1><p class="count-label" id="count">기록을 불러오는 중입니다.</p></div>
+        <p class="breadcrumb"><svg class="icon" aria-hidden="true"><use href="#icon-files"></use></svg><span data-i18n="workspace">작업 공간</span><span>/</span><span id="breadcrumb-current" data-i18n="all">전체 기록</span></p>
+        <div class="page-heading"><h1 id="page-title" data-i18n="all">전체 기록</h1><p class="count-label" id="count" data-i18n="loading">기록을 불러오는 중입니다.</p></div>
         <div class="toolbar">
-          <label class="search-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg><span class="sr-only">제목 및 본문 검색</span><input id="search" type="search" placeholder="제목이나 본문으로 검색" autocomplete="off"></label>
-          <label class="select-wrap"><span class="sr-only">기록 정렬</span><select id="sort"><option value="desc">최신순</option><option value="asc">오래된순</option></select><svg class="icon" aria-hidden="true"><use href="#icon-down"></use></svg></label>
+          <label class="search-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg><span class="sr-only" data-i18n="searchLabel">제목 및 본문 검색</span><input id="search" type="search" data-i18n-placeholder="search" placeholder="제목이나 본문으로 검색" autocomplete="off"></label>
+          <label class="select-wrap"><span class="sr-only" data-i18n="sortLabel">기록 정렬</span><select id="sort"><option value="desc" data-i18n="newest">최신순</option><option value="asc" data-i18n="oldest">오래된순</option></select><svg class="icon" aria-hidden="true"><use href="#icon-down"></use></svg></label>
         </div>
         <div class="cards" id="entries" aria-busy="true"></div>
-        <div class="empty" id="empty" hidden><svg class="icon" aria-hidden="true"><use href="#icon-files"></use></svg><h2 id="empty-title">아직 기록이 없습니다</h2><p id="empty-text">첫 읽기 기록을 기다리고 있습니다.</p></div>
+        <div class="empty" id="empty" hidden><svg class="icon" aria-hidden="true"><use href="#icon-files"></use></svg><h2 id="empty-title" data-i18n="empty">아직 기록이 없습니다</h2><p id="empty-text" data-i18n="emptyText">첫 읽기 기록을 기다리고 있습니다.</p></div>
       </section>
       <section id="about" class="about-content" aria-labelledby="about-title" hidden>
-        <p class="breadcrumb">작업 공간 / 소개</p><h1 id="about-title">소개</h1>
-        <h2>Reading Journal</h2><p>매일 영어 아티클을 읽고 기억할 만한 생각을 남기는 개인 기록입니다. 원문 출처, 요약, 영어 표현과 생각을 정리합니다.</p>
-        <h2>기록하는 분야</h2><ul><li>경제·금융</li><li>사회</li><li>수학·기술</li></ul>
+        <p class="breadcrumb"><span data-i18n="workspace">작업 공간</span> / <span data-i18n="about">소개</span></p><h1 id="about-title" data-i18n="about">소개</h1>
+        <h2>Reading Journal</h2><p data-i18n="aboutText">매일 영어 아티클을 읽고 기억할 만한 생각을 남기는 개인 기록입니다. 원문 출처, 요약, 영어 표현과 생각을 정리합니다.</p>
+        <h2 data-i18n="aboutFields">기록하는 분야</h2><ul><li data-i18n="economy">경제·금융</li><li data-i18n="society">사회</li><li data-i18n="math">수학·기술</li></ul>
       </section>
       <article class="reading" id="post-view" hidden>
-        <a class="back-link" id="back-to-list" data-home href="./#archive"><svg class="icon" aria-hidden="true"><use href="#icon-back"></use></svg><span>목록으로 돌아가기</span></a>
+        <a class="back-link" id="back-to-list" data-home href="./#archive"><svg class="icon" aria-hidden="true"><use href="#icon-back"></use></svg><span data-i18n="back">목록으로 돌아가기</span></a>
         <h1 id="post-title"></h1><div class="detail-meta" id="post-meta"></div><div class="prose" id="post-body"></div>
       </article>
-      <section class="empty" id="error-view" role="alert" hidden><h1>기록을 불러오지 못했습니다</h1><p id="error-message"></p><p>잠시 후 페이지를 새로고침해 주세요.</p></section>
+      <section class="empty" id="error-view" role="alert" hidden><h1 data-i18n="error">기록을 불러오지 못했습니다</h1><p id="error-message"></p><p data-i18n="retry">잠시 후 페이지를 새로고침해 주세요.</p></section>
       <p class="sr-only" id="status" aria-live="polite"></p>
-      <noscript><p>읽기 기록을 표시하려면 브라우저의 자바스크립트를 켜 주세요.</p></noscript>
+      <noscript><p data-i18n="noScript">읽기 기록을 표시하려면 브라우저의 자바스크립트를 켜 주세요.</p></noscript>
     </main>
     <footer class="footer">© 2026 Willo · Reading Journal</footer>
   </div>
