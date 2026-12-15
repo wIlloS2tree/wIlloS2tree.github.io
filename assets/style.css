@@ -779,3 +779,5 @@ mjx-container[display=true] {
 .prose .graph-notation {text-align:center;}
 
 .prose table.graph-publication-details td {font-size:13px;}
+
+.prose table.graph-publication-details col.graph-meta-label {width:28%;}
