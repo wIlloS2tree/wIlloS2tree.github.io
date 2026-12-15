@@ -1,5 +1,15 @@
 [
   {
+    "id": "federal-reserve-monetary-policy",
+    "title": "From Policy Decisions to Market Operations: Understanding the Federal Reserve",
+    "date": "2026-12-15",
+    "category": "Economics & Finance",
+    "source": "The Wall Street Journal · Federal Reserve",
+    "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "excerpt": "A case study of monetary policy implementation, repo markets and economic incentives.",
+    "file": "_posts/2026-12-15-federal-reserve-monetary-policy.md"
+  },
+  {
     "id": "attention-is-all-you-need",
     "title": "Attention Is All You Need",
     "date": "2026-12-12",
