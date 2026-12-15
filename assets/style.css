@@ -768,3 +768,10 @@ mjx-container[display=true] {
 .prose .fed-wsj-figure .fed-video{width:auto;max-width:100%;max-height:480px;height:auto;aspect-ratio:auto;margin:0 auto;object-fit:contain;}
 .prose .fed-press-figure{width:100%;margin:20px 0 28px;}
 .prose .fed-press-player iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;}
+
+/* Publication metadata: scoped to the graph dissertation's metadata table. */
+.prose table.graph-publication-details {display:table;width:100%;max-width:100%;table-layout:fixed;border-collapse:collapse;font-size:inherit;margin:0 0 24px;}
+.prose table.graph-publication-details th,.prose table.graph-publication-details td {border:0;border-bottom:1px solid var(--border);padding:14px 0;text-align:left;background:transparent;vertical-align:top;overflow-wrap:anywhere;}
+.prose table.graph-publication-details th {font-weight:600;padding-top:0;padding-bottom:8px;}
+.prose table.graph-publication-details td:first-child {width:41%;padding-right:12px;}
+.prose table.graph-publication-details tbody tr:last-child td {border-bottom:0;}
