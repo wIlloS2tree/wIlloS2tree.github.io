@@ -69,29 +69,31 @@ Immersion은 정점을 정점으로, 간선을 대응하는 정점들을 연결�
 
 ## 수학적 표기법
 
-**Well-Quasi-Ordering**
+*다음 수학적 표기법은 논문 초록에 직접 제시된 것은 아니며, 관련 개념의 이해를 돕기 위해 참고용으로 정리했습니다.*
 
-$$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$$
+- **Well-Quasi-Ordering**
 
-해당 클래스의 모든 무한 수열에서 주어진 순서 관계를 만족하는 쌍이 존재합니다.
+  $$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$$
 
-**Strong Connectivity**
+  해당 클래스의 모든 무한 수열에서 주어진 순서 관계를 만족하는 쌍이 존재합니다.
 
-$$\forall u,v\in V,\quad u\leadsto v$$
+- **Strong Connectivity**
 
-모든 정점에서 다른 모든 정점으로 도달할 수 있습니다.
+  $$\forall u,v\in V,\quad u\leadsto v$$
 
-**Pairwise Edge-Disjoint Paths**
+  모든 정점에서 다른 모든 정점으로 도달할 수 있습니다.
 
-$$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$$
+- **Pairwise Edge-Disjoint Paths**
 
-경로끼리 정점을 공유할 수 있지만 간선을 공유할 수는 없습니다.
+  $$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$$
 
-**Number of Edges in a Tournament**
+  경로끼리 정점을 공유할 수 있지만 간선을 공유할 수는 없습니다.
 
-$$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$$
+- **Number of Edges in a Tournament**
 
-정점 두 개를 선택할 때마다 정확히 하나의 유향 간선이 존재합니다.
+  $$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$$
+
+  정점 두 개를 선택할 때마다 정확히 하나의 유향 간선이 존재합니다.
 
 ## Willo's Insight 💬
 
