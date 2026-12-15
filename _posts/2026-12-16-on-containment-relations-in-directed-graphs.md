@@ -69,29 +69,31 @@ A set of tournaments is heroic if tournaments containing none of its members as 
 
 ## Mathematical Notation
 
-**Well-Quasi-Ordering**
+*The following mathematical notation is not explicitly presented in the dissertation abstract and is included for reference to help clarify the related concepts.*
 
-$$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$$
+- **Well-Quasi-Ordering**
 
-Every infinite sequence in the quasi-ordered class contains a comparable pair in the indicated order.
+  $$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$$
 
-**Strong Connectivity**
+  Every infinite sequence in the quasi-ordered class contains a comparable pair in the indicated order.
 
-$$\forall u,v\in V,\quad u\leadsto v$$
+- **Strong Connectivity**
 
-Every vertex can reach every other vertex.
+  $$\forall u,v\in V,\quad u\leadsto v$$
 
-**Pairwise Edge-Disjoint Paths**
+  Every vertex can reach every other vertex.
 
-$$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$$
+- **Pairwise Edge-Disjoint Paths**
 
-Paths may share vertices but cannot share edges.
+  $$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$$
 
-**Number of Edges in a Tournament**
+  Paths may share vertices but cannot share edges.
 
-$$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$$
+- **Number of Edges in a Tournament**
 
-Each unordered pair of vertices contributes exactly one directed edge.
+  $$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$$
+
+  Each unordered pair of vertices contributes exactly one directed edge.
 
 ## Willo's Insight 💬
 
