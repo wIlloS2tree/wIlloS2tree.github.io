@@ -99,14 +99,14 @@ A set of tournaments is heroic if tournaments containing none of its members as 
 
 The English wasn't the hard part. The mathematics was. I really enjoyed studying graph theory in my undergraduate discrete mathematics class, but this was on a whole different level... My brain pretty much froze when I got to immersions and heroic sets. Haha.
 
-Still, I think I could understand more of it given enough time (...in polynomial time, haha). For now, I'm proud that I didn't give up and read at least the abstract all the way through while thinking about the mathematical concepts along the way.
-
 <p class="personal-aside"><em>By the time I reached heroic sets, my brain had already clocked out.</em></p>
 
 <figure class="journal-aside-photo professor-reaction">
 <img src="assets/images/how-my-professor-sees-me.gif" alt="How my professor sees me" width="320">
 <figcaption align="left"><em>(Sorry, Professor.)</em></figcaption>
 </figure>
+
+Still, I think I could understand more of it given enough time (...in polynomial time, haha). For now, I'm proud that I didn't give up and read at least the abstract all the way through while thinking about the mathematical concepts along the way.
 
 <hr class="journal-section-divider">
 
