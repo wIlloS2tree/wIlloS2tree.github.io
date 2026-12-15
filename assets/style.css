@@ -666,8 +666,8 @@ mjx-container[display=true] {
 }
 .prose .journal-article-figure figcaption {
   margin-top: 7px;
-  font-size: 11px;
-  line-height: 1.5;
-  color: var(--muted);
-  opacity: .78;
+  font-size: 9px;
+  line-height: 1.4;
+  color: #a8a8a8;
+  opacity: .65;
 }
