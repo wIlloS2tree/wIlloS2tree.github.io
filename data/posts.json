@@ -1,5 +1,22 @@
 [
   {
+    "id": "on-containment-relations-in-directed-graphs",
+    "title": "On Containment Relations in Directed Graphs",
+    "date": "2026-12-16",
+    "category": "Mathematics & Technology",
+    "source": "Ilhee Kim · Princeton University (2013)",
+    "source_url": "https://theses-dissertations.princeton.edu/server/api/core/bitstreams/1a69323d-cf58-42e6-bc54-2f9afb362f4b/content",
+    "excerpt": "Four research contributions in directed graph theory, with interactive mathematical examples.",
+    "file": "_posts/2026-12-16-on-containment-relations-in-directed-graphs.md",
+    "translations": {
+      "ko": {
+        "title": "유향 그래프의 포함 관계에 관하여",
+        "excerpt": "유향 그래프 이론의 네 가지 연구 결과와 인터랙티브 수학 예시.",
+        "file": "_posts/2026-12-16-on-containment-relations-in-directed-graphs.ko.md"
+      }
+    }
+  },
+  {
     "id": "federal-reserve-monetary-policy",
     "title": "From Policy Decisions to Market Operations: Understanding the Federal Reserve",
     "date": "2026-12-15",
