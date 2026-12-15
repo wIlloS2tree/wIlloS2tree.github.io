@@ -1,5 +1,5 @@
-<figure class="journal-article-figure">
-<video class="fed-video" controls playsinline preload="none" src="https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8"></video>
+<figure class="journal-article-figure fed-wsj-figure">
+<video class="fed-video" controls autoplay muted playsinline preload="metadata" src="https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8"></video>
 <figcaption class="journal-photo-credit">WSJ’s Nick Timiraos explains what he’s watching from the central bank in 2027 after the Fed hiked interest rates despite pressure from President Trump to lower them. PHOTO: GENT SHKULLAKU/ZUMA PRESS</figcaption>
 </figure>
 
@@ -23,6 +23,11 @@ The Wall Street Journal reported that the increase was the second in three month
 ![Federal funds target range adjustment](assets/images/fed-target-range.svg)
 
 <figcaption class="journal-photo-credit">Figure 1. Previous and new target ranges, not observed market rates.</figcaption>
+
+<figure class="journal-article-figure fed-press-figure">
+<div class="fed-press-player"></div>
+<figcaption class="journal-photo-credit">Federal Reserve press conference. <a href="https://youtu.be/WAB874uMY0o?si=0ad83SrhayfXOhLS">Watch on YouTube.</a></figcaption>
+</figure>
 
 ## 03. Monetary Policy Implementation
 
@@ -98,9 +103,11 @@ What I found particularly interesting was the relationship between repo and reve
 
 ## Reference
 
-Nick Timiraos. (December 9, 2026). *Fed Hikes Rates Again and Signals More Increases Are Likely.* The Wall Street Journal. [Video source](https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8).
+Nick Timiraos. (December 9, 2026). [*Fed Hikes Rates Again and Signals More Increases Are Likely.*](https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=Searchresults&pos=2&page=1) The Wall Street Journal. [Video source](https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8).
 
 Federal Reserve. (December 9, 2026). [FOMC Statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) · [Implementation Note](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm).
+
+Federal Reserve press conference. [Video](https://youtu.be/WAB874uMY0o?si=0ad83SrhayfXOhLS).
 
 ### Further Reading
 
