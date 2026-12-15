@@ -37,6 +37,6 @@ Although economic theory provides a framework for understanding the potential co
 
 ### Related Media
 
-- [Instagram post — related to The Economist reading](https://www.instagram.com/p/Dg2QOfhDoBR/)
-- [Instagram Reel — related to The Economist reading](https://www.instagram.com/reel/DgxHgQKsGKH/)
+- [How Russia's war is hurting ordinary Russians | The Economist](https://www.instagram.com/p/Dg2QOfhDoBR/)
+- [Putin's war has damaged Russia despite its economic resilience | The Economist](https://www.instagram.com/reel/DgxHgQKsGKH/)
 - [Putin's war in Ukraine is wrecking Russia | The Economist](https://youtu.be/VTf3PI3Gips)
