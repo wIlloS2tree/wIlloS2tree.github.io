@@ -1,9 +1,7 @@
 <figure class="journal-article-figure fed-wsj-figure">
 <video class="fed-video" controls autoplay muted playsinline preload="metadata" src="https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8"></video>
-<figcaption class="journal-photo-credit">WSJ’s Nick Timiraos explains what he’s watching from the central bank in 2027 after the Fed hiked interest rates despite pressure from President Trump to lower them. PHOTO: GENT SHKULLAKU/ZUMA PRESS</figcaption>
+<figcaption class="journal-photo-credit">WSJ’s Nick Timiraos explains what he’s watching from the central bank in 2027 after the Fed hiked interest rates despite pressure from President Trump to lower them. PHOTO: GENT SHKULLAKU/ZUMA PRESS · <a href="https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8">Original video source</a></figcaption>
 </figure>
-
-[Original video source](https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8)
 
 ## 01. Executive Summary
 
