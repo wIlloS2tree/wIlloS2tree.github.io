@@ -744,3 +744,11 @@ mjx-container[display=true] {
 .prose .fed-rate-model .fed-explanation{font-size:13px;}
 .prose .fed-keywords code{font-size:13px;display:inline;line-height:1.65;padding:2px 4px;margin:0;}
 .prose .fed-keywords p{line-height:1.65;}
+
+/* Approved policy card alignment and matching connector styles */
+.prose .fed-policy-card{display:grid;grid-template-rows:76px auto 1fr;text-align:center;}
+.prose .fed-policy-header{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;}
+.prose .fed-policy-values{display:grid;grid-auto-rows:1fr;min-height:150px;}
+.prose .fed-policy-value{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;}
+.prose .fed-directive{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0;}
+@media(max-width:480px){.prose .fed-directive{gap:8px}.prose .fed-policy-header{font-size:12px}.prose .fed-policy-header small{font-size:11px}}
