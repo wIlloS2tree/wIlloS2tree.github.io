@@ -1,6 +1,6 @@
 [![The Economist — related cover story](https://www.economist.com/cdn-cgi/image/width=1096,quality=80,format=auto/content-assets/images/20261212_LDD001_FH.jpg)](https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia)
 
-*Image credit: The Economist*
+<figcaption class="journal-photo-credit">Image credit: The Economist</figcaption>
 
 ## Intellectual Humility and Decision-Making
 
@@ -39,4 +39,4 @@ Although economic theory provides a framework for understanding the potential co
 
 - [Instagram post — related to The Economist reading](https://www.instagram.com/p/Dg2QOfhDoBR/)
 - [Instagram Reel — related to The Economist reading](https://www.instagram.com/reel/DgxHgQKsGKH/)
-- [Robert Guest discussion — YouTube](https://youtu.be/VTf3PI3Gips)
+- [Putin's war in Ukraine is wrecking Russia | The Economist](https://youtu.be/VTf3PI3Gips)
