@@ -57,37 +57,49 @@ Immersion은 정점을 정점으로, 간선을 대응하는 정점들을 연결�
 | Chromatic Number | 단색 순환 삼각형을 방지하는 최소 색상 수. |
 | Heroic Set | 원소를 부분 토너먼트로 금지하면 색칠수가 일률적으로 제한되는 토너먼트 집합. |
 
-## 주요 수학적 표기
+## 수학적 표기법
 
 **Well-Quasi-Ordering**
 
-$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$
+$$\forall (x_n)_{n\ge1},\ \exists i<j:\ x_i\preceq x_j$$
 
 해당 클래스의 모든 무한 수열에서 주어진 순서 관계를 만족하는 쌍이 존재한다.
 
 **Strong Connectivity**
 
-$\forall u,v\in V,\quad u\leadsto v$
+$$\forall u,v\in V,\quad u\leadsto v$$
 
 모든 정점에서 다른 모든 정점으로 도달할 수 있다.
 
 **Pairwise Edge-Disjoint Paths**
 
-$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$
+$$E(P_i)\cap E(P_j)=\varnothing,\quad i\ne j$$
 
 경로끼리 정점을 공유할 수 있지만 간선을 공유할 수는 없다.
 
 **Number of Edges in a Tournament**
 
-$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$
+$$|E|=\binom{n}{2}=\frac{n(n-1)}{2}$$
 
 정점 두 개를 선택할 때마다 정확히 하나의 유향 간선이 존재한다.
 
+## 연구 방법론
+
+*초록을 읽으며 파악한 연구 접근 방식에 대한 개인적인 분석이다.*
+
+- 기존 개념의 확장 (Extension)
+- 수학적 성질의 증명 (Proof)
+- 정리가 성립하는 범위와 한계 규명 (Limitations)
+- 해결 가능한 특수한 경우의 탐색 (Tractable Special Cases)
+- 기존 결과의 일반화 (Generalization)
+
+이러한 접근은 금융수학과 최적화에도 적용된다.
+
 ## Willo's Insight 💬
 
-기존 개념의 확장, 정리의 증명과 한계 규명, 해결 가능한 특수한 경우의 탐색, 일반화라는 연구 방법을 살펴봤다. 이러한 접근은 금융수학과 최적화에도 적용된다.
+어려운 건 영어보다 수학이었습니다. 학부 이산수학 수업에서 그래프 이론을 정말 재밌게 공부했는데 그것과는 차원이 다르다는 것을... 느꼈네요. 특히 Immersion과 Heroic Set 부분에서 한참 뇌가 멈췄습니다. ㅎㅎ;;;
 
-영어 자체보다 수학이 어려웠다. 학부 그래프 이론은 재미있었지만 전문적인 수학 연구와는 상당한 차이가 있었다. 시간을 충분히 들이면 더 이해할 수 있다고 생각한다. 무엇보다 초록 23문장을 끝까지 읽어서 뿌듯하다. 앞으로 금융공학과 양자 연구 초록도 읽어보고 싶다.
+그래도 시간을 충분히(....in polynomial time ㅎㅎ) 들이면 더 이해할 수 있을 것 같아요. 포기하지 않고 수학적 개념까지 생각해보며 끝까지 읽었다는 게 일단 뿌듯합니다.
 
 <p class="personal-aside"><em>Heroic Set에 도착했을 때는 이미 뇌가 퇴근했다. ㅎㅎ</em></p>
 
