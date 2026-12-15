@@ -781,3 +781,6 @@ mjx-container[display=true] {
 .prose table.graph-publication-details td {font-size:13px;}
 
 .prose table.graph-publication-details col.graph-meta-label {width:28%;}
+
+.prose .journal-aside-photo.professor-reaction { margin-left:0; margin-right:auto; }
+.prose .journal-aside-photo.professor-reaction figcaption { text-align:left; }
