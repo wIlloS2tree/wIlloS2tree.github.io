@@ -113,4 +113,6 @@ Immersion은 정점을 정점으로, 간선을 대응하는 정점들을 연결�
 
 Kim, I. (2013). *On Containment Relations in Directed Graphs.* Ph.D. dissertation, Princeton University.
 
+[프린스턴대학교 학위논문 저장소](https://arks.princeton.edu/ark:/88435/dsp012801pg46x)
+
 [원문 PDF](https://theses-dissertations.princeton.edu/server/api/core/bitstreams/1a69323d-cf58-42e6-bc54-2f9afb362f4b/content)
