@@ -103,11 +103,6 @@ Immersion은 정점을 정점으로, 간선을 대응하는 정점들을 연결�
 
 그래도 시간을 충분히(....in polynomial time ㅎㅎ) 들이면 더 이해할 수 있을 것 같아요. 포기하지 않고 수학적 개념까지 생각해보며 초록이라도 끝까지 읽었다는 게 일단 뿌듯합니다.
 
-<figure class="journal-aside-photo professor-reaction">
-<img src="assets/images/how-my-professor-sees-me.gif" alt="How my professor sees me" width="320">
-<figcaption align="left"><em>(교수님 죄송합니다)</em></figcaption>
-</figure>
-
 <hr class="journal-section-divider">
 
 ### 키워드
