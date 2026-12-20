@@ -1,5 +1,22 @@
 [
   {
+    "id": "ai-stocks-and-financial-market-dynamics",
+    "title": "AI Stocks and the Dynamics of Financial Markets",
+    "date": "2026-12-20",
+    "category": "Economics & Finance",
+    "source": "The Wall Street Journal",
+    "source_url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9",
+    "excerpt": "A study of market structure, investor sentiment, institutional trading and tax-loss harvesting.",
+    "file": "_posts/2026-12-20-ai-stocks-and-financial-market-dynamics.md",
+    "translations": {
+      "ko": {
+        "title": "AI 관련 주식과 금융시장의 움직임",
+        "excerpt": "시장 구조, 투자심리, 기관투자자의 거래 및 절세 전략에 관한 학습 기록.",
+        "file": "_posts/2026-12-20-ai-stocks-and-financial-market-dynamics.ko.md"
+      }
+    }
+  },
+  {
     "id": "on-containment-relations-in-directed-graphs",
     "title": "On Containment Relations in Directed Graphs",
     "date": "2026-12-16",
