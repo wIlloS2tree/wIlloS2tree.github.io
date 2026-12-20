@@ -784,3 +784,9 @@ mjx-container[display=true] {
 
 .prose .journal-aside-photo.professor-reaction { margin-left:0; margin-right:auto; }
 .prose .journal-aside-photo.professor-reaction figcaption { text-align:left; }
+
+/* Article-specific chart variants follow the journal theme; Markdown SVGs remain external images. */
+.prose .ai-figure{margin:22px 0 26px;}
+.prose .ai-figure img{display:block;width:100%;height:auto;}
+:root[data-theme="dark"] .prose .ai-chart-light,:root:not([data-theme="dark"]) .prose .ai-chart-dark{display:none;}
+@media(max-width:600px){.prose .ai-figure{overflow-x:auto}.prose .ai-figure img{min-width:620px}.prose .ai-figure figcaption{position:sticky;left:0}}

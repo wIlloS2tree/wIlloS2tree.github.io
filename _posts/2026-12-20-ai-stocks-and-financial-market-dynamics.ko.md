@@ -11,65 +11,63 @@ AI 관련 주식에 매수세가 돌아오면서 미국 증시가 반등했습�
 
 ## 02. 시장 구조
 
-### 증권거래소 (Stock Exchanges)
+### 증권거래소와 시장지수
 
-증권거래소는 주식을 사고파는 시장이고, 시장지수는 특정 종목들의 가격 움직임을 측정하는 지표입니다.
+<strong>NYSE</strong>와 <strong>Nasdaq</strong>은 증권을 상장하고 거래가 이루어지는 거래소입니다. NYSE는 New York Stock Exchange이고, Nasdaq은 *National Association of Securities Dealers Automated Quotations*라는 전자 호가 시스템에서 출발했습니다. <strong>시장지수</strong>는 선정한 종목의 움직임을 계산한 지표이지 거래 장소가 아닙니다. 한 거래소에 상장된 주식이 여러 지수에 포함될 수 있습니다.
 
-<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>NYSE</strong><p>New York Stock Exchange. 뉴욕증권거래소.</p></div><div class="fed-card"><strong>Nasdaq</strong><p>National Association of Securities Dealers Automated Quotations. 전자 거래 시장으로 출발했습니다.</p></div></div></div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-exchanges.ko.light.svg" alt="NYSE와 Nasdaq 거래소 및 시장지수의 차이" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-exchanges.ko.dark.svg" alt="NYSE와 Nasdaq 거래소 및 시장지수의 차이" loading="lazy"><figcaption class="journal-photo-credit">그림 1. 거래소와 계산된 시장지수의 차이.</figcaption></figure>
 
-### 시장지수 (Market Indices)
+S&P 500, DJIA, SOX는 서로 다른 기준으로 적격 종목을 선정합니다. 상장 거래소가 달라도 지수 구성에 포함될 수 있고 지수 간 종목도 겹칩니다. 그림은 거래 장소와 계산 지표의 차이를 보여주며 실제 구성 종목을 나열하지 않습니다.
 
-<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>S&P 500</strong><p>미국 대형 기업 500개를 대표하는 지수. NYSE와 Nasdaq 등 적격 거래소의 종목을 포함하며 유동주식 시가총액으로 가중합니다.</p></div><div class="fed-card"><strong>DJIA</strong><p>대표 기업 30개. 주가 가중 방식으로, 주가가 높은 종목의 영향력이 큽니다. Dow와 Jones는 창립자의 성입니다.</p></div></div></div>
+### 주요 지수의 구성과 가중 방식
 
-<div class="fed-figure"><div class="fed-card"><strong>Nasdaq Composite</strong><p>나스닥 상장 적격 종목 전반을 포함하는 시가총액 가중 지수.</p></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>Nasdaq-100</strong><p>나스닥 상장 대형 비금융기업 100개를 선정하는 수정 시가총액 가중 지수. 종합지수보다 범위가 좁습니다.</p></div></div>
+| 지수 | 선정 범위와 가중 방식 |
+| --- | --- |
+| S&P 500 | NYSE와 Nasdaq 등에 상장된 미국 대형 기업 약 500개. 유동주식 시가총액 가중. S&P는 Standard Statistics와 Poor’s의 이름이 합쳐진 명칭입니다. |
+| Dow Jones Industrial Average (DJIA) | 선정된 미국 기업 30개. 주가 가중이라 주가가 높은 종목의 영향력이 큽니다. Charles Dow와 Edward Jones의 성에서 이름을 땄습니다. |
+| Nasdaq Composite | 적격 Nasdaq 상장 증권을 폭넓게 포함. 시가총액 가중. |
+| Nasdaq-100 | 적격 Nasdaq 상장 대형 비금융기업 100개. 수정 시가총액 가중. |
+| PHLX Semiconductor Sector Index (SOX) | Nasdaq 상장 여부가 아닌 반도체 산업을 기준으로 선정한 관련 기업 30개. 수정 시가총액 가중. |
 
-나스닥 지수의 기술주 비중이 높은 이유는 기술기업의 상장 및 시가총액 비중이 크기 때문입니다. 기술주만 포함하도록 정해진 지수는 아닙니다.
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-nasdaq.ko.light.svg" alt="Nasdaq Composite 안에 표시한 Nasdaq-100" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-nasdaq.ko.dark.svg" alt="Nasdaq Composite 안에 표시한 Nasdaq-100" loading="lazy"><figcaption class="journal-photo-credit">그림 2. Nasdaq Composite에 포함되는 Nasdaq-100의 종목.</figcaption></figure>
 
-**PHLX Semiconductor Index (SOX)**: 반도체 관련 기업 30개를 추적하는 수정 시가총액 가중 업종 지수입니다. S&P라는 명칭은 Standard Statistics와 Poor’s Publishing에서 유래했습니다.
+Nasdaq-100의 적격 증권은 Composite가 포괄하는 Nasdaq 상장 영역 안에 있지만 두 지수의 선정 및 가중 방식은 다릅니다. Nasdaq 지수에 기술주 비중이 높은 것은 대형 기술기업이 많이 상장돼 있고 시가총액도 크기 때문입니다. 기술주만 포함하도록 정해진 지수는 아닙니다. SOX는 거래소보다 반도체 산업에 초점을 둡니다.
 
 ## 03. 시장 움직임
 
-기업 실적이 크게 개선되지 않아도 투자자들의 불안이 완화되면 안도 랠리가 나타날 수 있습니다. 강세장은 일반적으로 최근 저점 대비 20% 이상 상승한 시장을 가리킵니다. 과매도 상태는 반등 가능성을 높일 수 있지만 반등을 보장하지는 않습니다.
+<strong>안도 랠리(Relief Rally)</strong>는 예상보다 나쁘지 않은 소식에 불안이 줄어들면서 나타날 수 있습니다. <strong>과매도(Oversold)</strong>는 앞선 매도 압력이 이례적으로 컸다는 뜻이지 반등을 보장하지 않습니다. <strong>강세장(Bull Market)</strong>은 보통 최근 저점에서 20% 이상 오른 지속적인 상승 국면을 가리키며, 하루의 반등만으로 판단할 수 없습니다.
 
-<div class="fed-figure">
-<div class="fed-card fed-center"><strong>악재와 매도 압력</strong><small>주가 하락</small></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>예상보다 적은 악재</strong><small>투자자 불안 완화</small></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><strong>안도 랠리 가능성</strong></div>
-</div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-dynamics.ko.light.svg" alt="하락, 과매도 가능 구간과 안도 랠리 개념 곡선" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-dynamics.ko.dark.svg" alt="하락, 과매도 가능 구간과 안도 랠리 개념 곡선" loading="lazy"><figcaption class="journal-photo-credit">그림 3. 가상의 가격 흐름. 실제 시장 데이터 아님.</figcaption></figure>
 
-기사에서 엔비디아는 12%, 인텔은 9.2%, 반도체 지수는 8.6% 상승했습니다.
-
-주가는 기업의 이익뿐만 아니라 투자자들의 기대, 거래 활동, 시장 심리에도 영향을 받습니다.
+주가에는 현재 실적뿐 아니라 미래에 대한 <strong>투자자 기대</strong>와 <strong>시장 심리</strong>가 반영됩니다. 곡선은 기사에서 관측한 가격 데이터가 아닌 가상의 흐름입니다. 기사에 나온 엔비디아 12%, 인텔 9.2%, 반도체 지수 8.6%의 상승률은 시장 전체를 설명하는 모형처럼 표시하지 않고 본문에 기록했습니다.
 
 ## 04. 기관투자자의 거래
 
-연기금은 미래 연금 지급을 위해 자산을 운용합니다. 패시브 인덱스 펀드는 기준 지수를 추종합니다. 자산 가격과 지수 구성 종목의 변화는 기관투자자의 매수·매도를 유발할 수 있습니다.
+<strong>연기금</strong>은 미래 연금 지급에 필요한 자산을 운용합니다. <strong>패시브 인덱스 펀드</strong>는 지수의 종목과 비중을 추종하며 매매합니다. 자산 가격이나 지수 구성의 변화만으로도 개별 기업의 전망과 관계없이 거래가 발생할 수 있습니다. 운용사가 지수나 경쟁 펀드에 뒤처지는 것을 걱정하는 <strong>경력 위험(Career Risk)</strong>도 포지션에 영향을 줄 수 있습니다.
 
-### Portfolio Rebalancing
+### 포트폴리오 리밸런싱
 
-목표 비중을 60:40으로 설정한 뒤 주식 가격이 두 배가 되면 주식 비중이 75%로 늘어납니다. 주식 24를 매도하고 채권 24를 매수하면 다시 목표 비중으로 돌아옵니다.
+처음 주식 60, 채권 40에서 주식 가격만 두 배가 되면 주식 120, 채권 40, 총 160으로 비중은 75%와 25%가 됩니다. 목표인 60:40으로 돌아가려면 주식 24를 팔고 채권 24를 사서 주식 96, 채권 64로 맞춥니다.
 
-<div class="fed-figure"><div class="fed-card"><strong>최초 목표 비중</strong><p><span class="fed-blue">주식 60%</span> · 채권 40%</p><meter min="0" max="100" value="60">60%</meter><small>주식 60, 채권 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>주가 상승 후</strong><p><span class="fed-blue">주식 75%</span> · 채권 25%</p><meter min="0" max="100" value="75">75%</meter><small>주식 120, 채권 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>리밸런싱 후</strong><p><span class="fed-blue">주식 60%</span> · 채권 40%</p><meter min="0" max="100" value="60">60%</meter><small>주식 96, 채권 64</small></div></div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rebalance.ko.light.svg" alt="포트폴리오 리밸런싱 세 단계 누적 막대" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rebalance.ko.dark.svg" alt="포트폴리오 리밸런싱 세 단계 누적 막대" loading="lazy"><figcaption class="journal-photo-credit">그림 4. 채권 가격이 일정한 60:40 리밸런싱 예시.</figcaption></figure>
 
-채권 가격과 거래비용이 일정하다고 가정한 예시입니다. 리밸런싱은 가격 전망보다 목표 위험 노출을 유지하기 위한 거래입니다.
-
-펀드 매니저는 기준 지수나 경쟁 펀드보다 성과가 낮을 경우 직업적 압박을 받을 수도 있습니다.
+거래비용과 세금, 채권 가격 변화를 제외한 단순한 예시입니다. 리밸런싱은 다음 주가를 예측하는 거래라기보다 정해 둔 위험 비중을 복원하는 거래입니다.
 
 ## 05. Tax-Loss Harvesting
 
-보유 주식의 평가손실은 매도하기 전까지 미실현손실입니다. 손실이 난 종목을 매도하면 실현손실이 발생하고, 이를 다른 종목의 실현이익과 상계할 수 있습니다. 연말에 이러한 거래가 집중되면 일부 종목에 매도 압력이 생길 수 있습니다.
+보유 자산의 평가손익은 팔기 전까지 <strong>미실현손익</strong>입니다. 매도하면 <strong>실현손익</strong>이 됩니다. 세법상 허용되면 실현손실을 실현이익과 상계할 수 있습니다. 예시에서는 실현이익 100과 실현손실 −40을 합쳐 순과세 대상 이익이 60입니다. 가정 세율 20%에서 당기 세금은 20에서 12로 줄어 감소액은 8입니다.
 
-<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>손실 실현 전</strong><p>실현이익 100<br>실현손실 0<br>순과세이익 100<br>세금 20</p></div><div class="fed-card"><strong>손실 실현 후</strong><p>실현이익 100<br>실현손실 −40<br>순과세이익 60<br>세금 12</p></div></div><div class="fed-market"><strong>당기 세금 감소: 8</strong></div></div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.ko.light.svg" alt="이익·손실·순과세이익 및 세금 비교 막대" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.ko.dark.svg" alt="이익·손실·순과세이익 및 세금 비교 막대" loading="lazy"><figcaption class="journal-photo-credit">그림 5. 가정 세율 20%에 따른 예시 계산.</figcaption></figure>
 
-가정 세율 20%, 손실 전액 상계가 가능한 예시입니다. 실제 절세 효과는 세법, 재매수 제한 및 미래 과세에 따라 달라집니다.
+손실 전액 상계가 가능하다고 가정했으며, 실제로는 과세 시점, 재매수 제한, 미래 과세가 중요합니다. 연말 손실 실현이 특정 하락 종목의 매도 압력을 높일 수 있지만 이것만으로 시장 전체의 방향을 설명할 수는 없습니다.
 
 ## 06. 시장 전망
 
-지속되는 인플레이션, 매파적인 연준, AI 인프라 투자가 기업 이익으로 이어질지에 대한 불확실성이 시장에 부담을 주고 있습니다. 매파적인 중앙은행은 긴축적 통화정책을 선호하는 경향이 있습니다. 박스권 시장은 뚜렷한 추세 없이 일정한 가격 범위에서 움직이는 시장입니다.
+지속적인 <strong>인플레이션</strong>은 연준이 예상보다 <strong>매파적</strong>인 긴축 정책을 유지할 가능성을 높입니다. 시장은 AI 인프라 투자가 실제로 지속 가능한 <strong>이익</strong>으로 이어질지도 지켜봅니다. 이런 요인이 맞물리면 주가가 뚜렷한 추세 없이 상단과 하단 사이를 반복하는 <strong>박스권 시장(Rangebound Market)</strong>이 나타날 수 있습니다.
 
-<div class="fed-figure">
-<div class="fed-grid"><div class="fed-card fed-center"><strong>인플레이션</strong><small>긴축 정책 가능성</small></div><div class="fed-card fed-center"><strong>AI 투자</strong><small>미래 이익 불확실성</small></div></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>투자자 기대 변화</strong><small>기업 가치와 위험에 대한 재평가</small></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><strong>시장 변동성 지속 가능성</strong></div>
-</div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.ko.light.svg" alt="박스권의 개념적 가격 곡선" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.ko.dark.svg" alt="박스권의 개념적 가격 곡선" loading="lazy"><figcaption class="journal-photo-credit">그림 6. 박스권의 개념적 경로. 실제 데이터나 예측이 아님.</figcaption></figure>
 
-<figcaption class="journal-photo-credit">Figure 5. 시장 위험 요인의 개념도.</figcaption>
+이 곡선은 실제 시장 데이터나 예측이 아닌 개념적 경로입니다. 어느 방향으로든 범위를 벗어날 수 있습니다.
 
 ## 윌로의 생각 💬
 

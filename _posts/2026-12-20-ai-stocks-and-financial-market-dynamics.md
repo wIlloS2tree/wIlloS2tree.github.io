@@ -11,65 +11,63 @@ The rebound illustrates how investor expectations, institutional trading and yea
 
 ## 02. Market Structure
 
-### Stock Exchanges
+### Stock Exchanges and Market Indices
 
-An exchange is a marketplace for trading stocks. An index measures the price movements of a selected group of stocks.
+The <strong>NYSE</strong> and <strong>Nasdaq</strong> are exchanges: they list securities and provide trading venues. The NYSE is the New York Stock Exchange. Nasdaq began as the *National Association of Securities Dealers Automated Quotations*, an electronic quotation system. A <strong>market index</strong> is a calculated measure of selected securities, not a place where stocks trade. A stock can be listed on one exchange and selected for several indices.
 
-<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>NYSE</strong><p>New York Stock Exchange.</p></div><div class="fed-card"><strong>Nasdaq</strong><p>National Association of Securities Dealers Automated Quotations. It began as an electronic quotation system.</p></div></div></div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-exchanges.en.light.svg" alt="NYSE and Nasdaq exchanges compared with market indices" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-exchanges.en.dark.svg" alt="NYSE and Nasdaq exchanges compared with market indices" loading="lazy"><figcaption class="journal-photo-credit">Figure 1. Exchanges versus calculated market indices.</figcaption></figure>
 
-### Market Indices
+The S&P 500, DJIA and SOX choose eligible companies using different rules. Their membership may overlap across listing venues. The comparison distinguishes a trading venue from a calculated index; it does not list actual constituents.
 
-<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>S&P 500</strong><p>Represents 500 large U.S. companies across eligible exchanges, including NYSE and Nasdaq. Float-adjusted market-cap weighted.</p></div><div class="fed-card"><strong>DJIA</strong><p>30 major companies. Price weighted: higher-priced shares have more influence. Dow and Jones are the founders’ surnames.</p></div></div></div>
+### What the Main Indices Measure
 
-<div class="fed-figure"><div class="fed-card"><strong>Nasdaq Composite</strong><p>Broad coverage of eligible Nasdaq-listed stocks. Market-cap weighted.</p></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>Nasdaq-100</strong><p>100 large nonfinancial Nasdaq-listed companies. Modified market-cap weighted, with narrower coverage than the Composite.</p></div></div>
+| Index | Selection and weighting |
+| --- | --- |
+| S&P 500 | About 500 leading U.S. large-cap companies, including NYSE- and Nasdaq-listed stocks; weighted by float-adjusted market capitalization. S&P combines the historic Standard Statistics and Poor’s names. |
+| Dow Jones Industrial Average (DJIA) | 30 selected U.S. companies; price weighted, so a higher share price has greater effect. Named for Charles Dow and Edward Jones. |
+| Nasdaq Composite | Broad index of eligible Nasdaq-listed common-type securities; market-cap weighted. |
+| Nasdaq-100 | 100 of the largest eligible Nasdaq-listed nonfinancial companies; modified market-cap weighted. |
+| PHLX Semiconductor Sector Index (SOX) | 30 semiconductor-related companies, selected by sector rather than a requirement to be Nasdaq-listed; modified market-cap weighted. |
 
-Nasdaq indices are tech-heavy because of their listings and the large market values of technology companies, not because they include only technology stocks.
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-nasdaq.en.light.svg" alt="Nasdaq-100 shown within the Nasdaq Composite" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-nasdaq.en.dark.svg" alt="Nasdaq-100 shown within the Nasdaq Composite" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Nasdaq-100 membership within the Nasdaq Composite.</figcaption></figure>
 
-**PHLX Semiconductor Index (SOX)**: A modified market-cap weighted sector index of 30 semiconductor-related companies. The S&P name comes from Standard Statistics and Poor’s Publishing.
+Nasdaq-100 securities sit within the eligible Nasdaq-listed universe represented by the Composite, but the two indices have different selection and weighting rules. The Composite and Nasdaq-100 are tech-heavy because many large technology companies list on Nasdaq and their market values carry substantial weight. Neither is defined as a technology-only index. SOX instead selects the semiconductor industry across eligible listings.
 
 ## 03. Market Dynamics
 
-A relief rally can occur when investors' fears ease, even without a major improvement in corporate earnings. A bull market is commonly associated with a rise of at least 20% from a recent low. Oversold conditions may encourage a rebound, but do not guarantee one.
+A <strong>relief rally</strong> can follow news that is less damaging than investors feared, even if earnings have not improved. <strong>Oversold</strong> describes unusually intense prior selling; it is a signal of pressure, not proof of a coming rise. A <strong>bull market</strong> is commonly described as a sustained advance, often at least 20% from a recent low, and should not be inferred from one rebound.
 
-<div class="fed-figure">
-<div class="fed-card fed-center"><strong>Negative news and selling pressure</strong><small>Prices fall</small></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>Less bad news than expected</strong><small>Investor fears ease</small></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><strong>Possible relief rally</strong></div>
-</div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-dynamics.en.light.svg" alt="Conceptual curve for decline, oversold conditions and relief rally" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-dynamics.en.dark.svg" alt="Conceptual curve for decline, oversold conditions and relief rally" loading="lazy"><figcaption class="journal-photo-credit">Figure 3. Hypothetical price path; not historical market data.</figcaption></figure>
 
-The article reported gains of 12% for Nvidia, 9.2% for Intel and 8.6% for the semiconductor index.
-
-Stock prices are driven not only by corporate earnings but also by investor expectations, trading activity and market sentiment.
+Investors price expected future results, not just current earnings. A shift in <strong>investor expectations</strong> or <strong>market sentiment</strong> can therefore move prices quickly. The curve shows a hypothetical sequence rather than the article's observed price data. The article reported gains of 12% for Nvidia, 9.2% for Intel and 8.6% for the semiconductor index; those figures are kept in the text rather than treated as a model of the whole market.
 
 ## 04. Institutional Trading
 
-Pension funds invest assets to finance future retirement payments. Passive index funds aim to track a benchmark. Changes in asset prices and index membership can lead to institutional buying and selling.
+<strong>Pension funds</strong> invest to meet future retirement payments. <strong>Passive index funds</strong> buy and sell to track benchmark membership and weights. Their flows, plus changes in asset prices, can drive trades without a fresh view on each company. Managers may also face <strong>career risk</strong> if they lag a benchmark or peers, which can affect positioning.
 
 ### Portfolio Rebalancing
 
-If stocks double in value while bonds remain unchanged, the stock allocation rises from 60% to 75%. Selling 24 of stocks and buying 24 of bonds restores the target allocation.
+Start with stocks 60 and bonds 40. If stocks double while bonds hold their value, the portfolio becomes stocks 120 and bonds 40: 75% and 25% of a total of 160. To restore the 60/40 target, sell 24 in stocks and buy 24 in bonds. The result is stocks 96 and bonds 64, totaling 160.
 
-<div class="fed-figure"><div class="fed-card"><strong>Initial target</strong><p><span class="fed-blue">Stocks 60%</span> · Bonds 40%</p><meter min="0" max="100" value="60">60%</meter><small>Stocks 60, bonds 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>After stocks double</strong><p><span class="fed-blue">Stocks 75%</span> · Bonds 25%</p><meter min="0" max="100" value="75">75%</meter><small>Stocks 120, bonds 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>After rebalancing</strong><p><span class="fed-blue">Stocks 60%</span> · Bonds 40%</p><meter min="0" max="100" value="60">60%</meter><small>Stocks 96, bonds 64</small></div></div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rebalance.en.light.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rebalance.en.dark.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><figcaption class="journal-photo-credit">Figure 4. Illustrative 60/40 rebalancing with unchanged bond prices.</figcaption></figure>
 
-Illustrative example with unchanged bond prices and no transaction costs. Rebalancing maintains target risk exposure rather than predicting prices.
-
-Fund managers may also face career pressure when their performance falls behind a benchmark or competing funds.
+This simplified example assumes no transaction costs, taxes or changes in bond prices. Rebalancing restores the chosen risk exposure; it does not predict the next stock move.
 
 ## 05. Tax-Loss Harvesting
 
-An unrealized loss becomes a realized loss when the investment is sold. Investors may use realized losses to offset realized gains. Year-end tax-loss harvesting can create selling pressure in some stocks.
+A change in the value of an investment is <strong>unrealized</strong> while it remains unsold. Selling turns that gain or loss into a <strong>realized</strong> amount. Subject to tax rules, a realized loss can offset realized gains. In the example, a realized gain of 100 and loss of −40 leave net taxable gains of 60. At an assumed 20% tax rate, current tax falls from 20 to 12, a reduction of 8.
 
-<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>Before harvesting</strong><p>Realized gains 100<br>Realized losses 0<br>Net taxable gains 100<br>Tax 20</p></div><div class="fed-card"><strong>After harvesting</strong><p>Realized gains 100<br>Realized losses −40<br>Net taxable gains 60<br>Tax 12</p></div></div><div class="fed-market"><strong>Current tax reduction: 8</strong></div></div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.en.light.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.en.dark.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><figcaption class="journal-photo-credit">Figure 5. Illustrative tax calculation at an assumed 20% rate.</figcaption></figure>
 
-This example assumes a 20% tax rate and full loss offsets. Actual tax benefits depend on tax rules, repurchase restrictions and future taxation.
+The example assumes full loss offsets and ignores timing, repurchase restrictions and future taxation. Year-end loss realization can add selling pressure to particular losing stocks, but it does not by itself explain the direction of the whole market.
 
 ## 06. Market Outlook
 
-Persistent inflation, a hawkish Federal Reserve and uncertainty about whether AI infrastructure spending will generate profits continue to weigh on the market. A hawkish central bank tends to favor tighter monetary policy. A rangebound market moves within a relatively narrow price range without a clear trend.
+Persistent <strong>inflation</strong> can keep the Federal Reserve <strong>hawkish</strong>, meaning more inclined toward restrictive policy or higher rates than investors expected. Investors also need to see whether spending on AI infrastructure becomes sustainable <strong>AI profitability</strong>. These competing forces can contribute to a <strong>rangebound market</strong>, where prices repeatedly move between an upper and lower area without a clear trend.
 
-<div class="fed-figure">
-<div class="fed-grid"><div class="fed-card fed-center"><strong>Inflation</strong><small>Possible tighter policy</small></div><div class="fed-card fed-center"><strong>AI investment</strong><small>Uncertain future profits</small></div></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>Changing investor expectations</strong><small>Reassessment of value and risk</small></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><strong>Potential continued market volatility</strong></div>
-</div>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.en.light.svg" alt="Conceptual rangebound price curve" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.en.dark.svg" alt="Conceptual rangebound price curve" loading="lazy"><figcaption class="journal-photo-credit">Figure 6. Conceptual rangebound path; not historical data or a forecast.</figcaption></figure>
 
-<figcaption class="journal-photo-credit">Figure 5. Conceptual map of market risk factors.</figcaption>
+This is a hypothetical path, not historical market data or a forecast. A breakout can occur in either direction.
 
 ## Willo's Insight 💬
 
