@@ -92,3 +92,9 @@ Nasdaq-100의 적격 증권은 Composite가 포괄하는 Nasdaq 상장 영역 �
 - [Nasdaq Composite](https://indexes.nasdaq.com/Index/Overview/COMP)
 - [Nasdaq-100](https://indexes.nasdaq.com/Index/Overview/NDX)
 - [PHLX Semiconductor Sector Index (SOX)](https://indexes.nasdaq.com/Index/Overview/SOX)
+
+### Further Reading
+
+- [Dow, Nasdaq, S&P 500: What Does It All Mean? — Nasdaq](https://www.nasdaq.com/articles/dow-nasdaq-sp-500-what-does-it-all-mean)
+- [What is an Index? — S&P Dow Jones Indices](https://www.spglobal.com/spdji/en/research-insights/index-literacy/what-is-an-index/)
+- [Nasdaq Composite vs. Nasdaq-100: What Investors Should Know — Nasdaq](https://www.nasdaq.com/newsroom/nasdaq-composite-vs-nasdaq-100-what-investors-should-know)
