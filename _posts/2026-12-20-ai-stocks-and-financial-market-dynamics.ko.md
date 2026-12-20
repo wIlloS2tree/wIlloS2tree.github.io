@@ -64,7 +64,7 @@ Nasdaq-100의 적격 증권은 Composite가 포괄하는 Nasdaq 상장 영역 �
 
 지속적인 <strong>인플레이션</strong>은 연준이 예상보다 <strong>매파적</strong>인 긴축 정책을 유지할 가능성을 높입니다. 시장은 AI 인프라 투자가 실제로 지속 가능한 <strong>이익</strong>으로 이어질지도 지켜봅니다. 이런 요인이 맞물리면 주가가 뚜렷한 추세 없이 상단과 하단 사이를 반복하는 <strong>박스권 시장(Rangebound Market)</strong>이 나타날 수 있습니다.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.ko.light.svg?v=c4ffa54b" alt="박스권의 개념적 가격 곡선" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.ko.dark.svg?v=c4ffa54b" alt="박스권의 개념적 가격 곡선" loading="lazy"><figcaption class="journal-photo-credit">그림 5. 박스권의 개념적 경로. 실제 데이터나 예측이 아님.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.ko.light.svg?v=spacing2" alt="박스권의 개념적 가격 곡선" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.ko.dark.svg?v=spacing2" alt="박스권의 개념적 가격 곡선" loading="lazy"><figcaption class="journal-photo-credit">그림 5. 박스권의 개념적 경로. 실제 데이터나 예측이 아님.</figcaption></figure>
 
 이 곡선은 실제 시장 데이터나 예측이 아닌 개념적 경로입니다. 어느 방향으로든 범위를 벗어날 수 있습니다.
 
