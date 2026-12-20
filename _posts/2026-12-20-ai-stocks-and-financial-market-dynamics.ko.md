@@ -9,17 +9,23 @@ AI 관련 주식에 매수세가 돌아오면서 미국 증시가 반등했습�
 
 이번 반등은 기업 실적뿐 아니라 투자자들의 기대와 기관투자자의 거래, 연말 포트폴리오 조정이 시장 가격에 영향을 줄 수 있음을 보여줍니다. 그러나 인플레이션과 금리, AI 투자 수익성에 대한 불확실성은 여전히 남아 있어 단기 반등이 지속적인 상승 추세로 이어질지는 불분명합니다.
 
-<div class="fed-kpis"><div><small>Nvidia</small><strong class="fed-green">+12%</strong><small>기사 기준 상승률</small></div><div><small>PHLX Semiconductor Index</small><strong class="fed-green">+8.6%</strong><small>기사 기준 상승률</small></div><div><small>Intel</small><strong class="fed-green">+9.2%</strong><small>기사 기준 상승률</small></div><div><small>Micron</small><strong class="fed-green">+7.2%</strong><small>기사 기준 상승률</small></div></div>
-
 ## 02. 시장 구조
 
-NYSE와 Nasdaq은 증권거래소입니다. S&P 500과 다우존스 산업평균지수(DJIA)는 여러 거래소의 선정된 종목을 추적하는 지수입니다. 나스닥 종합지수는 적격 나스닥 상장 종목을, 나스닥 100은 나스닥에 상장된 대형 비금융기업 100개를 추적합니다.
+### 증권거래소 (Stock Exchanges)
 
-<div class="fed-figure">
-<div class="fed-grid"><div class="fed-card fed-center"><strong>NYSE</strong><small>증권거래소</small></div><div class="fed-card fed-center"><strong>Nasdaq</strong><small>증권거래소</small></div></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>상장 종목</strong><small>지수별 선정 기준 적용</small></div><div class="fed-arrow">↓</div><div class="fed-grid"><div class="fed-card fed-center"><strong>S&P 500</strong><small>유동주식 시가총액</small></div><div class="fed-card fed-center"><strong>DJIA</strong><small>30개 기업 · 주가 가중</small></div><div class="fed-card fed-center"><strong>Nasdaq Composite</strong><small>적격 나스닥 상장 종목</small></div><div class="fed-card fed-center"><strong>Nasdaq-100</strong><small>대형 비금융기업 100개 · 수정 시가총액</small></div></div>
-</div>
+증권거래소는 주식을 사고파는 시장이고, 시장지수는 특정 종목들의 가격 움직임을 측정하는 지표입니다.
 
-<figcaption class="journal-photo-credit">Figure 1. 거래소와 지수의 관계. 나스닥 지수는 나스닥 상장 종목을 대상으로 합니다.</figcaption>
+<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>NYSE</strong><p>New York Stock Exchange. 뉴욕증권거래소.</p></div><div class="fed-card"><strong>Nasdaq</strong><p>National Association of Securities Dealers Automated Quotations. 전자 거래 시장으로 출발했습니다.</p></div></div></div>
+
+### 시장지수 (Market Indices)
+
+<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>S&P 500</strong><p>미국 대형 기업 500개를 대표하는 지수. NYSE와 Nasdaq 등 적격 거래소의 종목을 포함하며 유동주식 시가총액으로 가중합니다.</p></div><div class="fed-card"><strong>DJIA</strong><p>대표 기업 30개. 주가 가중 방식으로, 주가가 높은 종목의 영향력이 큽니다. Dow와 Jones는 창립자의 성입니다.</p></div></div></div>
+
+<div class="fed-figure"><div class="fed-card"><strong>Nasdaq Composite</strong><p>나스닥 상장 적격 종목 전반을 포함하는 시가총액 가중 지수.</p></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>Nasdaq-100</strong><p>나스닥 상장 대형 비금융기업 100개를 선정하는 수정 시가총액 가중 지수. 종합지수보다 범위가 좁습니다.</p></div></div>
+
+나스닥 지수의 기술주 비중이 높은 이유는 기술기업의 상장 및 시가총액 비중이 크기 때문입니다. 기술주만 포함하도록 정해진 지수는 아닙니다.
+
+**PHLX Semiconductor Index (SOX)**: 반도체 관련 기업 30개를 추적하는 수정 시가총액 가중 업종 지수입니다. S&P라는 명칭은 Standard Statistics와 Poor’s Publishing에서 유래했습니다.
 
 ## 03. 시장 움직임
 
@@ -29,11 +35,7 @@ NYSE와 Nasdaq은 증권거래소입니다. S&P 500과 다우존스 산업평균
 <div class="fed-card fed-center"><strong>악재와 매도 압력</strong><small>주가 하락</small></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>예상보다 적은 악재</strong><small>투자자 불안 완화</small></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><strong>안도 랠리 가능성</strong></div>
 </div>
 
-<div class="fed-figure">
-<strong class="fed-chart-title">반도체 주식 및 지수 상승률</strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 205" class="fed-svg" role="img" aria-label="상승률 비교"><text x="0" y="19" fill="currentColor" font-size="12">Nvidia</text><rect x="88" y="5" width="190" height="21" rx="3" fill="#269780"/><text x="284" y="19" fill="currentColor" font-size="12">+12%</text><text x="0" y="57" fill="currentColor" font-size="12">Intel</text><rect x="88" y="43" width="145.66666666666666" height="21" rx="3" fill="#269780"/><text x="239.66666666666666" y="57" fill="currentColor" font-size="12">+9.2%</text><text x="0" y="95" fill="currentColor" font-size="12">PHLX SOX</text><rect x="88" y="81" width="136.16666666666666" height="21" rx="3" fill="#269780"/><text x="230.16666666666666" y="95" fill="currentColor" font-size="12">+8.6%</text><text x="0" y="133" fill="currentColor" font-size="12">Micron</text><rect x="88" y="119" width="114" height="21" rx="3" fill="#269780"/><text x="208" y="133" fill="currentColor" font-size="12">+7.2%</text><text x="0" y="171" fill="currentColor" font-size="12">Sandisk</text><rect x="88" y="157" width="77.58333333333334" height="21" rx="3" fill="#269780"/><text x="171.58333333333334" y="171" fill="currentColor" font-size="12">+4.9%</text></svg>
-</div>
-
-<figcaption class="journal-photo-credit">Figure 2. WSJ 기사에 제시된 상승률.</figcaption>
+기사에서 엔비디아는 12%, 인텔은 9.2%, 반도체 지수는 8.6% 상승했습니다.
 
 주가는 기업의 이익뿐만 아니라 투자자들의 기대, 거래 활동, 시장 심리에도 영향을 받습니다.
 
@@ -41,23 +43,23 @@ NYSE와 Nasdaq은 증권거래소입니다. S&P 500과 다우존스 산업평균
 
 연기금은 미래 연금 지급을 위해 자산을 운용합니다. 패시브 인덱스 펀드는 기준 지수를 추종합니다. 자산 가격과 지수 구성 종목의 변화는 기관투자자의 매수·매도를 유발할 수 있습니다.
 
-<div class="fed-figure">
-<strong class="fed-chart-title">포트폴리오 리밸런싱</strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 178" class="fed-svg" role="img" aria-label="Portfolio allocation"><text x="0" y="12" font-size="12" fill="currentColor">최초 배분</text><rect x="0" y="19" width="204" height="24" fill="#4879b9"/><rect x="204" y="19" width="136" height="24" fill="#64748b"/><text x="102" y="35" text-anchor="middle" fill="white" font-size="12">60%</text><text x="272" y="35" text-anchor="middle" fill="white" font-size="12">40%</text><text x="0" y="66" font-size="12" fill="currentColor">주가 두 배 상승 후</text><rect x="0" y="73" width="255" height="24" fill="#4879b9"/><rect x="255" y="73" width="85" height="24" fill="#64748b"/><text x="127.5" y="89" text-anchor="middle" fill="white" font-size="12">75%</text><text x="297.5" y="89" text-anchor="middle" fill="white" font-size="12">25%</text><text x="0" y="120" font-size="12" fill="currentColor">리밸런싱 후</text><rect x="0" y="127" width="204" height="24" fill="#4879b9"/><rect x="204" y="127" width="136" height="24" fill="#64748b"/><text x="102" y="143" text-anchor="middle" fill="white" font-size="12">60%</text><text x="272" y="143" text-anchor="middle" fill="white" font-size="12">40%</text></svg><small><span class="fed-blue">■</span> 주식　<span>■</span> 채권</small>
-</div>
+### Portfolio Rebalancing
 
-<figcaption class="journal-photo-credit">Figure 3. 채권 가격이 일정하고 거래비용이 없다고 가정한 리밸런싱 예시.</figcaption>
+목표 비중을 60:40으로 설정한 뒤 주식 가격이 두 배가 되면 주식 비중이 75%로 늘어납니다. 주식 24를 매도하고 채권 24를 매수하면 다시 목표 비중으로 돌아옵니다.
+
+<div class="fed-figure"><div class="fed-card"><strong>최초 목표 비중</strong><p><span class="fed-blue">주식 60%</span> · 채권 40%</p><meter min="0" max="100" value="60">60%</meter><small>주식 60, 채권 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>주가 상승 후</strong><p><span class="fed-blue">주식 75%</span> · 채권 25%</p><meter min="0" max="100" value="75">75%</meter><small>주식 120, 채권 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>리밸런싱 후</strong><p><span class="fed-blue">주식 60%</span> · 채권 40%</p><meter min="0" max="100" value="60">60%</meter><small>주식 96, 채권 64</small></div></div>
+
+채권 가격과 거래비용이 일정하다고 가정한 예시입니다. 리밸런싱은 가격 전망보다 목표 위험 노출을 유지하기 위한 거래입니다.
 
 펀드 매니저는 기준 지수나 경쟁 펀드보다 성과가 낮을 경우 직업적 압박을 받을 수도 있습니다.
 
 ## 05. Tax-Loss Harvesting
 
-투자손실을 실현하여 과세 대상 이익을 상쇄하는 절세 전략입니다. 거래비용, 미래 수익률, 세법을 고려하여 세후 투자 성과를 개선하는 것이 목적입니다.
+보유 주식의 평가손실은 매도하기 전까지 미실현손실입니다. 손실이 난 종목을 매도하면 실현손실이 발생하고, 이를 다른 종목의 실현이익과 상계할 수 있습니다. 연말에 이러한 거래가 집중되면 일부 종목에 매도 압력이 생길 수 있습니다.
 
-<div class="fed-figure">
-<div class="fed-grid"><div class="fed-card fed-center"><strong>손실 실현 전</strong><small>실현이익 100</small></div><div class="fed-card fed-center"><strong>손실 실현 후</strong><small>실현이익 100 − 손실 40</small></div></div><div class="fed-arrow">↓</div><div class="fed-grid"><div class="fed-card fed-center"><strong>과세 대상 이익 100</strong><small>세금 20</small></div><div class="fed-card fed-center"><strong>과세 대상 이익 60</strong><small>세금 12</small></div></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><small>가정 세율 20%</small><b class="fed-green">당기 세금 감소 8</b></div>
-</div>
+<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>손실 실현 전</strong><p>실현이익 100<br>실현손실 0<br>순과세이익 100<br>세금 20</p></div><div class="fed-card"><strong>손실 실현 후</strong><p>실현이익 100<br>실현손실 −40<br>순과세이익 60<br>세금 12</p></div></div><div class="fed-market"><strong>당기 세금 감소: 8</strong></div></div>
 
-<figcaption class="journal-photo-credit">Figure 4. 손실 전액 상계를 가정한 예시. 실제 과세 방식은 적용 세법에 따라 달라집니다.</figcaption>
+가정 세율 20%, 손실 전액 상계가 가능한 예시입니다. 실제 절세 효과는 세법, 재매수 제한 및 미래 과세에 따라 달라집니다.
 
 ## 06. 시장 전망
 
