@@ -3,7 +3,7 @@
 <figcaption class="journal-photo-credit">WSJ’s Nick Timiraos explains what he’s watching from the central bank in 2027 after the Fed hiked interest rates despite pressure from President Trump to lower them. PHOTO: GENT SHKULLAKU/ZUMA PRESS · <a href="https://m.wsj.net/video/20261210/6b9cfe32-01b1-4980-a5a1-b036757a0a8e/1/hls/manifest-hd-wifi.m3u8">Original video source</a></figcaption>
 </figure>
 
-## 01. Executive Summary
+## 01. Summary
 
 On December 9, 2026, the FOMC unanimously raised its federal funds rate target range by 25 basis points to 4.00–4.25%. The Federal Reserve implements this stance through administered rates, market operations and securities portfolio management.
 
