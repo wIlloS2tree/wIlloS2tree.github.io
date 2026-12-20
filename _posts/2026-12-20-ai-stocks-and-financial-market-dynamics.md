@@ -9,17 +9,23 @@ U.S. stocks rebounded as investors returned to AI-related shares. A Senate heari
 
 The rebound illustrates how investor expectations, institutional trading and year-end portfolio adjustments can influence stock prices alongside corporate earnings. However, inflation, interest rates and uncertainty about returns on AI investment remain important risks. A short-term rally does not necessarily signal a lasting recovery.
 
-<div class="fed-kpis"><div><small>Nvidia</small><strong class="fed-green">+12%</strong><small>Gain reported in article</small></div><div><small>PHLX Semiconductor Index</small><strong class="fed-green">+8.6%</strong><small>Gain reported in article</small></div><div><small>Intel</small><strong class="fed-green">+9.2%</strong><small>Gain reported in article</small></div><div><small>Micron</small><strong class="fed-green">+7.2%</strong><small>Gain reported in article</small></div></div>
-
 ## 02. Market Structure
 
-NYSE and Nasdaq are stock exchanges. The S&P 500 and Dow Jones Industrial Average (DJIA) are indices that track selected stocks across exchanges. The Nasdaq Composite tracks eligible Nasdaq-listed stocks, while the Nasdaq-100 tracks 100 large nonfinancial companies listed on Nasdaq.
+### Stock Exchanges
 
-<div class="fed-figure">
-<div class="fed-grid"><div class="fed-card fed-center"><strong>NYSE</strong><small>Stock exchange</small></div><div class="fed-card fed-center"><strong>Nasdaq</strong><small>Stock exchange</small></div></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>Listed stocks</strong><small>Selection by index methodology</small></div><div class="fed-arrow">↓</div><div class="fed-grid"><div class="fed-card fed-center"><strong>S&P 500</strong><small>Float-adjusted market cap</small></div><div class="fed-card fed-center"><strong>DJIA</strong><small>30 companies · Price weighted</small></div><div class="fed-card fed-center"><strong>Nasdaq Composite</strong><small>Eligible Nasdaq-listed stocks</small></div><div class="fed-card fed-center"><strong>Nasdaq-100</strong><small>100 large nonfinancial companies · Modified market cap</small></div></div>
-</div>
+An exchange is a marketplace for trading stocks. An index measures the price movements of a selected group of stocks.
 
-<figcaption class="journal-photo-credit">Figure 1. Exchanges and indices. Nasdaq indices draw from Nasdaq-listed securities.</figcaption>
+<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>NYSE</strong><p>New York Stock Exchange.</p></div><div class="fed-card"><strong>Nasdaq</strong><p>National Association of Securities Dealers Automated Quotations. It began as an electronic quotation system.</p></div></div></div>
+
+### Market Indices
+
+<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>S&P 500</strong><p>Represents 500 large U.S. companies across eligible exchanges, including NYSE and Nasdaq. Float-adjusted market-cap weighted.</p></div><div class="fed-card"><strong>DJIA</strong><p>30 major companies. Price weighted: higher-priced shares have more influence. Dow and Jones are the founders’ surnames.</p></div></div></div>
+
+<div class="fed-figure"><div class="fed-card"><strong>Nasdaq Composite</strong><p>Broad coverage of eligible Nasdaq-listed stocks. Market-cap weighted.</p></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>Nasdaq-100</strong><p>100 large nonfinancial Nasdaq-listed companies. Modified market-cap weighted, with narrower coverage than the Composite.</p></div></div>
+
+Nasdaq indices are tech-heavy because of their listings and the large market values of technology companies, not because they include only technology stocks.
+
+**PHLX Semiconductor Index (SOX)**: A modified market-cap weighted sector index of 30 semiconductor-related companies. The S&P name comes from Standard Statistics and Poor’s Publishing.
 
 ## 03. Market Dynamics
 
@@ -29,11 +35,7 @@ A relief rally can occur when investors' fears ease, even without a major improv
 <div class="fed-card fed-center"><strong>Negative news and selling pressure</strong><small>Prices fall</small></div><div class="fed-arrow">↓</div><div class="fed-card fed-center"><strong>Less bad news than expected</strong><small>Investor fears ease</small></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><strong>Possible relief rally</strong></div>
 </div>
 
-<div class="fed-figure">
-<strong class="fed-chart-title">Semiconductor stocks and index gains</strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 205" class="fed-svg" role="img" aria-label="Reported gains"><text x="0" y="19" fill="currentColor" font-size="12">Nvidia</text><rect x="88" y="5" width="190" height="21" rx="3" fill="#269780"/><text x="284" y="19" fill="currentColor" font-size="12">+12%</text><text x="0" y="57" fill="currentColor" font-size="12">Intel</text><rect x="88" y="43" width="145.66666666666666" height="21" rx="3" fill="#269780"/><text x="239.66666666666666" y="57" fill="currentColor" font-size="12">+9.2%</text><text x="0" y="95" fill="currentColor" font-size="12">PHLX SOX</text><rect x="88" y="81" width="136.16666666666666" height="21" rx="3" fill="#269780"/><text x="230.16666666666666" y="95" fill="currentColor" font-size="12">+8.6%</text><text x="0" y="133" fill="currentColor" font-size="12">Micron</text><rect x="88" y="119" width="114" height="21" rx="3" fill="#269780"/><text x="208" y="133" fill="currentColor" font-size="12">+7.2%</text><text x="0" y="171" fill="currentColor" font-size="12">Sandisk</text><rect x="88" y="157" width="77.58333333333334" height="21" rx="3" fill="#269780"/><text x="171.58333333333334" y="171" fill="currentColor" font-size="12">+4.9%</text></svg>
-</div>
-
-<figcaption class="journal-photo-credit">Figure 2. Percentage gains reported in the WSJ article.</figcaption>
+The article reported gains of 12% for Nvidia, 9.2% for Intel and 8.6% for the semiconductor index.
 
 Stock prices are driven not only by corporate earnings but also by investor expectations, trading activity and market sentiment.
 
@@ -41,23 +43,23 @@ Stock prices are driven not only by corporate earnings but also by investor expe
 
 Pension funds invest assets to finance future retirement payments. Passive index funds aim to track a benchmark. Changes in asset prices and index membership can lead to institutional buying and selling.
 
-<div class="fed-figure">
-<strong class="fed-chart-title">Portfolio rebalancing</strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 178" class="fed-svg" role="img" aria-label="Portfolio allocation"><text x="0" y="12" font-size="12" fill="currentColor">Initial allocation</text><rect x="0" y="19" width="204" height="24" fill="#4879b9"/><rect x="204" y="19" width="136" height="24" fill="#64748b"/><text x="102" y="35" text-anchor="middle" fill="white" font-size="12">60%</text><text x="272" y="35" text-anchor="middle" fill="white" font-size="12">40%</text><text x="0" y="66" font-size="12" fill="currentColor">After stock prices double</text><rect x="0" y="73" width="255" height="24" fill="#4879b9"/><rect x="255" y="73" width="85" height="24" fill="#64748b"/><text x="127.5" y="89" text-anchor="middle" fill="white" font-size="12">75%</text><text x="297.5" y="89" text-anchor="middle" fill="white" font-size="12">25%</text><text x="0" y="120" font-size="12" fill="currentColor">After rebalancing</text><rect x="0" y="127" width="204" height="24" fill="#4879b9"/><rect x="204" y="127" width="136" height="24" fill="#64748b"/><text x="102" y="143" text-anchor="middle" fill="white" font-size="12">60%</text><text x="272" y="143" text-anchor="middle" fill="white" font-size="12">40%</text></svg><small><span class="fed-blue">■</span> Stocks　<span>■</span> Bonds</small>
-</div>
+### Portfolio Rebalancing
 
-<figcaption class="journal-photo-credit">Figure 3. Illustrative portfolio rebalancing, assuming unchanged bond prices and no transaction costs.</figcaption>
+If stocks double in value while bonds remain unchanged, the stock allocation rises from 60% to 75%. Selling 24 of stocks and buying 24 of bonds restores the target allocation.
+
+<div class="fed-figure"><div class="fed-card"><strong>Initial target</strong><p><span class="fed-blue">Stocks 60%</span> · Bonds 40%</p><meter min="0" max="100" value="60">60%</meter><small>Stocks 60, bonds 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>After stocks double</strong><p><span class="fed-blue">Stocks 75%</span> · Bonds 25%</p><meter min="0" max="100" value="75">75%</meter><small>Stocks 120, bonds 40</small></div><div class="fed-arrow">↓</div><div class="fed-card"><strong>After rebalancing</strong><p><span class="fed-blue">Stocks 60%</span> · Bonds 40%</p><meter min="0" max="100" value="60">60%</meter><small>Stocks 96, bonds 64</small></div></div>
+
+Illustrative example with unchanged bond prices and no transaction costs. Rebalancing maintains target risk exposure rather than predicting prices.
 
 Fund managers may also face career pressure when their performance falls behind a benchmark or competing funds.
 
 ## 05. Tax-Loss Harvesting
 
-Tax-loss harvesting involves realizing investment losses to offset taxable gains. The aim is to improve after-tax investment results while considering transaction costs, future returns and tax rules.
+An unrealized loss becomes a realized loss when the investment is sold. Investors may use realized losses to offset realized gains. Year-end tax-loss harvesting can create selling pressure in some stocks.
 
-<div class="fed-figure">
-<div class="fed-grid"><div class="fed-card fed-center"><strong>Before harvesting</strong><small>Realized gains 100</small></div><div class="fed-card fed-center"><strong>After harvesting</strong><small>Realized gains 100 − losses 40</small></div></div><div class="fed-arrow">↓</div><div class="fed-grid"><div class="fed-card fed-center"><strong>Taxable gains 100</strong><small>Tax 20</small></div><div class="fed-card fed-center"><strong>Taxable gains 60</strong><small>Tax 12</small></div></div><div class="fed-arrow">↓</div><div class="fed-market fed-center"><small>Assumed tax rate 20%</small><b class="fed-green">Current tax reduction: 8</b></div>
-</div>
+<div class="fed-figure"><div class="fed-grid"><div class="fed-card"><strong>Before harvesting</strong><p>Realized gains 100<br>Realized losses 0<br>Net taxable gains 100<br>Tax 20</p></div><div class="fed-card"><strong>After harvesting</strong><p>Realized gains 100<br>Realized losses −40<br>Net taxable gains 60<br>Tax 12</p></div></div><div class="fed-market"><strong>Current tax reduction: 8</strong></div></div>
 
-<figcaption class="journal-photo-credit">Figure 4. Hypothetical example assuming full loss offsets. Actual tax treatment depends on applicable rules.</figcaption>
+This example assumes a 20% tax rate and full loss offsets. Actual tax benefits depend on tax rules, repurchase restrictions and future taxation.
 
 ## 06. Market Outlook
 
