@@ -64,7 +64,7 @@ The example assumes full loss offsets and ignores timing, repurchase restriction
 
 Persistent <strong>inflation</strong> can keep the Federal Reserve <strong>hawkish</strong>, meaning more inclined toward restrictive policy or higher rates than investors expected. Investors also need to see whether spending on AI infrastructure becomes sustainable <strong>AI profitability</strong>. These competing forces can contribute to a <strong>rangebound market</strong>, where prices repeatedly move between an upper and lower area without a clear trend.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.en.light.svg?v=spacing2" alt="Conceptual rangebound price curve" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.en.dark.svg?v=spacing2" alt="Conceptual rangebound price curve" loading="lazy"><figcaption class="journal-photo-credit">Figure 5. Conceptual rangebound path; not historical data or a forecast.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.en.light.svg?v=titleup" alt="Conceptual rangebound price curve" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.en.dark.svg?v=titleup" alt="Conceptual rangebound price curve" loading="lazy"><figcaption class="journal-photo-credit">Figure 5. Conceptual rangebound path; not historical data or a forecast.</figcaption></figure>
 
 This is a hypothetical path, not historical market data or a forecast. A breakout can occur in either direction.
 
