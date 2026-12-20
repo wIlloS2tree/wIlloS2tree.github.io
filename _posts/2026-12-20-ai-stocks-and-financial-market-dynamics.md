@@ -1,5 +1,5 @@
 <figure class="journal-article-figure">
-<img src="https://images.wsj.net/im-87421054?width=700&amp;size=1.499&amp;pixel_ratio=2" alt="Traders working at the New York Stock Exchange" loading="lazy">
+<a href="https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9"><img src="https://images.wsj.net/im-87421054?width=700&amp;size=1.499&amp;pixel_ratio=2" alt="Traders working at the New York Stock Exchange" loading="lazy"></a>
 <figcaption class="journal-photo-credit">Traders working at the New York Stock Exchange. Michael Nagle/Bloomberg News</figcaption>
 </figure>
 
@@ -13,7 +13,7 @@ The rebound illustrates how investor expectations, institutional trading and yea
 
 ### Stock Exchanges and Market Indices
 
-The <strong>NYSE</strong> and <strong>Nasdaq</strong> are exchanges: they list securities and provide trading venues. The NYSE is the New York Stock Exchange. Nasdaq began as the *National Association of Securities Dealers Automated Quotations*, an electronic quotation system. A <strong>market index</strong> is a calculated measure of selected securities, not a place where stocks trade. A stock can be listed on one exchange and selected for several indices.
+The <a href="https://www.nyse.com/index">NYSE</a> and <a href="https://www.nasdaq.com/products/north-american-markets/nasdaq-stock-market">Nasdaq</a> are exchanges: they list securities and provide trading venues. The NYSE is the New York Stock Exchange. Nasdaq began as the *National Association of Securities Dealers Automated Quotations*, an electronic quotation system. A <strong>market index</strong> is a calculated measure of selected securities, not a place where stocks trade. A stock can be listed on one exchange and selected for several indices.
 
 <figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-exchanges.en.light.svg" alt="NYSE and Nasdaq exchanges compared with market indices" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-exchanges.en.dark.svg" alt="NYSE and Nasdaq exchanges compared with market indices" loading="lazy"><figcaption class="journal-photo-credit">Figure 1. Exchanges versus calculated market indices.</figcaption></figure>
 
@@ -23,13 +23,12 @@ The S&P 500, DJIA and SOX choose eligible companies using different rules. Their
 
 | Index | Selection and weighting |
 | --- | --- |
-| S&P 500 | About 500 leading U.S. large-cap companies, including NYSE- and Nasdaq-listed stocks; weighted by float-adjusted market capitalization. S&P combines the historic Standard Statistics and Poor’s names. |
-| Dow Jones Industrial Average (DJIA) | 30 selected U.S. companies; price weighted, so a higher share price has greater effect. Named for Charles Dow and Edward Jones. |
-| Nasdaq Composite | Broad index of eligible Nasdaq-listed common-type securities; market-cap weighted. |
-| Nasdaq-100 | 100 of the largest eligible Nasdaq-listed nonfinancial companies; modified market-cap weighted. |
-| PHLX Semiconductor Sector Index (SOX) | 30 semiconductor-related companies, selected by sector rather than a requirement to be Nasdaq-listed; modified market-cap weighted. |
+| [S&P 500](https://www.spglobal.com/spdji/en/indices/equity/sp-500/) | About 500 leading U.S. large-cap companies, including NYSE- and Nasdaq-listed stocks; weighted by float-adjusted market capitalization. S&P combines the historic Standard Statistics and Poor’s names. |
+| [Dow Jones Industrial Average (DJIA)](https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/) | 30 selected U.S. companies; price weighted, so a higher share price has greater effect. Named for Charles Dow and Edward Jones. |
+| [Nasdaq Composite](https://indexes.nasdaq.com/Index/Overview/COMP) | Broad index of eligible Nasdaq-listed common-type securities; market-cap weighted. |
+| [Nasdaq-100](https://indexes.nasdaq.com/Index/Overview/NDX) | 100 of the largest eligible Nasdaq-listed nonfinancial companies; modified market-cap weighted. |
+| [PHLX Semiconductor Sector Index (SOX)](https://indexes.nasdaq.com/Index/Overview/SOX) | 30 semiconductor-related companies, selected by sector rather than a requirement to be Nasdaq-listed; modified market-cap weighted. |
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-nasdaq.en.light.svg" alt="Nasdaq-100 shown within the Nasdaq Composite" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-nasdaq.en.dark.svg" alt="Nasdaq-100 shown within the Nasdaq Composite" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Nasdaq-100 membership within the Nasdaq Composite.</figcaption></figure>
 
 Nasdaq-100 securities sit within the eligible Nasdaq-listed universe represented by the Composite, but the two indices have different selection and weighting rules. The Composite and Nasdaq-100 are tech-heavy because many large technology companies list on Nasdaq and their market values carry substantial weight. Neither is defined as a technology-only index. SOX instead selects the semiconductor industry across eligible listings.
 
@@ -37,7 +36,7 @@ Nasdaq-100 securities sit within the eligible Nasdaq-listed universe represented
 
 A <strong>relief rally</strong> can follow news that is less damaging than investors feared, even if earnings have not improved. <strong>Oversold</strong> describes unusually intense prior selling; it is a signal of pressure, not proof of a coming rise. A <strong>bull market</strong> is commonly described as a sustained advance, often at least 20% from a recent low, and should not be inferred from one rebound.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-dynamics.en.light.svg" alt="Conceptual curve for decline, oversold conditions and relief rally" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-dynamics.en.dark.svg" alt="Conceptual curve for decline, oversold conditions and relief rally" loading="lazy"><figcaption class="journal-photo-credit">Figure 3. Hypothetical price path; not historical market data.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-dynamics.en.light.svg" alt="Conceptual curve for decline, oversold conditions and relief rally" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-dynamics.en.dark.svg" alt="Conceptual curve for decline, oversold conditions and relief rally" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Hypothetical price path; not historical market data.</figcaption></figure>
 
 Investors price expected future results, not just current earnings. A shift in <strong>investor expectations</strong> or <strong>market sentiment</strong> can therefore move prices quickly. The curve shows a hypothetical sequence rather than the article's observed price data. The article reported gains of 12% for Nvidia, 9.2% for Intel and 8.6% for the semiconductor index; those figures are kept in the text rather than treated as a model of the whole market.
 
@@ -49,7 +48,7 @@ Investors price expected future results, not just current earnings. A shift in <
 
 Start with stocks 60 and bonds 40. If stocks double while bonds hold their value, the portfolio becomes stocks 120 and bonds 40: 75% and 25% of a total of 160. To restore the 60/40 target, sell 24 in stocks and buy 24 in bonds. The result is stocks 96 and bonds 64, totaling 160.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rebalance.en.light.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rebalance.en.dark.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><figcaption class="journal-photo-credit">Figure 4. Illustrative 60/40 rebalancing with unchanged bond prices.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rebalance.en.light.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rebalance.en.dark.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Illustrative 60/40 rebalancing with unchanged bond prices.</figcaption></figure>
 
 This simplified example assumes no transaction costs, taxes or changes in bond prices. Rebalancing restores the chosen risk exposure; it does not predict the next stock move.
 
@@ -57,7 +56,7 @@ This simplified example assumes no transaction costs, taxes or changes in bond p
 
 A change in the value of an investment is <strong>unrealized</strong> while it remains unsold. Selling turns that gain or loss into a <strong>realized</strong> amount. Subject to tax rules, a realized loss can offset realized gains. In the example, a realized gain of 100 and loss of −40 leave net taxable gains of 60. At an assumed 20% tax rate, current tax falls from 20 to 12, a reduction of 8.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.en.light.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.en.dark.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><figcaption class="journal-photo-credit">Figure 5. Illustrative tax calculation at an assumed 20% rate.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.en.light.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.en.dark.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Illustrative tax calculation at an assumed 20% rate.</figcaption></figure>
 
 The example assumes full loss offsets and ignores timing, repurchase restrictions and future taxation. Year-end loss realization can add selling pressure to particular losing stocks, but it does not by itself explain the direction of the whole market.
 
@@ -65,7 +64,7 @@ The example assumes full loss offsets and ignores timing, repurchase restriction
 
 Persistent <strong>inflation</strong> can keep the Federal Reserve <strong>hawkish</strong>, meaning more inclined toward restrictive policy or higher rates than investors expected. Investors also need to see whether spending on AI infrastructure becomes sustainable <strong>AI profitability</strong>. These competing forces can contribute to a <strong>rangebound market</strong>, where prices repeatedly move between an upper and lower area without a clear trend.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.en.light.svg" alt="Conceptual rangebound price curve" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.en.dark.svg" alt="Conceptual rangebound price curve" loading="lazy"><figcaption class="journal-photo-credit">Figure 6. Conceptual rangebound path; not historical data or a forecast.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.en.light.svg" alt="Conceptual rangebound price curve" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.en.dark.svg" alt="Conceptual rangebound price curve" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Conceptual rangebound path; not historical data or a forecast.</figcaption></figure>
 
 This is a hypothetical path, not historical market data or a forecast. A breakout can occur in either direction.
 
@@ -82,3 +81,14 @@ This article was much harder than I expected. I thought I was just reading a fin
 ### Source Article
 
 [Tech Stocks Soar as Investors Rush Back Into AI](https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9) · The Wall Street Journal
+
+
+### Official References
+
+- [New York Stock Exchange (NYSE)](https://www.nyse.com/index)
+- [Nasdaq Stock Market](https://www.nasdaq.com/products/north-american-markets/nasdaq-stock-market)
+- [S&P 500](https://www.spglobal.com/spdji/en/indices/equity/sp-500/)
+- [Dow Jones Industrial Average (DJIA)](https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/)
+- [Nasdaq Composite](https://indexes.nasdaq.com/Index/Overview/COMP)
+- [Nasdaq-100](https://indexes.nasdaq.com/Index/Overview/NDX)
+- [PHLX Semiconductor Sector Index (SOX)](https://indexes.nasdaq.com/Index/Overview/SOX)
