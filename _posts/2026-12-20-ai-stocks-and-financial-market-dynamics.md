@@ -3,7 +3,7 @@
 <figcaption class="journal-photo-credit">Traders working at the New York Stock Exchange. Michael Nagle/Bloomberg News</figcaption>
 </figure>
 
-## 01. Executive Summary
+## 01. Summary
 
 U.S. stocks rebounded as investors returned to AI-related shares. A Senate hearing on Nvidia's chip exports produced no new damaging disclosures, easing investors' fears. The rally spread across the semiconductor sector.
 
