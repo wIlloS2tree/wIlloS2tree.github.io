@@ -48,7 +48,7 @@ Investors price expected future results, not just current earnings. A shift in <
 
 Start with stocks 60 and bonds 40. If stocks double while bonds hold their value, the portfolio becomes stocks 120 and bonds 40: 75% and 25% of a total of 160. To restore the 60/40 target, sell 24 in stocks and buy 24 in bonds. The result is stocks 96 and bonds 64, totaling 160.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rebalance.en.light.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rebalance.en.dark.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Illustrative 60/40 rebalancing with unchanged bond prices.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rebalance.en.light.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rebalance.en.dark.svg" alt="Three stacked allocation bars for portfolio rebalancing" loading="lazy"><figcaption class="journal-photo-credit">Figure 3. Illustrative 60/40 rebalancing with unchanged bond prices.</figcaption></figure>
 
 This simplified example assumes no transaction costs, taxes or changes in bond prices. Rebalancing restores the chosen risk exposure; it does not predict the next stock move.
 
@@ -56,7 +56,7 @@ This simplified example assumes no transaction costs, taxes or changes in bond p
 
 A change in the value of an investment is <strong>unrealized</strong> while it remains unsold. Selling turns that gain or loss into a <strong>realized</strong> amount. Subject to tax rules, a realized loss can offset realized gains. In the example, a realized gain of 100 and loss of −40 leave net taxable gains of 60. At an assumed 20% tax rate, current tax falls from 20 to 12, a reduction of 8.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.en.light.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.en.dark.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Illustrative tax calculation at an assumed 20% rate.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.en.light.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.en.dark.svg" alt="Aligned gain, loss, net gain and tax comparison bars" loading="lazy"><figcaption class="journal-photo-credit">Figure 4. Illustrative tax calculation at an assumed 20% rate.</figcaption></figure>
 
 The example assumes full loss offsets and ignores timing, repurchase restrictions and future taxation. Year-end loss realization can add selling pressure to particular losing stocks, but it does not by itself explain the direction of the whole market.
 
@@ -64,7 +64,7 @@ The example assumes full loss offsets and ignores timing, repurchase restriction
 
 Persistent <strong>inflation</strong> can keep the Federal Reserve <strong>hawkish</strong>, meaning more inclined toward restrictive policy or higher rates than investors expected. Investors also need to see whether spending on AI infrastructure becomes sustainable <strong>AI profitability</strong>. These competing forces can contribute to a <strong>rangebound market</strong>, where prices repeatedly move between an upper and lower area without a clear trend.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.en.light.svg" alt="Conceptual rangebound price curve" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.en.dark.svg" alt="Conceptual rangebound price curve" loading="lazy"><figcaption class="journal-photo-credit">Figure 2. Conceptual rangebound path; not historical data or a forecast.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.en.light.svg" alt="Conceptual rangebound price curve" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.en.dark.svg" alt="Conceptual rangebound price curve" loading="lazy"><figcaption class="journal-photo-credit">Figure 5. Conceptual rangebound path; not historical data or a forecast.</figcaption></figure>
 
 This is a hypothetical path, not historical market data or a forecast. A breakout can occur in either direction.
 
