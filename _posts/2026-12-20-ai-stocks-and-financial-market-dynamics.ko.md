@@ -56,7 +56,7 @@ Nasdaq-100의 적격 증권은 Composite가 포괄하는 Nasdaq 상장 영역 �
 
 보유 자산의 평가손익은 팔기 전까지 <strong>미실현손익</strong>입니다. 매도하면 <strong>실현손익</strong>이 됩니다. 세법상 허용되면 실현손실을 실현이익과 상계할 수 있습니다. 예시에서는 실현이익 100과 실현손실 −40을 합쳐 순과세 대상 이익이 60입니다. 가정 세율 20%에서 당기 세금은 20에서 12로 줄어 감소액은 8입니다.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.ko.light.svg" alt="이익·손실·순과세이익 및 세금 비교 막대" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.ko.dark.svg" alt="이익·손실·순과세이익 및 세금 비교 막대" loading="lazy"><figcaption class="journal-photo-credit">그림 4. 가정 세율 20%에 따른 예시 계산.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-tax.ko.light.svg?v=c4ffa54b" alt="이익·손실·순과세이익 및 세금 비교 막대" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-tax.ko.dark.svg?v=c4ffa54b" alt="이익·손실·순과세이익 및 세금 비교 막대" loading="lazy"><figcaption class="journal-photo-credit">그림 4. 가정 세율 20%에 따른 예시 계산.</figcaption></figure>
 
 손실 전액 상계가 가능하다고 가정했으며, 실제로는 과세 시점, 재매수 제한, 미래 과세가 중요합니다. 연말 손실 실현이 특정 하락 종목의 매도 압력을 높일 수 있지만 이것만으로 시장 전체의 방향을 설명할 수는 없습니다.
 
@@ -64,7 +64,7 @@ Nasdaq-100의 적격 증권은 Composite가 포괄하는 Nasdaq 상장 영역 �
 
 지속적인 <strong>인플레이션</strong>은 연준이 예상보다 <strong>매파적</strong>인 긴축 정책을 유지할 가능성을 높입니다. 시장은 AI 인프라 투자가 실제로 지속 가능한 <strong>이익</strong>으로 이어질지도 지켜봅니다. 이런 요인이 맞물리면 주가가 뚜렷한 추세 없이 상단과 하단 사이를 반복하는 <strong>박스권 시장(Rangebound Market)</strong>이 나타날 수 있습니다.
 
-<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.ko.light.svg" alt="박스권의 개념적 가격 곡선" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.ko.dark.svg" alt="박스권의 개념적 가격 곡선" loading="lazy"><figcaption class="journal-photo-credit">그림 5. 박스권의 개념적 경로. 실제 데이터나 예측이 아님.</figcaption></figure>
+<figure class="ai-figure"><img class="ai-chart-light" src="assets/images/ai-rangebound.ko.light.svg?v=c4ffa54b" alt="박스권의 개념적 가격 곡선" loading="lazy"><img class="ai-chart-dark" src="assets/images/ai-rangebound.ko.dark.svg?v=c4ffa54b" alt="박스권의 개념적 가격 곡선" loading="lazy"><figcaption class="journal-photo-credit">그림 5. 박스권의 개념적 경로. 실제 데이터나 예측이 아님.</figcaption></figure>
 
 이 곡선은 실제 시장 데이터나 예측이 아닌 개념적 경로입니다. 어느 방향으로든 범위를 벗어날 수 있습니다.
 
