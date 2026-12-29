@@ -1,5 +1,22 @@
 [
   {
+    "id": "year-end-market-rally",
+    "title": "Year-End Market Rally: Stocks, Treasuries and Global Risk",
+    "date": "2026-12-23",
+    "category": "Economics & Finance",
+    "source": "The Wall Street Journal",
+    "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026",
+    "excerpt": "A market review connecting the year-end equity rally, semiconductor export-policy uncertainty, PCE inflation, Treasury yields and purchasing power.",
+    "file": "_posts/2026-12-23-year-end-market-rally.en.md",
+    "translations": {
+      "ko": {
+        "title": "연말 시장 랠리: 주식, 미국 국채와 글로벌 리스크",
+        "excerpt": "연말 주식시장 상승, 반도체 수출 정책 불확실성, PCE 인플레이션, 국채 수익률과 구매력을 연결해 살펴본 시장 분석.",
+        "file": "_posts/2026-12-23-year-end-market-rally.ko.md"
+      }
+    }
+  },
+  {
     "id": "ai-stocks-and-financial-market-dynamics",
     "title": "AI Stocks and the Dynamics of Financial Markets",
     "date": "2026-12-20",
